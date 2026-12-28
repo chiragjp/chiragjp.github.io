@@ -1,0 +1,5 @@
+author: "Chirag J Patel"
+format:
+  html:
+    theme: [cosmo, ../theme/site.scss, ../theme/post.scss]
+    toc: false

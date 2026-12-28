@@ -24,6 +24,8 @@ website:
         text: People
       - href: resources.qmd
         text: Tools and data
+      - href: news.qmd
+        text: News
       - href: join.qmd
         text: Join us
   # Shared by every page.

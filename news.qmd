@@ -1,0 +1,34 @@
+---
+pagetitle: "News"
+description: "New papers, news and essays from the Patel Group at Harvard Medical School."
+format:
+  html:
+    theme: [cosmo, theme/base.scss, theme/research.scss, theme/lists.scss]
+    page-layout: custom
+    toc: false
+listing:
+  id: news-list
+  contents: posts
+  template: templates/news.ejs
+  sort: "date desc"
+  date-format: "MMM D, YYYY"
+  page-size: 200
+  sort-ui: false
+  filter-ui: false
+  feed: true
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#list">Skip to the list</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a><a href="news.html" aria-current="page">News</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="ls-main"><div class="ls-head"><h1>News</h1></div><div id="list">
+```
+
+::: {#news-list}
+:::
+
+```{=html}
+</div><p class="ls-end nw-end"><a href="news.xml">Follow by RSS</a></p></div></div>
+```

@@ -1,4 +1,4 @@
 ```{=html}
-<ul><% for (const p of items) { %>
+<ul><% for (const p of items.filter(i => i.kind === "essay")) { %>
 <li><a href="<%= p.outlet || p.path %>"><%= p.headline || p.title %></a><small><%= p.credit %>.<% if (p.outlet) { %> <a href="<%= p.path %>">Read it on this site</a><% } %></small></li><% } %></ul>
 ```

@@ -3,6 +3,7 @@ title: "Exposure-wide associations to map exposures to phenotypes"
 description: "Developing data science to environmental health research"
 author: "Chirag J Patel"
 aliases: [/exwas.html]
+kind: essay
 credit: "Patel, 2024"
 date: "5/30/2024"
 ---

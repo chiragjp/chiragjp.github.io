@@ -20,7 +20,7 @@ resources:
 <div class="lab oa" data-voe="data/voe-cadmium.json">
 <a class="lab-skip" href="#latest">Skip to latest research</a>
 <header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
-<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a><a href="news.html">News</a></nav>
 <a class="join" href="join.html">Join us</a></header>
 <div class="plate"><div class="words"><h1>What shapes our health, and how do we know?</h1>
 <p class="lede">We develop statistical AI and ML tools to find robust links between genes, the environment and disease. We also ask which findings hold up and which interventions may help whom.</p>

@@ -1,0 +1,11 @@
+---
+# Copy this file to posts/YYYY-MM-DD-short-name.qmd. Files that start with _ are not published.
+title: "One plain sentence"
+description: "One or two sentences. Shown under the title on the News page and in the RSS feed."
+date: "2026-12-28"
+kind: paper          # paper, news, roundup or essay
+# outlet: "https://"  # for a news item: the title on the News page links here
+# credit: ""          # for an essay: shown in place of the description
+---
+
+A few short paragraphs. Link the paper by its DOI. Say if it is a preprint.

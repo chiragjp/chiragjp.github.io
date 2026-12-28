@@ -58,3 +58,12 @@
 .oa .jn-ai { max-width: 44rem; margin-top: 22px; font-size: 1.05rem; line-height: 1.55; }
 .oa .jn-ai ul { list-style: disc; padding-left: 1.2em; margin-top: 8px; }
 .oa .jn-ai li + li { margin-top: 4px; }
+// News: dated entries by year.
+.nw { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 8px 32px; padding-top: 34px; }
+.oa .nw h2 { font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; margin: 0; }
+.nw li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 24px; padding: 18px 0; border-top: 1px solid #cfcfcf; }
+.oa .nw .when { font-size: .95rem; } .nw .when span { display: block; color: #4a4a4a; font-size: .86rem; }
+.oa .nw h3 { font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; line-height: 1.3; }
+.oa .nw li div p { max-width: 40em; }
+@media (max-width: 760px) { .nw, .nw li { grid-template-columns: minmax(0, 1fr); } .oa .nw .when { display: flex; gap: 12px; } }
+.oa .nw-end { margin-top: 36px; }

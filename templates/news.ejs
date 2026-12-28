@@ -1,0 +1,10 @@
+```{=html}
+<% const label = { paper: "Paper", news: "In the news", roundup: "Monthly roundup", essay: "Essay" };
+const years = [...new Set(items.map(i => i.date.slice(-4)))];
+for (const y of years) { %>
+<section class="nw" id="y<%= y %>"><h2><%= y %></h2><ul>
+<% for (const p of items.filter(i => i.date.slice(-4) === y)) { %>
+<li><p class="when"><%= p.date.slice(0, -6) %><span><%= label[p.kind] || "News" %></span></p>
+<div><h3><a href="<%= p.outlet || p.path %>"><%= p.headline || p.title %></a></h3><p><%= p.credit || p.description %><% if (p.outlet && p.kind === "essay") { %>. <a href="<%= p.path %>">Read it on this site</a><% } %></p></div></li><% } %>
+</ul></section><% } %>
+```
