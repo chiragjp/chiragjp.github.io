@@ -2,17 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.4.550">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Interactive atlases, data, software and course material from the Patel Group at Harvard Medical School.">
 
-<title>Chirag Patel’s Group - Resources</title>
+<title>Tools and data – Patel Group, Harvard Medical School</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -26,18 +33,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
 <link href="./img/logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6dbf5e9800dabcf9115ed320df0fb550.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -53,6 +62,29 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-resources-list .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-section','listing-id','listing-intro','listing-cards','listing-rows',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-section","listing-id","listing-intro","listing-cards","listing-rows"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-resources-list'] = new List('listing-resources-list', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QRGRZ5HCRW"></script>
 
 <script type="text/javascript">
@@ -63,19 +95,60 @@ gtag('js', new Date());
 gtag('config', 'G-QRGRZ5HCRW', { 'anonymize_ip': true});
 </script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Tools and data">
+<meta property="og:description" content="Interactive atlases, data, software and course material from the Patel Group at Harvard Medical School.">
+<meta property="og:image" content="https://www.chiragjpgroup.org/img/share.png">
+<meta property="og:site_name" content="Patel Group, Harvard Medical School">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Tools and data">
+<meta name="twitter:description" content="Interactive atlases, data, software and course material from the Patel Group at Harvard Medical School.">
+<meta name="twitter:image" content="https://www.chiragjpgroup.org/img/share.png">
+<meta name="twitter:creator" content="@chiragjp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.chiragjpgroup.org/resources.html">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Chirag Patel’s Group</span>
+    <span class="navbar-title">Patel Group</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -84,235 +157,163 @@ gtag('config', 'G-QRGRZ5HCRW', { 'anonymize_ip': true});
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./members.html"> 
-<span class="menu-text">The Group</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./resources.html" aria-current="page"> 
-<span class="menu-text">Resources</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./pubs.html"> 
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="./members.html"> 
+<span class="menu-text">People</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/chiragjp"> <i class="bi bi-twitter" role="img" aria-label="Twitter">
-</i> 
-<span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link active" href="./resources.html" aria-current="page"> 
+<span class="menu-text">Tools and data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./join.html"> 
+<span class="menu-text">Join us</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
-          <div class="quarto-navbar-tools">
+            <div class="quarto-navbar-tools">
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar" tabindex="-1">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#nexus-network-of-exposomics-in-the-us" id="toc-nexus-network-of-exposomics-in-the-us" class="nav-link active" data-scroll-target="#nexus-network-of-exposomics-in-the-us">NEXUS: Network of Exposomics in the US</a></li>
-  <li><a href="#the-confluence-projects" id="toc-the-confluence-projects" class="nav-link" data-scroll-target="#the-confluence-projects">The Confluence Projects</a></li>
-  <li><a href="#exposome-wide-studies" id="toc-exposome-wide-studies" class="nav-link" data-scroll-target="#exposome-wide-studies">Exposome-wide studies</a>
-  <ul class="collapse">
-  <li><a href="#human-exposomic-architecture-of-the-proteome" id="toc-human-exposomic-architecture-of-the-proteome" class="nav-link" data-scroll-target="#human-exposomic-architecture-of-the-proteome">Human Exposomic Architecture of the Proteome</a></li>
-  <li><a href="#the-architecture-of-physiological-phenotypes-exposome-phenome-atlas" id="toc-the-architecture-of-physiological-phenotypes-exposome-phenome-atlas" class="nav-link" data-scroll-target="#the-architecture-of-physiological-phenotypes-exposome-phenome-atlas">The Architecture of Physiological Phenotypes: Exposome-Phenome Atlas</a></li>
-  <li><a href="#claims-analysis-of-twins-correlation-and-heritability" id="toc-claims-analysis-of-twins-correlation-and-heritability" class="nav-link" data-scroll-target="#claims-analysis-of-twins-correlation-and-heritability">Claims Analysis of Twins Correlation and Heritability</a></li>
-  <li><a href="#exposome-globe-browser" id="toc-exposome-globe-browser" class="nav-link" data-scroll-target="#exposome-globe-browser">Exposome Globe Browser</a></li>
-  </ul></li>
-  <li><a href="#databases" id="toc-databases" class="nav-link" data-scroll-target="#databases">Databases</a>
-  <ul class="collapse">
-  <li><a href="#repodb" id="toc-repodb" class="nav-link" data-scroll-target="#repodb">RepoDB</a></li>
-  <li><a href="#meshdd" id="toc-meshdd" class="nav-link" data-scroll-target="#meshdd">MeshDD</a></li>
-  </ul></li>
-  <li><a href="#software" id="toc-software" class="nav-link" data-scroll-target="#software">Software</a>
-  <ul class="collapse">
-  <li><a href="#exposome-atlas-creation" id="toc-exposome-atlas-creation" class="nav-link" data-scroll-target="#exposome-atlas-creation">Exposome Atlas Creation</a></li>
-  <li><a href="#human-exposomic-architecture-of-the-proteome-1" id="toc-human-exposomic-architecture-of-the-proteome-1" class="nav-link" data-scroll-target="#human-exposomic-architecture-of-the-proteome-1">Human Exposomic Architecture of the Proteome</a></li>
-  <li><a href="#vibration-of-effects" id="toc-vibration-of-effects" class="nav-link" data-scroll-target="#vibration-of-effects">Vibration of Effects</a></li>
-  </ul></li>
-  <li><a href="#course-materials" id="toc-course-materials" class="nav-link" data-scroll-target="#course-materials">Course Materials</a></li>
-  <li><a href="#other-resources" id="toc-other-resources" class="nav-link" data-scroll-target="#other-resources">Other Resources</a>
-  <ul class="collapse">
-  <li><a href="#machine-learning-and-biological-age" id="toc-machine-learning-and-biological-age" class="nav-link" data-scroll-target="#machine-learning-and-biological-age">Machine Learning and Biological Age</a></li>
-  <li><a href="#hiv-exposure-wide-study-across-sub-saharan-africa" id="toc-hiv-exposure-wide-study-across-sub-saharan-africa" class="nav-link" data-scroll-target="#hiv-exposure-wide-study-across-sub-saharan-africa">HIV+ Exposure-wide study across Sub-Saharan Africa</a></li>
-  <li><a href="#non-linear-relationships-between-physiological-indicators-and-all-cause-mortality-in-the-us" id="toc-non-linear-relationships-between-physiological-indicators-and-all-cause-mortality-in-the-us" class="nav-link" data-scroll-target="#non-linear-relationships-between-physiological-indicators-and-all-cause-mortality-in-the-us">Non-linear relationships between physiological indicators and all-cause mortality in the US</a></li>
-  <li><a href="#data-driven-characterization-of-exposome-risk-variables-for-type-2-diabetes-in-the-netherlands" id="toc-data-driven-characterization-of-exposome-risk-variables-for-type-2-diabetes-in-the-netherlands" class="nav-link" data-scroll-target="#data-driven-characterization-of-exposome-risk-variables-for-type-2-diabetes-in-the-netherlands">Data-driven characterization of exposome risk variables for type 2 diabetes in the Netherlands</a></li>
-  <li><a href="#probing-the-space-of-covid-19-non-pharmaceutical-interventions" id="toc-probing-the-space-of-covid-19-non-pharmaceutical-interventions" class="nav-link" data-scroll-target="#probing-the-space-of-covid-19-non-pharmaceutical-interventions">Probing the space of COVID-19 non-pharmaceutical interventions</a></li>
-  </ul></li>
-  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"></a></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Resources</h1>
+
+
+
+<div class="lab oa"><a class="lab-skip" href="#list">Skip to the list</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="ls-main"><div class="ls-head"><h1>Tools and data</h1><p class="lede">Atlases, data and software from our work. Each has its own terms of use. Please cite the paper if one helps you.</p><nav class="ls-jump" aria-label="Sections"><a href="#explore">Explore the results</a><a href="#agent">Ask a question</a><a href="#data">Data to download</a><a href="#software">Software</a><a href="#learn">Learn</a><a href="#networks">Networks</a><a href="#earlier">Earlier projects</a></nav></div><div id="list">
+<div id="listing-resources-list" class="quarto-listing quarto-listing-container-custom">
+
+<section class="pb-group" id="explore"><div class="pb-head"><h2>Explore the results</h2><p>Interactive sites for looking through findings.</p></div>
+<ul class="pb-list">
+<li><a class="pb-pic" href="https://pe.exposomeatlas.com" tabindex="-1" aria-hidden="true"><img src="img/tools/pe.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://pe.exposomeatlas.com">Phenome-Exposome Atlas</a></h3><p class="say">Look up how 619 exposures relate to 305 measures of health in a US national survey.</p><p class="more"><a href="https://doi.org/10.1038/s41591-026-04266-0">Paper</a><a href="https://github.com/chiragjp/nhanespewas">Code</a><a href="stories/atlas.html">Story</a></p></div></li>
+<li><a class="pb-pic" href="https://evidence.exposomeatlas.com" tabindex="-1" aria-hidden="true"><img src="img/tools/evidence.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://evidence.exposomeatlas.com">Exposome Evidence Atlas</a></h3><p class="say">Look up published links between exposures and health, and trace each one to its source paper. Full access needs an account.</p><p class="more"><a href="https://evidence.exposomeatlas.com/guide.html">User guide</a></p></div></li>
+<li><a class="pb-pic" href="https://hhear.exposomeatlas.com" tabindex="-1" aria-hidden="true"><img src="img/tools/hhear.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://hhear.exposomeatlas.com">HHEAR chemical ranges</a></h3><p class="say">See how levels of 261 chemicals differ across 38 studies.</p><p class="more"><a href="stories/ranges.html">Story</a></p></div></li>
+<li><a class="pb-pic" href="https://heap.bio" tabindex="-1" aria-hidden="true"><img src="img/tools/heap.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://heap.bio">HEAP</a></h3><p class="say">Browse how lifestyle and surroundings relate to proteins in the blood.</p><p class="more"><a href="https://doi.org/10.1101/2025.05.07.25327178">Preprint</a><a href="https://github.com/shakson-isaac/HEAP">Code</a><a href="stories/proteomics.html">Story</a></p></div></li>
+<li><a class="pb-pic" href="https://chiragjp-mapd.share.connect.posit.cloud" tabindex="-1" aria-hidden="true"><img src="img/tools/mapd.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://chiragjp-mapd.share.connect.posit.cloud">MAP-D</a></h3><p class="say">Follow blood proteins across stages of diabetes and during treatment.</p><p class="more"><a href="https://doi.org/10.1101/2025.09.26.25336579">Preprint</a><a href="stories/mapd.html">Story</a></p></div></li>
+<li><a class="pb-pic" href="https://www.confluence-project.org" tabindex="-1" aria-hidden="true"><img src="img/tools/conf.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://www.confluence-project.org">GridEX</a></h3><p class="say">Extreme heat and cold on a 500 meter grid across the United States. Part of the Confluence Projects.</p><p class="more"><a href="https://doi.org/10.1021/acs.est.5c03658">Paper</a></p></div></li>
+<li><a class="pb-pic" href="https://www.chiragjpgroup.org/exposome_correlation/html/" tabindex="-1" aria-hidden="true"><img src="img/tools/globe.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://www.chiragjpgroup.org/exposome_correlation/html/">Exposome globes</a></h3><p class="say">See which exposures tend to occur together.</p><p class="more"><a href="https://doi.org/10.1142/9789814644730_0023">Paper</a></p></div></li></ul>
+</section>
+
+<section class="pb-group" id="agent"><div class="pb-head"><h2>Ask a question</h2><p>An AI agent that runs analyses on public data.</p></div>
+<ul class="pb-list">
+<li><a class="pb-pic" href="https://ea.exposomeatlas.com" tabindex="-1" aria-hidden="true"><img src="img/tools/ea.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="https://ea.exposomeatlas.com">Exposome Agent</a></h3><p class="say">Ask a question in plain words. It runs the analysis and shows the code. The answers need checking like any other analysis.</p><p class="more"><a href="https://github.com/chiragjp/exposomeql">ExposomeQL code</a></p></div></li></ul>
+</section>
+
+<section class="pb-group" id="data"><div class="pb-head"><h2>Data to download</h2><p>Files you can use in your own work.</p></div>
+<ul class="rs-rows">
+<li><h3><a href="https://doi.org/10.6084/m9.figshare.29182196">Exposome atlas database</a></h3><p>NHANES data and summary statistics behind the atlas.</p><p class="more"></p></li>
+<li><h3><a href="https://doi.org/10.5061/dryad.d5h62">NHANES 1999 to 2006, merged</a></h3><p>One file with 41,474 people and 1,191 variables.</p><p class="more"><a href="https://doi.org/10.1038/sdata.2016.96">Paper</a></p></li>
+<li><h3><a href="https://doi.org/10.6084/m9.figshare.c.3462048">repoDB</a></h3><p>Approved and failed drugs, for testing drug repositioning methods. The web app is offline.</p><p class="more"><a href="https://doi.org/10.1038/sdata.2017.29">Paper</a><a href="https://github.com/adam-sam-brown/repoDB">Code</a></p></li>
+<li><h3><a href="https://github.com/chiragjp/acs_cdw">Neighborhood measures from the US Census</a></h3><p>Code to build more than 50 social and economic measures by tract, county or ZIP code area.</p><p class="more"></p></li></ul></section>
+
+<section class="pb-group" id="software"><div class="pb-head"><h2>Software</h2><p>Code for running these analyses yourself.</p></div>
+<ul class="rs-rows">
+<li><h3><a href="https://github.com/chiragjp/nhanespewas">nhanespewas</a></h3><p>Test many exposures against many measures of health in R.</p><p class="more"></p></li>
+<li><h3><a href="https://www.chiragjpgroup.org/voe/">voe</a></h3><p>See how a result changes with the choice of model.</p><p class="more"><a href="https://github.com/chiragjp/voe">Code</a><a href="stories/vibration.html">Story</a></p></li>
+<li><h3><a href="https://github.com/chiragjp/quantvoe">quantvoe</a></h3><p>The same idea for larger sets of measurements.</p><p class="more"><a href="https://doi.org/10.1371/journal.pbio.3001398">Paper</a><a href="https://github.com/chiragjp/microbiome_voe">Microbiome analysis</a></p></li>
+<li><h3><a href="https://github.com/yixuanh/PXStools">PXStools</a></h3><p>Build and test scores that combine many exposures.</p><p class="more"></p></li>
+<li><h3><a href="https://github.com/adam-sam-brown/MeSHDD">MeSHDD</a></h3><p>Compare drugs by how the literature describes them. The web app is offline.</p><p class="more"><a href="https://doi.org/10.1093/jamia/ocw142">Paper</a></p></li></ul></section>
+
+<section class="pb-group" id="learn"><div class="pb-head"><h2>Learn</h2><p>Teaching material you are free to look through.</p></div>
+<ul class="rs-rows">
+<li><h3><a href="https://github.com/chiragjp/exwas_course">Conducting exposome-wide association studies</a></h3><p>Slides, exercises and data for a hands-on course.</p><p class="more"></p></li>
+<li><h3><a href="https://doi.org/10.1093/exposome/osae001">A guide to exposome-wide studies</a></h3><p>A review of how to design and read them.</p><p class="more"></p></li></ul></section>
+
+<section class="pb-group" id="networks"><div class="pb-head"><h2>Networks</h2><p>Larger efforts we are part of.</p></div>
+<ul class="rs-rows">
+<li><h3><a href="https://www.nexus-exposomics.org">NEXUS</a></h3><p>The Network for Exposomics in the United States coordinates exposome research.</p><p class="more"><a href="https://reporter.nih.gov/project-details/10993456">NIH grant U24ES036819</a></p></li>
+<li><h3><a href="https://www.confluence-project.org">The Confluence Projects</a></h3><p>Data on extreme weather and health.</p><p class="more"></p></li></ul></section>
+
+<section class="pb-group" id="earlier"><div class="pb-head"><h2>Earlier projects</h2><p>Sites that go with older papers.</p></div>
+<ul class="rs-rows">
+<li><h3><a href="https://www.multidimensionality-of-aging.net">Multidimensionality of aging</a></h3><p>Estimates of biological age from many kinds of UK Biobank data.</p><p class="more"></p></li>
+<li><h3><a href="https://chiragjp.shinyapps.io/nhanes_mortality_associations/">Body measures and mortality</a></h3><p>How 27 measures relate to death from any cause in US adults.</p><p class="more"><a href="https://doi.org/10.1016/s2666-7568(21)00212-9">Paper</a></p></li>
+<li><h3><a href="https://eranbendavid.shinyapps.io/CovidGovPolicies/">COVID-19 policies</a></h3><p>All of the models behind our study of government responses.</p><p class="more"><a href="https://doi.org/10.1126/sciadv.adn0671">Paper</a></p></li>
+<li><h3><a href="https://chiragjp.shinyapps.io/t2d_relative_risk_variables/">Type 2 diabetes in the Netherlands</a></h3><p>Compare risk factors in the Lifelines cohort.</p><p class="more"></p></li>
+<li><h3><a href="https://www.chiragjpgroup.org/dhs_hiv_meta/">HIV in sub-Saharan Africa</a></h3><p>A study of many factors in more than 600,000 people.</p><p class="more"></p></li>
+<li><h3><a href="https://doi.org/10.1038/s41588-018-0313-7">Genes and environment in 560 phenotypes</a></h3><p>The CaTCH web app is offline. The paper has the estimates.</p><p class="more"><a href="stories/genes.html">Story</a></p></li></ul></section>
+
+<div class="listing-no-matching d-none">No matching items</div>
 </div>
+</div><p class="ls-end"><a href="https://github.com/chiragjp">More code on GitHub</a><a href="pubs.html">See the papers</a></p></div></div>
 
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
 
 
-</header>
-
-
-<section id="nexus-network-of-exposomics-in-the-us" class="level3">
-<h3 class="anchored" data-anchor-id="nexus-network-of-exposomics-in-the-us"><a href="https://www.nexus-exposomics.org" title="NEXUS">NEXUS: Network of Exposomics in the US</a></h3>
-<p>The NEXUS (<strong>N</strong>etwork of&nbsp;<strong>EX</strong>posomics in the&nbsp;<strong>U</strong>nited&nbsp;<strong>S</strong>tates) is a Center for Exposome Research Coordination (CERC). The center aims to serve the broad biomedical research community by orchestrating the advancement and promotion of exposome research. The center is supported by the National Institutes of Health under grant number&nbsp;<a href="https://reporter.nih.gov/project-details/10993456" title="NIH Reporter"><strong>U24ES036819</strong></a>.</p>
-</section>
-<section id="the-confluence-projects" class="level3">
-<h3 class="anchored" data-anchor-id="the-confluence-projects"><a href="https://www.confluence-project.org">The Confluence Projects</a></h3>
-<p>Analytics and data resources to study the geospatial exposome in exacerbating health outcomes of the elderly population.</p>
-</section>
-<section id="exposome-wide-studies" class="level2">
-<h2 class="anchored" data-anchor-id="exposome-wide-studies">Exposome-wide studies</h2>
-<section id="human-exposomic-architecture-of-the-proteome" class="level3">
-<h3 class="anchored" data-anchor-id="human-exposomic-architecture-of-the-proteome"><a href="https://heap.bio">Human Exposomic Architecture of the Proteome</a></h3>
-<p>HEAP (Human Exposomic Architecture of the Proteome) is a comprehensive tool designed to analyze the interactions between genetics, exposures, proteomics, and disease outcomes. It leverages data from the UK Biobank to provide insights into how various factors contribute to health and disease.</p>
-</section>
-<section id="the-architecture-of-physiological-phenotypes-exposome-phenome-atlas" class="level3">
-<h3 class="anchored" data-anchor-id="the-architecture-of-physiological-phenotypes-exposome-phenome-atlas"><a href="https://pe.exposomeatlas.com">The Architecture of Physiological Phenotypes: Exposome-Phenome Atlas</a></h3>
-<p>How much variation do exposures explain in phenotype? This is an atlas of exposome-clinical phenotype relationships, demonstrating the complex role of the exposome in health and disease risk.</p>
-</section>
-<section id="claims-analysis-of-twins-correlation-and-heritability" class="level3">
-<h3 class="anchored" data-anchor-id="claims-analysis-of-twins-correlation-and-heritability"><a href="https://catch.exposomeatlas.com">Claims Analysis of Twins Correlation and Heritability</a></h3>
-<p>We estimate the relative contribution of genetics and shared exposome in 560 phenotypes in a large health insurance cohort analyzing data from ~60,000 twins and ~500,000 siblings.</p>
-</section>
-<section id="exposome-globe-browser" class="level3">
-<h3 class="anchored" data-anchor-id="exposome-globe-browser"><a href="http://bit.ly/globebrowse">Exposome Globe Browser</a></h3>
-<p>What is the “linkage disequilibrium” of the exposome? View how biomarkers of exposures are correlated with one another and disease-related phenotypes.</p>
-</section>
-</section>
-<section id="databases" class="level2">
-<h2 class="anchored" data-anchor-id="databases">Databases</h2>
-<section id="repodb" class="level3">
-<h3 class="anchored" data-anchor-id="repodb"><a href="http://apps.chiragjpgroup.org/repoDB/">RepoDB</a></h3>
-<p>Developing new computational approach for predicting new drug repositioning candidates? Test your predictions with our standard database for drug repositioning.</p>
-</section>
-<section id="meshdd" class="level3">
-<h3 class="anchored" data-anchor-id="meshdd"><a href="http://apps.chiragjpgroup.org/MeSHDD/">MeshDD</a></h3>
-<p>MeSHDD uses MeSH-term enrichment to discover literature-based similarities between FDA approved drugs.</p>
-</section>
-</section>
-<section id="software" class="level2">
-<h2 class="anchored" data-anchor-id="software">Software</h2>
-<section id="exposome-atlas-creation" class="level3">
-<h3 class="anchored" data-anchor-id="exposome-atlas-creation"><a href="https://github.com/chiragjp/nhanespewas">Exposome Atlas Creation</a></h3>
-<p>Software to document exposome-phenome correlations and systematically assesses replicability across independent cohorts.</p>
-</section>
-<section id="human-exposomic-architecture-of-the-proteome-1" class="level3">
-<h3 class="anchored" data-anchor-id="human-exposomic-architecture-of-the-proteome-1"><a href="https://github.com/shakson-isaac/HEAP">Human Exposomic Architecture of the Proteome</a></h3>
-<p>Software to develop associations between the exposome and proteome, considering GxE, mediation, and longitudinal outcomes.</p>
-</section>
-<section id="vibration-of-effects" class="level3">
-<h3 class="anchored" data-anchor-id="vibration-of-effects"><a href="https://www.chiragjpgroup.org/voe/">Vibration of Effects</a></h3>
-<p>How do inferences change based on the parameters of statistical models? Estimate the distribution of association sizes, and p-values based on model selection, called the Vibration of Effects (VoE).</p>
-<ol type="1">
-<li><i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/chiragjp/voe">Journal of Clinical Epidemiology 2016: Mortality</a></li>
-<li><i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/chiragjp/microbiome_voe">PLOS Biology 2022 Microbiome</a></li>
-<li><i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/chiragjp/quantvoe">PLOS Biology 2021: Data-driven for quantitative phenotypes</a> (quantvoe)</li>
-</ol>
-<section id="polyexposure-risk-scores-pxs-via-pxstools" class="level4">
-<h4 class="anchored" data-anchor-id="polyexposure-risk-scores-pxs-via-pxstools"><a href="https://github.com/yixuanh/PXStools">Polyexposure Risk Scores (PXS) via PXSTools</a></h4>
-<p>PXStools provides an analytical package to standardize exposome-wide studies as well as derive and validate polyexposure risk scores in the UK Biobank. <i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/yixuanh/PXStools">PXSTools</a></p>
-</section>
-</section>
-</section>
-<section id="course-materials" class="level2">
-<h2 class="anchored" data-anchor-id="course-materials">Course Materials</h2>
-<p><i class="fa-brands fa-github" aria-label="github"></i> Course materials and starter code for exposome-phenome data analysis.</p>
-</section>
-<section id="other-resources" class="level2">
-<h2 class="anchored" data-anchor-id="other-resources">Other Resources</h2>
-<section id="machine-learning-and-biological-age" class="level3">
-<h3 class="anchored" data-anchor-id="machine-learning-and-biological-age"><a href="https://www.multidimensionality-of-aging.net">Machine Learning and Biological Age</a></h3>
-<p>Biological age is the deviation from chronological age and is hypothesized to be one causal factor for age-related disease. Biological age, however, is difficult to measure. Here, we analyzed 676,787 samples from 502,211 UK Biobank participants aged 37-82 years with deep learning artificial intelligence approaches to build a total of 331 biological age predictors on different data modalities (e.g., Magnetic Resonance Imaging)</p>
-</section>
-<section id="hiv-exposure-wide-study-across-sub-saharan-africa" class="level3">
-<h3 class="anchored" data-anchor-id="hiv-exposure-wide-study-across-sub-saharan-africa"><a href="https://www.chiragjpgroup.org/dhs_hiv_meta/">HIV+ Exposure-wide study across Sub-Saharan Africa</a></h3>
-<p>Predisposition to become HIV positive (HIV + ) is influenced by a wide range of correlated economic, environmental, demographic, social, and behavioral factors. A data-driven approach to identify risk factors for HIV+ in across Sub-Saharan Africa in over 600,000 individuals.</p>
-</section>
-<section id="non-linear-relationships-between-physiological-indicators-and-all-cause-mortality-in-the-us" class="level3">
-<h3 class="anchored" data-anchor-id="non-linear-relationships-between-physiological-indicators-and-all-cause-mortality-in-the-us"><a href="https://chiragjp.shinyapps.io/%20nhanes_mortality_associations/">Non-linear relationships between physiological indicators and all-cause mortality in the US</a></h3>
-<p>We document linear and non-linear relationships of 27 physiological indicators with all-cause mortality to evaluate whether the current clinical thresholds are suitable in distinguishing patients at high risk for mortality from those at low risk.</p>
-</section>
-<section id="data-driven-characterization-of-exposome-risk-variables-for-type-2-diabetes-in-the-netherlands" class="level3">
-<h3 class="anchored" data-anchor-id="data-driven-characterization-of-exposome-risk-variables-for-type-2-diabetes-in-the-netherlands"><a href="https://chiragjp.shinyapps.io/t2d_relative_risk_variables/">Data-driven characterization of exposome risk variables for type 2 diabetes in the Netherlands</a></h3>
-<p>We query for environmental and modifiable drivers of type 2 diabetes risk in the Lifelines Biobank Cohort.</p>
-</section>
-<section id="probing-the-space-of-covid-19-non-pharmaceutical-interventions" class="level3">
-<h3 class="anchored" data-anchor-id="probing-the-space-of-covid-19-non-pharmaceutical-interventions"><a href="https://eranbendavid.shinyapps.io/CovidGovPolicies/" title="Multiverse of COVID-19">Probing the space of COVID-19 non-pharmaceutical interventions</a></h3>
-<p>We use a<a href="https://www.science.org/doi/10.1126/sciadv.adn0671">“multiverse approach”</a> to evaluate the role of non-pharmaceutical inventions deployed during the pandemic to assess what worked and what didn’t. TL;DR: not enough data.</p>
-</section>
-</section>
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"></h2>
-
-
-</section>
-
-</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
-window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
-    }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
       }
+      return false;
     }
-    return false;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button', {
-    text: function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
@@ -320,162 +321,247 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       }
       return codeEl.innerText;
     }
-  });
-  clipboard.on('success', function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copied!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copied!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  });
-  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-    const config = {
-      allowHTML: true,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start',
-    };
-    if (contentFn) {
-      config.content = contentFn;
-    }
-    if (onTriggerFn) {
-      config.onTrigger = onTriggerFn;
-    }
-    if (onUntriggerFn) {
-      config.onUntrigger = onUntriggerFn;
-    }
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      return note.innerHTML;
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
     });
-  }
-  const xrefs = window.document.querySelectorAll('a.quarto-xref');
-  const processXRef = (id, note) => {
-    // Strip column container classes
-    const stripColumnClz = (el) => {
-      el.classList.remove("page-full", "page-columns");
-      if (el.children) {
-        for (const child of el.children) {
-          stripColumnClz(child);
-        }
-      }
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
     }
-    stripColumnClz(note)
-    if (id === null || id.startsWith('sec-')) {
-      // Special case sections, only their first couple elements
-      const container = document.createElement("div");
-      if (note.children && note.children.length > 2) {
-        container.appendChild(note.children[0].cloneNode(true));
-        for (let i = 1; i < note.children.length; i++) {
-          const child = note.children[i];
-          if (child.tagName === "P" && child.innerText === "") {
-            continue;
-          } else {
-            container.appendChild(child.cloneNode(true));
-            break;
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/www\.chiragjpgroup\.org");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
           }
         }
-        if (window.Quarto?.typesetMath) {
-          window.Quarto.typesetMath(container);
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
         }
-        return container.innerHTML
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
       } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        return note.innerHTML;
-      }
-    } else {
-      // Remove any anchor links if they are present
-      const anchorLink = note.querySelector('a.anchorjs-link');
-      if (anchorLink) {
-        anchorLink.remove();
-      }
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(note);
-      }
-      // TODO in 1.5, we should make sure this works without a callout special case
-      if (note.classList.contains("callout")) {
-        return note.outerHTML;
-      } else {
-        return note.innerHTML;
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
       }
     }
-  }
-  for (var i=0; i<xrefs.length; i++) {
-    const xref = xrefs[i];
-    tippyHover(xref, undefined, function(instance) {
-      instance.disable();
-      let url = xref.getAttribute('href');
-      let hash = undefined; 
-      if (url.startsWith('#')) {
-        hash = url;
-      } else {
-        try { hash = new URL(url).hash; } catch {}
-      }
-      if (hash) {
-        const id = hash.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note !== null) {
-          try {
-            const html = processXRef(id, note.cloneNode(true));
-            instance.setContent(html);
-          } finally {
-            instance.enable();
-            instance.show();
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
           }
         } else {
-          // See if we can fetch this
-          fetch(url.split('#')[0])
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.getElementById(id);
+            const note = htmlDoc.querySelector('main.content');
             if (note !== null) {
-              const html = processXRef(id, note);
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -483,65 +569,55 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             instance.show();
           });
         }
-      } else {
-        // See if we can fetch a full url (with no hash to target)
-        // This is a special case and we should probably do some content thinning / targeting
-        fetch(url)
-        .then(res => res.text())
-        .then(html => {
-          const parser = new DOMParser();
-          const htmlDoc = parser.parseFromString(html, "text/html");
-          const note = htmlDoc.querySelector('main.content');
-          if (note !== null) {
-            // This should only happen for chapter cross references
-            // (since there is no id in the URL)
-            // remove the first header
-            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-              note.children[0].remove();
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
             }
-            const html = processXRef(null, note);
-            instance.setContent(html);
-          } 
-        }).finally(() => {
-          instance.enable();
-          instance.show();
-        });
-      }
-    }, function(instance) {
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
             const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
             const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
             let div = window.document.getElementById("code-annotation-line-highlight");
             if (div === null) {
               div = window.document.createElement("div");
@@ -549,9 +625,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
               div.style.position = 'absolute';
               parent.appendChild(div);
             }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            div.style.left = 0;
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
             let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
             if (gutterDiv === null) {
               gutterDiv = window.document.createElement("div");
@@ -561,142 +635,120 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
               const gutter = codeCell.querySelector('.code-annotation-gutter');
               gutter.appendChild(gutterDiv);
             }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
           }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-        // Handle positioning of the toggle
-    window.addEventListener(
-      "resize",
-      throttle(() => {
-        elRect = undefined;
-        if (selectedAnnoteEl) {
-          selectCodeLines(selectedAnnoteEl);
-        }
-      }, 10)
-    );
-    function throttle(fn, ms) {
-    let throttle = false;
-    let timer;
-      return (...args) => {
-        if(!throttle) { // first call gets through
-            fn.apply(this, args);
-            throttle = true;
-        } else { // all the others get throttled
-            if(timer) clearTimeout(timer); // cancel #2
-            timer = setTimeout(() => {
-              fn.apply(this, args);
-              timer = throttle = false;
-            }, ms);
-        }
-      };
-    }
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
         };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
           }
-          popup.appendChild(citeDiv);
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
         });
-        return popup.innerHTML;
-      });
+      }
     }
-  }
-});
-</script>
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="https://dbmi.hms.harvard.edu/people/chirag-patel">
-<p>© Chirag J Patel</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ">
-<p>Google Scholar</p>
-</a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/chiragjp">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/chiragjp">
-      <i class="bi bi-twitter" role="img" aria-label="Twitter">
-</i> 
-    </a>
-  </li>  
-</ul>
-    </div>   
+<p><a href="https://x.com/chiragjp">@chiragjp</a> <a href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ">Google Scholar</a> <a href="https://github.com/chiragjp">GitHub</a> <a href="https://dbmi.hms.harvard.edu/people/chirag-patel">Harvard Medical School</a> <span class="upd">Updated December 28, 2026</span></p>
+</div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
-    </div>
+<p><img src="./img/logo.png" class="img-fluid" alt="Patel Group logo: six circles joined to one in the center" width="52"></p>
+</div>
   </div>
 </footer>
 

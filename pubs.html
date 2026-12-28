@@ -2,17 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.4.550">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Selected papers and preprints from the Patel Group at Harvard Medical School.">
 
-<title>Chirag Patel’s Group -</title>
+<title>Publications – Patel Group, Harvard Medical School</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -29,15 +36,17 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6dbf5e9800dabcf9115ed320df0fb550.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -56,31 +65,47 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-main-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-publications-list .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-section','listing-id','listing-intro','listing-papers',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-section","listing-id","listing-intro","listing-papers"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-main-listing'] = new List('listing-main-listing', options);
+    window['quarto-listings']['listing-publications-list'] = new List('listing-publications-list', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
+  
 
-  window.addEventListener('hashchange',() => {
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-essays-list .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-website','listing-updated','listing-format','listing-editor','listing-engines','listing-language','listing-title','listing-description','listing-author','listing-aliases','listing-credit','listing-date','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-headline','listing-outlet',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-updated","listing-format","listing-editor","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-aliases","listing-credit","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-headline","listing-outlet"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-essays-list'] = new List('listing-essays-list', options);
+
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
-  })
+  });
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QRGRZ5HCRW"></script>
 
@@ -92,8 +117,8 @@ gtag('js', new Date());
 gtag('config', 'G-QRGRZ5HCRW', { 'anonymize_ip': true});
 </script>
 
-  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -106,7 +131,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -123,17 +148,29 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
-<link rel="alternate" type="application/rss+xml" title="Chirag Patel's Group" href="pubs.xml" data-external="1"></head>
+<link rel="alternate" type="application/rss+xml" title="Patel Group, Harvard Medical School" href="pubs.xml" data-external="1"><meta property="og:title" content="Publications">
+<meta property="og:description" content="Selected papers and preprints from the Patel Group at Harvard Medical School.">
+<meta property="og:image" content="https://www.chiragjpgroup.org/img/papers/random-features.webp">
+<meta property="og:site_name" content="Patel Group, Harvard Medical School">
+<meta property="og:image:alt" content="">
+<meta name="twitter:title" content="Publications">
+<meta name="twitter:description" content="Selected papers and preprints from the Patel Group at Harvard Medical School.">
+<meta name="twitter:image" content="https://www.chiragjpgroup.org/img/papers/random-features.webp">
+<meta name="twitter:creator" content="@chiragjp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="">
+<link rel="canonical" href="https://www.chiragjpgroup.org/pubs.html">
+</head>
 
-<body class="nav-fixed">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Chirag Patel’s Group</span>
+    <span class="navbar-title">Patel Group</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -142,182 +179,410 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./members.html"> 
-<span class="menu-text">The Group</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./resources.html"> 
-<span class="menu-text">Resources</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link active" href="./pubs.html" aria-current="page"> 
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="./members.html"> 
+<span class="menu-text">People</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/chiragjp"> <i class="bi bi-twitter" role="img" aria-label="Twitter">
-</i> 
-<span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./resources.html"> 
+<span class="menu-text">Tools and data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./join.html"> 
+<span class="menu-text">Join us</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
-          <div class="quarto-navbar-tools">
+            <div class="quarto-navbar-tools">
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar" tabindex="-1">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul class="collapse">
-  <li><a href="#mapping-the-global-exposome-phenome" id="toc-mapping-the-global-exposome-phenome" class="nav-link active" data-scroll-target="#mapping-the-global-exposome-phenome">Mapping the Global Exposome-Phenome</a></li>
-  <li><a href="#precision-prevention-predictive-modeling" id="toc-precision-prevention-predictive-modeling" class="nav-link" data-scroll-target="#precision-prevention-predictive-modeling">Precision Prevention &amp; Predictive Modeling</a></li>
-  <li><a href="#foundational-meta-science-robustness" id="toc-foundational-meta-science-robustness" class="nav-link" data-scroll-target="#foundational-meta-science-robustness">Foundational Meta-Science &amp; Robustness</a></li>
-  <li><a href="#future-directions-from-observation-to-translation" id="toc-future-directions-from-observation-to-translation" class="nav-link" data-scroll-target="#future-directions-from-observation-to-translation">Future Directions: From Observation to Translation</a></li>
-  <li><a href="#op-eds" id="toc-op-eds" class="nav-link" data-scroll-target="#op-eds">Op-eds</a></li>
-  <li><a href="#publication-list" id="toc-publication-list" class="nav-link" data-scroll-target="#publication-list">Publication List</a></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
 
 
 
 
-<p>Our work spans from developing foundational meta-science methods to high-resolution mapping of the human exposome and personal health trajectories.</p>
-<section id="mapping-the-global-exposome-phenome" class="level2">
-<h2 class="anchored" data-anchor-id="mapping-the-global-exposome-phenome">Mapping the Global Exposome-Phenome</h2>
-<p><strong><a href="https://www.nature.com/articles/s41588-018-0313-7">An Atlas of Genetic and Environmental Contributions to 560 Phenotypes</a></strong> <em>Lakhani et al., Nature Genetics, 2019</em> By repurposing U.S. insurance claims, we created a “shared exposome atlas” showing that non-genetic factors are significant drivers of most common diseases.<br>
-<a href="https://www.nature.com/articles/s41588-018-0313-7/metrics">Altmetric: 874</a></p>
-<p><strong><a href="https://doi.org/10.1016/j.chom.2019.07.008">The Landscape of Genetic Content in the Human Microbiome</a></strong> <em>Tierney et al., Cell Host &amp; Microbe, 2019</em> Moved beyond species-level taxonomy to a gene-centric view of the microbiome, treating microbial genes as a functional ’omics layer for precision medicine.</p>
-<p><strong><a href="https://doi.org/10.1038/s41591-026-0000-0">An Atlas of Exposome-Phenome Associations</a></strong> <em>Patel et al., Nature Medicine, 2026 (In Press)</em> A decade of research synthesized into a single characterization of the “architecture” of how the environment relates to the clinical phenome, serving as a blueprint for the <strong>NEXUS</strong> consortium.</p>
-<hr>
+<div class="lab oa"><a class="lab-skip" href="#list">Skip to the list</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="ls-main"><div class="ls-head"><h1>Publications</h1><p class="lede">A selection of our papers, grouped by the questions we ask. Preprints have not been peer reviewed.</p><nav class="ls-jump" aria-label="Sections"><a href="#exposome">The exposome</a><a href="#ai">AI for discovery</a><a href="#meta">Meta-research</a><a href="#precision">Precision intervention</a><a href="#data">Shared data</a><a href="#essays">Essays</a></nav></div><div id="list">
+<div id="listing-publications-list" class="quarto-listing quarto-listing-container-custom">
+
+<section class="pb-group" id="exposome"><div class="pb-head"><h2>The exposome</h2><p>How do diet, pollutants, infections and habits relate to health when we study them together?</p></div>
+<ul class="pb-list">
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41591-026-04266-0" tabindex="-1" aria-hidden="true"><img src="img/papers/atlas.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41591-026-04266-0">An atlas of exposome–phenome associations in health and disease risk</a></h3>
+<p class="say">We tested 619 exposures against 305 measures of health in a US national survey.</p>
+<p class="cite">Patel CJ, Ioannidis JPA, Manrai AK. <i>Nature Medicine</i>, 2026</p>
+<p class="more"><a href="stories/atlas.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41591-026-04266-0" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.64898/2026.02.23.707541" tabindex="-1" aria-hidden="true"><img src="img/papers/oral-microbiome.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">In press</p>
+<h3><a href="https://doi.org/10.64898/2026.02.23.707541">The oral microbiome is a population-scale readout of the exposome, age, and systemic health</a></h3>
+<p class="say">We looked at how bacteria in the mouth track with exposures, age and health in 9,847 people.</p>
+<p class="cite">Cho B, Kostic AD, Tierney BT, Patel CJ. <i>Cell Host &amp; Microbe</i>, in press</p>
+<p class="more"><a href="stories/microbiome.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.64898/2026.02.23.707541" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1002/alz.71842" tabindex="-1" aria-hidden="true"><img src="img/papers/dementia-exposome.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1002/alz.71842">Exposome-wide association study and predictive risk score for incident Alzheimer’s disease and related dementias</a></h3>
+<p class="say">We tested 193 exposures for links to later dementia in the UK Biobank.</p>
+<p class="cite">Li C, Zhao C, Lan Y, and colleagues. <i>Alzheimer’s &amp; Dementia</i>, 2026</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1002/alz.71842" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1021/acs.est.5c03658" tabindex="-1" aria-hidden="true"><img src="img/papers/heat.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1021/acs.est.5c03658">Developing a spatiotemporal repository of extreme heat and cold exposure in the United States for precision public health research</a></h3>
+<p class="say">GridEX estimates heat and cold exposure on a 500 meter grid.</p>
+<p class="cite">Fard P, Hügel J, Keivabu RC, and colleagues. <i>Environmental Science &amp; Technology</i>, 2025</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1021/acs.est.5c03658" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1101/2025.05.07.25327178" tabindex="-1" aria-hidden="true"><img src="img/papers/proteome.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Preprint</p>
+<h3><a href="https://doi.org/10.1101/2025.05.07.25327178">Human plasma proteomics links modifiable lifestyle exposome to disease risk</a></h3>
+<p class="say">We asked which blood proteins track with smoking, activity, diet and neighborhood.</p>
+<p class="cite">Isaac S, Ellis RJ, Jee YH, and colleagues. <i>medRxiv</i>, 2025</p>
+<p class="more"><a href="stories/proteomics.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.05.07.25327178" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1093/exposome/osae001" tabindex="-1" aria-hidden="true"><img src="img/papers/exwas-guide.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1093/exposome/osae001">Decoding the exposome: data science methodologies and implications in exposome-wide association studies (ExWASs)</a></h3>
+<p class="say">A guide to designing and reading exposome-wide association studies.</p>
+<p class="cite">Chung MK, House JS, Akhtari FS, and colleagues. <i>Exposome</i>, 2024</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1093/exposome/osae001" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41588-018-0313-7" tabindex="-1" aria-hidden="true"><img src="img/papers/genes.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41588-018-0313-7">Repurposing large health insurance claims data to estimate genetic and environmental contributions in 560 phenotypes</a></h3>
+<p class="say">Twins and siblings in insurance records helped us estimate the role of genes and shared surroundings.</p>
+<p class="cite">Lakhani CM, Tierney BT, Manrai AK, Yang J, Visscher PM, Patel CJ. <i>Nature Genetics</i>, 2019</p>
+<p class="more"><a href="stories/genes.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41588-018-0313-7" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1021/acs.est.8b01467" tabindex="-1" aria-hidden="true"><img src="img/papers/couples.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1021/acs.est.8b01467">Toward capturing the exposome: exposure biomarker variability and coexposure patterns in the shared environment</a></h3>
+<p class="say">We compared 128 chemicals in 501 couples who shared a home.</p>
+<p class="cite">Chung MK, Kannan K, Louis GM, Patel CJ. <i>Environmental Science &amp; Technology</i>, 2018</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1021/acs.est.8b01467" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1371/journal.pone.0010746" tabindex="-1" aria-hidden="true"><img src="img/papers/ewas-2010.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1371/journal.pone.0010746">An Environment-Wide Association Study (EWAS) on type 2 diabetes mellitus</a></h3>
+<p class="say">Our first study to test many exposures together, with 266 environmental factors and one disease.</p>
+<p class="cite">Patel CJ, Bhattacharya J, Butte AJ. <i>PLoS ONE</i>, 2010</p>
+<p class="more"><a href="stories/atlas.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1371/journal.pone.0010746" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+</ul></section>
+
+<section class="pb-group" id="ai"><div class="pb-head"><h2>AI for discovery</h2><p>What can machine learning find in proteins, cells, images and microbes that simpler methods miss?</p></div>
+<ul class="pb-list">
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41467-026-77651-5" tabindex="-1" aria-hidden="true"><img src="img/papers/single-cell.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41467-026-77651-5">Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease</a></h3>
+<p class="say">We used about 4.2 million brain cell nuclei to look for genes that help predict Alzheimer’s disease.</p>
+<p class="cite">Madduri AV, Ellis RJ, Lakhani CM, Bennett DA, Patel CJ. <i>Nature Communications</i>, 2026</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41467-026-77651-5" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1101/2025.11.29.691286" tabindex="-1" aria-hidden="true"><img src="img/papers/pcrr.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Preprint</p>
+<h3><a href="https://doi.org/10.1101/2025.11.29.691286">Protein Compositional Ratio Representation (PCRR) systematically improves human disease prediction</a></h3>
+<p class="say">We tested if ratios between proteins predict disease better than single proteins.</p>
+<p class="cite">Madduri AV, Ellis RJ, Patel CJ. <i>bioRxiv</i>, 2025</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.11.29.691286" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://arxiv.org/abs/2411.10574" tabindex="-1" aria-hidden="true"><img src="img/papers/random-features.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Preprint</p>
+<h3><a href="https://arxiv.org/abs/2411.10574">Random feature baselines provide distributional performance and feature selection benchmarks for clinical and ’omic machine learning</a></h3>
+<p class="say">In two published cases, randomly chosen proteins predicted disease about as well as the selected ones.</p>
+<p class="cite">Ellis RJ, Airaud A, Patel CJ. <i>arXiv</i>, 2024</p>
+
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41467-022-29525-9" tabindex="-1" aria-hidden="true"><img src="img/papers/abdominal-age.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41467-022-29525-9">Using deep learning to predict abdominal age from liver and pancreas magnetic resonance images</a></h3>
+<p class="say">A model estimated a person’s age from scans of the liver and pancreas.</p>
+<p class="cite">Le Goallec A, Diai S, Collin S, Prost JB, Vincent T, Patel CJ. <i>Nature Communications</i>, 2022</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41467-022-29525-9" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41467-021-23029-8" tabindex="-1" aria-hidden="true"><img src="img/papers/gut-genes.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41467-021-23029-8">Gene-level metagenomic architectures across diseases yield high-resolution microbiome diagnostic indicators</a></h3>
+<p class="say">We linked more than a million microbial features to seven health conditions.</p>
+<p class="cite">Tierney BT, Tan Y, Kostic AD, Patel CJ. <i>Nature Communications</i>, 2021</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41467-021-23029-8" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+</ul></section>
+
+<section class="pb-group" id="meta"><div class="pb-head"><h2>Meta-research</h2><p>How much does an answer depend on the way we analyze the data?</p></div>
+<ul class="pb-list">
+
+<li><a class="pb-pic" href="https://doi.org/10.64898/2026.08.28.26361666" tabindex="-1" aria-hidden="true"><img src="img/papers/acetaminophen.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">In press</p>
+<h3><a href="https://doi.org/10.64898/2026.08.28.26361666">Testing claimed associations of prenatal acetaminophen with neurodevelopmental disorders: re-analysis using bias-correction methods</a></h3>
+<p class="say">We re-analyzed studies from an earlier review with methods that correct for publication bias.</p>
+<p class="cite">Grover A, Reis-Pardal J, Ellis RJ, Ioannidis JPA, Patel CJ. <i>International Journal of Epidemiology</i>, in press</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.64898/2026.08.28.26361666" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41467-025-64497-6" tabindex="-1" aria-hidden="true"><img src="img/papers/teddy.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41467-025-64497-6">Specification curve analysis of the TEDDY study reveals large variation in microbiome-based T1D predictive performance</a></h3>
+<p class="say">We tried 11,189 ways to predict type 1 diabetes from gut microbes.</p>
+<p class="cite">Zimmerman S, Tierney BT, Nguyen VK, Kostic AD, Patel CJ. <i>Nature Communications</i>, 2025</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41467-025-64497-6" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1126/sciadv.adn0671" tabindex="-1" aria-hidden="true"><img src="img/papers/covid-models.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1126/sciadv.adn0671">Epidemic outcomes following government responses to COVID-19: insights from nearly 100,000 models</a></h3>
+<p class="say">We found no clear pattern linking government responses to outcomes across 99,736 models.</p>
+<p class="cite">Bendavid E, Patel CJ. <i>Science Advances</i>, 2024</p>
+<p class="more"><a href="stories/vibration.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1126/sciadv.adn0671" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1186/s12916-024-03424-w" tabindex="-1" aria-hidden="true"><img src="img/papers/dementia-curves.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1186/s12916-024-03424-w">Specification curve analysis to identify heterogeneity in risk factors for dementia: findings from the UK Biobank</a></h3>
+<p class="say">We tested how much dementia risk estimates change across 5,357 analyses.</p>
+<p class="cite">Luo R, Zeraatkar D, Glymour M, Ellis RJ, Estiri H, Patel CJ. <i>BMC Medicine</i>, 2024</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1186/s12916-024-03424-w" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1016/j.jclinepi.2024.111278" tabindex="-1" aria-hidden="true"><img src="img/papers/red-meat.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1016/j.jclinepi.2024.111278">Grilling the data: application of specification curve analysis to red meat and all-cause mortality</a></h3>
+<p class="say">Most of 1,208 analyses of red meat and death were not statistically significant.</p>
+<p class="cite">Wang Y, Pitre T, Wallach JD, and colleagues. <i>Journal of Clinical Epidemiology</i>, 2024</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1016/j.jclinepi.2024.111278" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1371/journal.pbio.3001556" tabindex="-1" aria-hidden="true"><img src="img/papers/microbe-consistency.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1371/journal.pbio.3001556">Systematically assessing microbiome-disease associations identifies drivers of inconsistency in metagenomic research</a></h3>
+<p class="say">We checked 581 published links between gut microbes and disease under many models.</p>
+<p class="cite">Tierney BT, Tan Y, Yang Z, and colleagues. <i>PLOS Biology</i>, 2022</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1371/journal.pbio.3001556" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1371/journal.pbio.3001398" tabindex="-1" aria-hidden="true"><img src="img/papers/voe-tool.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1371/journal.pbio.3001398">Leveraging vibration of effects analysis for robust discovery in observational biomedical data science</a></h3>
+<p class="say">A tool that fits many models and shows how the results vary.</p>
+<p class="cite">Tierney BT, Anderson E, Tan Y, and colleagues. <i>PLOS Biology</i>, 2021</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1371/journal.pbio.3001398" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1016/j.jclinepi.2015.05.029" tabindex="-1" aria-hidden="true"><img src="img/papers/vibration.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1016/j.jclinepi.2015.05.029">Assessment of vibration of effects due to model specification can demonstrate the instability of observational associations</a></h3>
+<p class="say">We measured how much an association moves when the adjustments change.</p>
+<p class="cite">Patel CJ, Burford B, Ioannidis JPA. <i>Journal of Clinical Epidemiology</i>, 2015</p>
+<p class="more"><a href="stories/vibration.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1016/j.jclinepi.2015.05.029" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+</ul></section>
+
+<section class="pb-group" id="precision"><div class="pb-head"><h2>Precision intervention</h2><p>Which measures may help predict disease, and which changes may help whom?</p></div>
+<ul class="pb-list">
+
+<li><a class="pb-pic" href="https://doi.org/10.1101/2025.11.19.25340533" tabindex="-1" aria-hidden="true"><img src="img/papers/alzheimers.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">In press</p>
+<h3><a href="https://doi.org/10.1101/2025.11.19.25340533">Prognostic performance across Alzheimer’s biomarkers, multi-modal physiological measures, and clinical history in asymptomatic individuals</a></h3>
+<p class="say">We compared Alzheimer’s biomarkers with a simple set of risk factors.</p>
+<p class="cite">Ellis RJ, Airaud A, Jasodanand VH, and colleagues. <i>Lancet Digital Health</i>, in press</p>
+<p class="more"><a href="stories/alzheimers.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.11.19.25340533" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1101/2025.09.26.25336579" tabindex="-1" aria-hidden="true"><img src="img/papers/mapd.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Preprint</p>
+<h3><a href="https://doi.org/10.1101/2025.09.26.25336579">Assessing type 2 diabetes and GLP-1 agonist response trajectories with a proteomic atlas of glycemic stages</a></h3>
+<p class="say">We followed blood proteins across the stages of diabetes and during treatment.</p>
+<p class="cite">Tangirala S, Isaac S, Gehad Y, and colleagues. <i>medRxiv</i>, 2025</p>
+<p class="more"><a href="stories/mapd.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.09.26.25336579" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://arxiv.org/abs/2510.04386" tabindex="-1" aria-hidden="true"><img src="img/papers/glucose.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Preprint</p>
+<h3><a href="https://arxiv.org/abs/2510.04386">SSM-CGM: interpretable state-space forecasting model of continuous glucose monitoring for personalized diabetes management</a></h3>
+<p class="say">A model that uses wearable data to forecast glucose.</p>
+<p class="cite">Isaac S, Collin Y, Patel CJ. <i>arXiv</i>, 2025</p>
+<p class="more"><a href="stories/glucose.html">Read the story</a><a href="https://arxiv.org/abs/2610.28976">Follow-up preprint, 2026</a></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/s41467-023-44047-8" tabindex="-1" aria-hidden="true"><img src="img/papers/copd.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/s41467-023-44047-8">Prediction and stratification of longitudinal risk for chronic obstructive pulmonary disease across smoking behaviors</a></h3>
+<p class="say">We built a risk score for lung disease from social and environmental factors.</p>
+<p class="cite">He Y, Qian DC, Diao JA, and colleagues. <i>Nature Communications</i>, 2023</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41467-023-44047-8" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1007/s00125-023-06001-7" tabindex="-1" aria-hidden="true"><img src="img/papers/activity-timing.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1007/s00125-023-06001-7">Association between timing and consistency of physical activity and type 2 diabetes: a cohort study on participants of the UK Biobank</a></h3>
+<p class="say">We asked if the time of day people are active relates to later diabetes.</p>
+<p class="cite">Tian C, Bürki C, Westerman KE, Patel CJ. <i>Diabetologia</i>, 2023</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1007/s00125-023-06001-7" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.2337/dc20-2049" tabindex="-1" aria-hidden="true"><img src="img/papers/polyexposure.svg" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.2337/dc20-2049">Comparisons of polyexposure, polygenic, and clinical risk scores in risk prediction of type 2 diabetes</a></h3>
+<p class="say">We compared scores built from exposures, genes and clinical factors.</p>
+<p class="cite">He Y, Lakhani CM, Rasooly D, Manrai AK, Tzoulaki I, Patel CJ. <i>Diabetes Care</i>, 2021</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.2337/dc20-2049" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+</ul></section>
+
+<section class="pb-group" id="data"><div class="pb-head"><h2>Shared data</h2><p>Papers that describe data others can use.</p></div>
+<ul class="pb-list">
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/sdata.2017.29" tabindex="-1" aria-hidden="true"><img src="img/papers/repodb.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/sdata.2017.29">A standard database for drug repositioning</a></h3>
+<p class="say">repoDB lists drugs that were approved and drugs that failed.</p>
+<p class="cite">Brown AS, Patel CJ. <i>Scientific Data</i>, 2017</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/sdata.2017.29" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+<li><a class="pb-pic" href="https://doi.org/10.1038/sdata.2016.96" tabindex="-1" aria-hidden="true"><img src="img/papers/nhanes.webp" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status">Published</p>
+<h3><a href="https://doi.org/10.1038/sdata.2016.96">A database of human exposomes and phenomes from the US National Health and Nutrition Examination Survey</a></h3>
+<p class="say">A merged and cleaned version of four waves of a national health survey.</p>
+<p class="cite">Patel CJ, Pho N, McDuffie M, and colleagues. <i>Scientific Data</i>, 2016</p>
+<p class="more"><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/sdata.2016.96" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></p>
+</div></li>
+
+</ul></section>
+
+<details class="pb-credits"><summary>Where the images come from</summary><ul>
+<li><a href="https://doi.org/10.1038/s41591-026-04266-0">An atlas of exposome–phenome associations in health and disease risk</a>. Cropped from Figure 4, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.64898/2026.02.23.707541">The oral microbiome is a population-scale readout of the exposome, age, and systemic health</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1002/alz.71842">Exposome-wide association study and predictive risk score for incident Alzheimer’s disease and related dementias</a>. Cropped from Figure 1, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1021/acs.est.5c03658">Developing a spatiotemporal repository of extreme heat and cold exposure in the United States for precision public health research</a>. Figure 4, unchanged, CC BY-NC-ND 4.0.</li>
+<li><a href="https://doi.org/10.1101/2025.05.07.25327178">Human plasma proteomics links modifiable lifestyle exposome to disease risk</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1093/exposome/osae001">Decoding the exposome: data science methodologies and implications in exposome-wide association studies (ExWASs)</a>. Figure 1, CC BY-NC 4.0.</li>
+<li><a href="https://doi.org/10.1038/s41588-018-0313-7">Repurposing large health insurance claims data to estimate genetic and environmental contributions in 560 phenotypes</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1021/acs.est.8b01467">Toward capturing the exposome: exposure biomarker variability and coexposure patterns in the shared environment</a>. Figure 2, unchanged, ACS AuthorChoice CC BY-NC-ND.</li>
+<li><a href="https://doi.org/10.1371/journal.pone.0010746">An Environment-Wide Association Study (EWAS) on type 2 diabetes mellitus</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1038/s41467-026-77651-5">Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease</a>. Cropped from Figure 1, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1101/2025.11.29.691286">Protein Compositional Ratio Representation (PCRR) systematically improves human disease prediction</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://arxiv.org/abs/2411.10574">Random feature baselines provide distributional performance and feature selection benchmarks for clinical and ’omic machine learning</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1038/s41467-022-29525-9">Using deep learning to predict abdominal age from liver and pancreas magnetic resonance images</a>. Cropped from Figure 3, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1038/s41467-021-23029-8">Gene-level metagenomic architectures across diseases yield high-resolution microbiome diagnostic indicators</a>. Cropped from Figure 5, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.64898/2026.08.28.26361666">Testing claimed associations of prenatal acetaminophen with neurodevelopmental disorders: re-analysis using bias-correction methods</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1038/s41467-025-64497-6">Specification curve analysis of the TEDDY study reveals large variation in microbiome-based T1D predictive performance</a>. Figure 2, unchanged, CC BY-NC-ND 4.0.</li>
+<li><a href="https://doi.org/10.1126/sciadv.adn0671">Epidemic outcomes following government responses to COVID-19: insights from nearly 100,000 models</a>. Cropped from Figure 2, CC BY-NC 4.0.</li>
+<li><a href="https://doi.org/10.1186/s12916-024-03424-w">Specification curve analysis to identify heterogeneity in risk factors for dementia: findings from the UK Biobank</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2024.111278">Grilling the data: application of specification curve analysis to red meat and all-cause mortality</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1371/journal.pbio.3001556">Systematically assessing microbiome-disease associations identifies drivers of inconsistency in metagenomic research</a>. Cropped from Figure 3, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1371/journal.pbio.3001398">Leveraging vibration of effects analysis for robust discovery in observational biomedical data science</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2015.05.029">Assessment of vibration of effects due to model specification can demonstrate the instability of observational associations</a>. Drawn by us from public NHANES data.</li>
+<li><a href="https://doi.org/10.1101/2025.11.19.25340533">Prognostic performance across Alzheimer’s biomarkers, multi-modal physiological measures, and clinical history in asymptomatic individuals</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1101/2025.09.26.25336579">Assessing type 2 diabetes and GLP-1 agonist response trajectories with a proteomic atlas of glycemic stages</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://arxiv.org/abs/2510.04386">SSM-CGM: interpretable state-space forecasting model of continuous glucose monitoring for personalized diabetes management</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1038/s41467-023-44047-8">Prediction and stratification of longitudinal risk for chronic obstructive pulmonary disease across smoking behaviors</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1007/s00125-023-06001-7">Association between timing and consistency of physical activity and type 2 diabetes: a cohort study on participants of the UK Biobank</a>. Cropped from Figure 2, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.2337/dc20-2049">Comparisons of polyexposure, polygenic, and clinical risk scores in risk prediction of type 2 diabetes</a>. Drawn by us from the paper's numbers.</li>
+<li><a href="https://doi.org/10.1038/sdata.2017.29">A standard database for drug repositioning</a>. Cropped from Figure 1, CC BY 4.0.</li>
+<li><a href="https://doi.org/10.1038/sdata.2016.96">A database of human exposomes and phenomes from the US National Health and Nutrition Examination Survey</a>. Cropped from Figure 1, CC BY 4.0.</li>
+</ul></details>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div><section class="pb-ops" id="essays"><h2>Essays</h2>
+<div id="listing-essays-list" class="quarto-listing quarto-listing-container-custom">
+<ul>
+<li><a href="https://www.statnews.com/2024/06/05/100000-models-not-much-was-learned-stopping-covid-19-pandemic/">Haven’t we learned anything about stopping pandemics?</a><small>Bendavid and Patel, STAT News, 2024. <a href="./posts/oped.html">Read it on this site</a></small></li>
+<li><a href="./posts/exwas.html">Exposure-wide associations to map exposures to phenotypes</a><small>Patel, 2024.</small></li></ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
-<section id="precision-prevention-predictive-modeling" class="level2">
-<h2 class="anchored" data-anchor-id="precision-prevention-predictive-modeling">Precision Prevention &amp; Predictive Modeling</h2>
-<p><strong><a href="https://doi.org/10.2337/dc20-2134">Polyexposure Scores in Risk Prediction of Type 2 Diabetes</a></strong> <em>He et al., Diabetes Care, 2021</em> Formalized “polyexposure risk scores” as a clinical counterpart to genetics, quantifying how much incremental information the exposome adds to diabetes prediction.</p>
-<p><strong><a href="https://doi.org/10.1038/s41467-022-29615-9">Using Deep Learning to Predict Abdominal Age from MRI</a></strong> <em>Le Goallec et al., Nature Communications, 2022</em> Developed AI to predict “organ-specific age,” linking structural changes in the liver and pancreas to metabolic and cardiometabolic risk.</p>
-<p><strong><a href="https://doi.org/10.1007/s00125-023-05991-w">Timing and Consistency of Physical Activity</a></strong> <em>Tian et al., Diabetologia, 2023</em> Proved that high-resolution behavioral timing (accelerometry) is a critical, modifiable risk factor for diabetes, informing precision lifestyle guidance.<br>
-<a href="https://link.springer.com/article/10.1007/s00125-023-05991-w">Altmetric: 630</a></p>
-<hr>
-</section>
-<section id="foundational-meta-science-robustness" class="level2">
-<h2 class="anchored" data-anchor-id="foundational-meta-science-robustness">Foundational Meta-Science &amp; Robustness</h2>
-<p><strong><a href="https://doi.org/10.1016/j.jclinepi.2015.03.029">Vibration of Effects in Observational Research</a></strong> <em>Patel et al., J Clin Epidemiol, 2015</em> Introduced the “Vibration of Effects” (VoE) framework to quantify how statistical choices change study outcomes. This paper underpins our group’s focus on reproducible research.</p>
-<p><strong><a href="https://doi.org/10.1371/journal.pbio.3001556">Systematically Assessing Drivers of Inconsistency in Metagenomics</a></strong> <em>Tierney et al., PLoS Biology, 2022</em> We re-analyzed 581 microbiome–disease associations to demonstrate how analytic choices drive conflicting results, providing a template for robust discovery in high-dimensional data.</p>
-<p><strong><a href="https://www.science.org/doi/10.1126/sciadv.adn0671">Epidemic outcomes following government responses to COVID-19: Insights from nearly 100,000 models</a></strong> The extent to which responses—such as school closures—were associated with changes in COVID-19 outcomes remains unsettled. Here we use a meta-research approach to examine robustness of findings of government responses. <a href="https://scienceadvances.altmetric.com/details/164234372">Altmetric: 1706</a></p>
-<hr>
-</section>
-<section id="future-directions-from-observation-to-translation" class="level2">
-<h2 class="anchored" data-anchor-id="future-directions-from-observation-to-translation">Future Directions: From Observation to Translation</h2>
-<p><strong><a href="https://arxiv.org/abs/2510.04386">Personalized Glucose Trajectories (SSM-CGM)</a></strong> <em>Isaac et al., arXiv, 2025 (NeurIPS Workshop)</em> A “state-space” machine learning model that allows individuals to run “what-if” simulations on how their behavior affects blood sugar in real-time.</p>
-<p><strong><a href="https://doi.org/10.1101/2025.05.07.25327178v1">Plasma Proteomics &amp; Lifestyle Exposome</a></strong> <em>Isaac et al., medRxiv, 2025</em> Developed the Human Exposomic Architecture of the Proteome (HEAP) to show how lifestyle modifications target the same biological pathways as modern therapeutics.</p>
-<p><strong><a href="https://doi.org/10.1101/2025.11.19.25340533">Exposome vs.&nbsp;Biomarkers in Alzheimer’s Prognosis</a></strong> <em>Ellis et al., medRxiv, 2025</em> A head-to-head comparison proving that low-cost, scalable assessments of modifiable risk are as effective as invasive biomarkers for AD screening in asymptomatic populations.</p>
-</section>
-<section id="op-eds" class="level1">
-<h1>Op-eds</h1>
-<div id="listing-main-listing" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-date-sort="1717732800000" data-listing-file-modified-sort="1746976340402" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1294">
-<a href="./posts/oped.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img src="img/sciadv.adn0671-f2.jpg" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title" data-anchor-id="op-eds">
-A multiverse approach to examine government policies in COVID-19
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Jun 7, 2024
-</div>
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-date-sort="1717041600000" data-listing-file-modified-sort="1728257939119" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="544">
-<a href="./posts/exwas.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img src="img/corrglobe.jpeg" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Exposure-wide associations to map exposures to phenotypes
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-May 30, 2024
-</div>
-</div>
-</div>
-</div>
-</a>
-</div>
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
-<section id="publication-list" class="level1">
-<h1>Publication List</h1>
-<p>Check out <a href="https://connects.catalyst.harvard.edu/Profiles/display/Person/122979">Harvard Catalyst</a> or <a href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ&amp;hl=en&amp;authuser=1" title="Google Scholar for Chirag Patel's group">Google Scholar</a> for an updated list!</p>
+<p class="ls-end"><a href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ">Full list on Google Scholar</a><a href="https://connects.catalyst.harvard.edu/Profiles/display/Person/122979">Full list on Harvard Catalyst</a></p></div></div>
 
 
 
-</section>
 
-</main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
-window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
-    }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
       }
+      return false;
     }
-    return false;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button', {
-    text: function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
@@ -325,162 +590,247 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       }
       return codeEl.innerText;
     }
-  });
-  clipboard.on('success', function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copied!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copied!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  });
-  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-    const config = {
-      allowHTML: true,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start',
-    };
-    if (contentFn) {
-      config.content = contentFn;
-    }
-    if (onTriggerFn) {
-      config.onTrigger = onTriggerFn;
-    }
-    if (onUntriggerFn) {
-      config.onUntrigger = onUntriggerFn;
-    }
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      return note.innerHTML;
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
     });
-  }
-  const xrefs = window.document.querySelectorAll('a.quarto-xref');
-  const processXRef = (id, note) => {
-    // Strip column container classes
-    const stripColumnClz = (el) => {
-      el.classList.remove("page-full", "page-columns");
-      if (el.children) {
-        for (const child of el.children) {
-          stripColumnClz(child);
-        }
-      }
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
     }
-    stripColumnClz(note)
-    if (id === null || id.startsWith('sec-')) {
-      // Special case sections, only their first couple elements
-      const container = document.createElement("div");
-      if (note.children && note.children.length > 2) {
-        container.appendChild(note.children[0].cloneNode(true));
-        for (let i = 1; i < note.children.length; i++) {
-          const child = note.children[i];
-          if (child.tagName === "P" && child.innerText === "") {
-            continue;
-          } else {
-            container.appendChild(child.cloneNode(true));
-            break;
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/www\.chiragjpgroup\.org");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
           }
         }
-        if (window.Quarto?.typesetMath) {
-          window.Quarto.typesetMath(container);
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
         }
-        return container.innerHTML
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
       } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        return note.innerHTML;
-      }
-    } else {
-      // Remove any anchor links if they are present
-      const anchorLink = note.querySelector('a.anchorjs-link');
-      if (anchorLink) {
-        anchorLink.remove();
-      }
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(note);
-      }
-      // TODO in 1.5, we should make sure this works without a callout special case
-      if (note.classList.contains("callout")) {
-        return note.outerHTML;
-      } else {
-        return note.innerHTML;
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
       }
     }
-  }
-  for (var i=0; i<xrefs.length; i++) {
-    const xref = xrefs[i];
-    tippyHover(xref, undefined, function(instance) {
-      instance.disable();
-      let url = xref.getAttribute('href');
-      let hash = undefined; 
-      if (url.startsWith('#')) {
-        hash = url;
-      } else {
-        try { hash = new URL(url).hash; } catch {}
-      }
-      if (hash) {
-        const id = hash.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note !== null) {
-          try {
-            const html = processXRef(id, note.cloneNode(true));
-            instance.setContent(html);
-          } finally {
-            instance.enable();
-            instance.show();
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
           }
         } else {
-          // See if we can fetch this
-          fetch(url.split('#')[0])
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.getElementById(id);
+            const note = htmlDoc.querySelector('main.content');
             if (note !== null) {
-              const html = processXRef(id, note);
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -488,65 +838,55 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             instance.show();
           });
         }
-      } else {
-        // See if we can fetch a full url (with no hash to target)
-        // This is a special case and we should probably do some content thinning / targeting
-        fetch(url)
-        .then(res => res.text())
-        .then(html => {
-          const parser = new DOMParser();
-          const htmlDoc = parser.parseFromString(html, "text/html");
-          const note = htmlDoc.querySelector('main.content');
-          if (note !== null) {
-            // This should only happen for chapter cross references
-            // (since there is no id in the URL)
-            // remove the first header
-            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-              note.children[0].remove();
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
             }
-            const html = processXRef(null, note);
-            instance.setContent(html);
-          } 
-        }).finally(() => {
-          instance.enable();
-          instance.show();
-        });
-      }
-    }, function(instance) {
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
             const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
             const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
             let div = window.document.getElementById("code-annotation-line-highlight");
             if (div === null) {
               div = window.document.createElement("div");
@@ -554,9 +894,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
               div.style.position = 'absolute';
               parent.appendChild(div);
             }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            div.style.left = 0;
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
             let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
             if (gutterDiv === null) {
               gutterDiv = window.document.createElement("div");
@@ -566,144 +904,123 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
               const gutter = codeCell.querySelector('.code-annotation-gutter');
               gutter.appendChild(gutterDiv);
             }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
           }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-        // Handle positioning of the toggle
-    window.addEventListener(
-      "resize",
-      throttle(() => {
-        elRect = undefined;
-        if (selectedAnnoteEl) {
-          selectCodeLines(selectedAnnoteEl);
-        }
-      }, 10)
-    );
-    function throttle(fn, ms) {
-    let throttle = false;
-    let timer;
-      return (...args) => {
-        if(!throttle) { // first call gets through
-            fn.apply(this, args);
-            throttle = true;
-        } else { // all the others get throttled
-            if(timer) clearTimeout(timer); // cancel #2
-            timer = setTimeout(() => {
-              fn.apply(this, args);
-              timer = throttle = false;
-            }, ms);
-        }
-      };
-    }
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
         };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
           }
-          popup.appendChild(citeDiv);
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
         });
-        return popup.innerHTML;
-      });
+      }
     }
-  }
-});
-</script>
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="https://dbmi.hms.harvard.edu/people/chirag-patel">
-<p>© Chirag J Patel</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ">
-<p>Google Scholar</p>
-</a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/chiragjp">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/chiragjp">
-      <i class="bi bi-twitter" role="img" aria-label="Twitter">
-</i> 
-    </a>
-  </li>  
-</ul>
-    </div>   
+<p><a href="https://x.com/chiragjp">@chiragjp</a> <a href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ">Google Scholar</a> <a href="https://github.com/chiragjp">GitHub</a> <a href="https://dbmi.hms.harvard.edu/people/chirag-patel">Harvard Medical School</a> <span class="upd">Updated December 28, 2026</span></p>
+</div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
-    </div>
+<p><img src="./img/logo.png" class="img-fluid" alt="Patel Group logo: six circles joined to one in the center" width="52"></p>
+</div>
   </div>
 </footer>
+<script async="" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 
 
 

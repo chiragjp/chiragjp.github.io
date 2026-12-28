@@ -1,122 +1,10 @@
 [
   {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "The NEXUS (Network of EXposomics in the United States) is a Center for Exposome Research Coordination (CERC). The center aims to serve the broad biomedical research community by orchestrating the advancement and promotion of exposome research. The center is supported by the National Institutes of Health under grant number U24ES036819."
-  },
-  {
-    "objectID": "resources.html#exposome-wide-studies",
-    "href": "resources.html#exposome-wide-studies",
-    "title": "Resources",
-    "section": "Exposome-wide studies",
-    "text": "Exposome-wide studies\n\nHuman Exposomic Architecture of the Proteome\nHEAP (Human Exposomic Architecture of the Proteome) is a comprehensive tool designed to analyze the interactions between genetics, exposures, proteomics, and disease outcomes. It leverages data from the UK Biobank to provide insights into how various factors contribute to health and disease.\n\n\nThe Architecture of Physiological Phenotypes: Exposome-Phenome Atlas\nHow much variation do exposures explain in phenotype? This is an atlas of exposome-clinical phenotype relationships, demonstrating the complex role of the exposome in health and disease risk.\n\n\nClaims Analysis of Twins Correlation and Heritability\nWe estimate the relative contribution of genetics and shared exposome in 560 phenotypes in a large health insurance cohort analyzing data from ~60,000 twins and ~500,000 siblings.\n\n\nExposome Globe Browser\nWhat is the “linkage disequilibrium” of the exposome? View how biomarkers of exposures are correlated with one another and disease-related phenotypes."
-  },
-  {
-    "objectID": "resources.html#databases",
-    "href": "resources.html#databases",
-    "title": "Resources",
-    "section": "Databases",
-    "text": "Databases\n\nRepoDB\nDeveloping new computational approach for predicting new drug repositioning candidates? Test your predictions with our standard database for drug repositioning.\n\n\nMeshDD\nMeSHDD uses MeSH-term enrichment to discover literature-based similarities between FDA approved drugs."
-  },
-  {
-    "objectID": "resources.html#software",
-    "href": "resources.html#software",
-    "title": "Resources",
-    "section": "Software",
-    "text": "Software\n\nExposome Atlas Creation\nSoftware to document exposome-phenome correlations and systematically assesses replicability across independent cohorts.\n\n\nHuman Exposomic Architecture of the Proteome\nSoftware to develop associations between the exposome and proteome, considering GxE, mediation, and longitudinal outcomes.\n\n\nVibration of Effects\nHow do inferences change based on the parameters of statistical models? Estimate the distribution of association sizes, and p-values based on model selection, called the Vibration of Effects (VoE).\n\n Journal of Clinical Epidemiology 2016: Mortality\n PLOS Biology 2022 Microbiome\n PLOS Biology 2021: Data-driven for quantitative phenotypes (quantvoe)\n\n\nPolyexposure Risk Scores (PXS) via PXSTools\nPXStools provides an analytical package to standardize exposome-wide studies as well as derive and validate polyexposure risk scores in the UK Biobank.  PXSTools"
-  },
-  {
-    "objectID": "resources.html#course-materials",
-    "href": "resources.html#course-materials",
-    "title": "Resources",
-    "section": "Course Materials",
-    "text": "Course Materials\n Course materials and starter code for exposome-phenome data analysis."
-  },
-  {
-    "objectID": "resources.html#other-resources",
-    "href": "resources.html#other-resources",
-    "title": "Resources",
-    "section": "Other Resources",
-    "text": "Other Resources\n\nMachine Learning and Biological Age\nBiological age is the deviation from chronological age and is hypothesized to be one causal factor for age-related disease. Biological age, however, is difficult to measure. Here, we analyzed 676,787 samples from 502,211 UK Biobank participants aged 37-82 years with deep learning artificial intelligence approaches to build a total of 331 biological age predictors on different data modalities (e.g., Magnetic Resonance Imaging)\n\n\nHIV+ Exposure-wide study across Sub-Saharan Africa\nPredisposition to become HIV positive (HIV + ) is influenced by a wide range of correlated economic, environmental, demographic, social, and behavioral factors. A data-driven approach to identify risk factors for HIV+ in across Sub-Saharan Africa in over 600,000 individuals.\n\n\nNon-linear relationships between physiological indicators and all-cause mortality in the US\nWe document linear and non-linear relationships of 27 physiological indicators with all-cause mortality to evaluate whether the current clinical thresholds are suitable in distinguishing patients at high risk for mortality from those at low risk.\n\n\nData-driven characterization of exposome risk variables for type 2 diabetes in the Netherlands\nWe query for environmental and modifiable drivers of type 2 diabetes risk in the Lifelines Biobank Cohort.\n\n\nProbing the space of COVID-19 non-pharmaceutical interventions\nWe use a“multiverse approach” to evaluate the role of non-pharmaceutical inventions deployed during the pandemic to assess what worked and what didn’t. TL;DR: not enough data."
-  },
-  {
     "objectID": "members/chiragjp.html",
     "href": "members/chiragjp.html",
     "title": "Chirag J Patel, PhD",
     "section": "",
     "text": "My long-term research goal is to address problems in human health and disease by developing computational and bioinformatics methods to efficiently reason over high-throughput data streams spanning molecules to populations. We aim to dissect inter-individual differences in human phenomes through strategies that integrate data sources that capture the comprehensive clinical experience, the complex phenomena of environmental exposure (e.g., high-throughput measures of the exposome), and inherited genomic variation. I received my PhD and MS in biomedical informatics from Stanford University in Biomedical Informatics.\n\nCourses Taught:\n\nData Science for Medical Decision Making (Spring Term)\n\n\nArtificial Intelligence in Medicine (Fall Term, 2024)\n\n\n\nAddresses:\nCountway Library\n10 Shattuck Street\nBoston, MA. 02115\nchirag@hms.harvard.edu\n@chiragjp"
-  },
-  {
-    "objectID": "pubs.html",
-    "href": "pubs.html",
-    "title": "Op-eds",
-    "section": "",
-    "text": "Our work spans from developing foundational meta-science methods to high-resolution mapping of the human exposome and personal health trajectories."
-  },
-  {
-    "objectID": "pubs.html#mapping-the-global-exposome-phenome",
-    "href": "pubs.html#mapping-the-global-exposome-phenome",
-    "title": "Op-eds",
-    "section": "Mapping the Global Exposome-Phenome",
-    "text": "Mapping the Global Exposome-Phenome\nAn Atlas of Genetic and Environmental Contributions to 560 Phenotypes Lakhani et al., Nature Genetics, 2019 By repurposing U.S. insurance claims, we created a “shared exposome atlas” showing that non-genetic factors are significant drivers of most common diseases.\nAltmetric: 874\nThe Landscape of Genetic Content in the Human Microbiome Tierney et al., Cell Host & Microbe, 2019 Moved beyond species-level taxonomy to a gene-centric view of the microbiome, treating microbial genes as a functional ’omics layer for precision medicine.\nAn Atlas of Exposome-Phenome Associations Patel et al., Nature Medicine, 2026 (In Press) A decade of research synthesized into a single characterization of the “architecture” of how the environment relates to the clinical phenome, serving as a blueprint for the NEXUS consortium."
-  },
-  {
-    "objectID": "pubs.html#precision-prevention-predictive-modeling",
-    "href": "pubs.html#precision-prevention-predictive-modeling",
-    "title": "Op-eds",
-    "section": "Precision Prevention & Predictive Modeling",
-    "text": "Precision Prevention & Predictive Modeling\nPolyexposure Scores in Risk Prediction of Type 2 Diabetes He et al., Diabetes Care, 2021 Formalized “polyexposure risk scores” as a clinical counterpart to genetics, quantifying how much incremental information the exposome adds to diabetes prediction.\nUsing Deep Learning to Predict Abdominal Age from MRI Le Goallec et al., Nature Communications, 2022 Developed AI to predict “organ-specific age,” linking structural changes in the liver and pancreas to metabolic and cardiometabolic risk.\nTiming and Consistency of Physical Activity Tian et al., Diabetologia, 2023 Proved that high-resolution behavioral timing (accelerometry) is a critical, modifiable risk factor for diabetes, informing precision lifestyle guidance.\nAltmetric: 630"
-  },
-  {
-    "objectID": "pubs.html#foundational-meta-science-robustness",
-    "href": "pubs.html#foundational-meta-science-robustness",
-    "title": "Op-eds",
-    "section": "Foundational Meta-Science & Robustness",
-    "text": "Foundational Meta-Science & Robustness\nVibration of Effects in Observational Research Patel et al., J Clin Epidemiol, 2015 Introduced the “Vibration of Effects” (VoE) framework to quantify how statistical choices change study outcomes. This paper underpins our group’s focus on reproducible research.\nSystematically Assessing Drivers of Inconsistency in Metagenomics Tierney et al., PLoS Biology, 2022 We re-analyzed 581 microbiome–disease associations to demonstrate how analytic choices drive conflicting results, providing a template for robust discovery in high-dimensional data.\nEpidemic outcomes following government responses to COVID-19: Insights from nearly 100,000 models The extent to which responses—such as school closures—were associated with changes in COVID-19 outcomes remains unsettled. Here we use a meta-research approach to examine robustness of findings of government responses. Altmetric: 1706"
-  },
-  {
-    "objectID": "pubs.html#future-directions-from-observation-to-translation",
-    "href": "pubs.html#future-directions-from-observation-to-translation",
-    "title": "Op-eds",
-    "section": "Future Directions: From Observation to Translation",
-    "text": "Future Directions: From Observation to Translation\nPersonalized Glucose Trajectories (SSM-CGM) Isaac et al., arXiv, 2025 (NeurIPS Workshop) A “state-space” machine learning model that allows individuals to run “what-if” simulations on how their behavior affects blood sugar in real-time.\nPlasma Proteomics & Lifestyle Exposome Isaac et al., medRxiv, 2025 Developed the Human Exposomic Architecture of the Proteome (HEAP) to show how lifestyle modifications target the same biological pathways as modern therapeutics.\nExposome vs. Biomarkers in Alzheimer’s Prognosis Ellis et al., medRxiv, 2025 A head-to-head comparison proving that low-cost, scalable assessments of modifiable risk are as effective as invasive biomarkers for AD screening in asymptomatic populations."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "The Patel Group | Translational Bioinformatics at Harvard Medical School",
-    "section": "",
-    "text": "The long-term goal of the Patel Group is to improve human health by developing powerful computational and AI tools that reason over two forces: genetics and our environment."
-  },
-  {
-    "objectID": "index.html#modeling-the-complex-phenomena-of-health-and-disease",
-    "href": "index.html#modeling-the-complex-phenomena-of-health-and-disease",
-    "title": "The Patel Group | Translational Bioinformatics at Harvard Medical School",
-    "section": "Modeling the complex phenomena of health and disease",
-    "text": "Modeling the complex phenomena of health and disease\nMechanistic understanding requires looking at human biology from every angle. We specialize in multi-modal integration, weaving together data to create a holistic view of health:\n\nMulti-omic pathways to health and disease: We integrate the proteome (proteins), regulome (how genes are turned on/off), and exposome (environmental factors, including the microbiome) to see how the world “gets under our skin” and perturbs biological pathways.\nFrom Observation to Experiments: We map physical manifestations of environmental and genetic interactions in both observational and experimental settings, including randomized trials.\nPersonal and Real-world Signal: We harness signals from wearables, insurance claims, and satellite data to track health as it happens in the real world."
-  },
-  {
-    "objectID": "index.html#leadership-in-a-new-paradigm-for-data-driven-discovery",
-    "href": "index.html#leadership-in-a-new-paradigm-for-data-driven-discovery",
-    "title": "The Patel Group | Translational Bioinformatics at Harvard Medical School",
-    "section": "Leadership in a new paradigm for data-driven discovery",
-    "text": "Leadership in a new paradigm for data-driven discovery\nOur research provides the scientific foundation for action. By mapping how the exposome—the totality of exposures from lifestyle to pollutants—reshapes behavior, we generate the evidence needed for infrastructure and public health policies that protect the population.\nAs leaders in NEXUS (the Network for Exposomics in the United States), we are building the digital infrastructure necessary to map how a lifetime of environmental exposures shapes our biological reality.\n\n\n\nPatel et al, JAMA 2014"
-  },
-  {
-    "objectID": "index.html#precision-meets-preventative-medicine-and-care",
-    "href": "index.html#precision-meets-preventative-medicine-and-care",
-    "title": "The Patel Group | Translational Bioinformatics at Harvard Medical School",
-    "section": "Precision meets preventative medicine and care",
-    "text": "Precision meets preventative medicine and care\nWe are shifting the focus from population-level inferences to personal decision-making. Instead of relying on general averages, we bring the power of ’omics down to the level of the individual.\n\nPrognostic Trajectories: Using machine learning to project an individual’s unique health path based on their molecular signatures and daily exposures and therapeutics.\nPersonalized Sensing: Building accessible AI tools that allow individuals how a change in behavior or environment might alter their biological future in real-time.\nPrevention First: Prioritizing and evaluating machine learning approaches to screen and treat conditions like Alzheimer’s, Cancer, and Diabetes long before they manifest."
-  },
-  {
-    "objectID": "index.html#meta-science-ai-in-the-loop-for-trustworthy-science",
-    "href": "index.html#meta-science-ai-in-the-loop-for-trustworthy-science",
-    "title": "The Patel Group | Translational Bioinformatics at Harvard Medical School",
-    "section": "Meta-Science: AI in the loop for trustworthy science",
-    "text": "Meta-Science: AI in the loop for trustworthy science\nAre findings from high-throughput research clinically or biologically useful? How can we do the best job possible to ensure big data science is translatable?\nWe develop computer intensive approaches to make big data based findings more robust to accelerate meta science, or the “science of science”. We use these data approaches to study how and why we come to the conclusions that we do and if these conclusions are robust. For example, “vibration of effects” attempts to estimate how much arbitrary big data choices can alter decision making! \n\n\nAffiliations\nWe are part of the Department of Biomedical Informatics at Harvard Medical School. We participate in DBMI’s educational programs, including:\n\nArtificial Intelligence in Medicine,\nBioinformatics and Integrative Genomics,\nMaster’s in Biomedical Informatics,\nSummer Institute in Biomedical Informatics\n\n\n\nSupport\nWe are or have been funded by the National Institutes of Health, the National Science Foundation, the Harvard Data Science Institute, and the Harvard-Chan NIEHS Center. We are thankful for the compute and infrastructural support from Sanofi, Amazon Web Services, Microsoft Azure, Oracle Cloud, and Google."
   },
   {
     "objectID": "posts/oped.html",
@@ -140,95 +28,11 @@
     "text": "Browse the multiverse of COVID-19 policies"
   },
   {
-    "objectID": "members.html",
-    "href": "members.html",
-    "title": "Chirag Patel's Group",
-    "section": "",
-    "text": "Principal Investigator\n\n\nAssociate Professor of Biomedical Informatics\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student (Bionformatics and Integrative Genomics)\n\n\ngene-by-environment interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-Doctoral Associate\n\n\ngene-by-environment interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Associate\n\n\ngene-by-environment interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-doctoral Fellow\n\n\nDiabetes and health disparities\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student (Systems Biology)\n\n\nMachine learning of lung function\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-doctoral Fellow\n\n\nMulti-scale/meta-science approaches to dissect brain aging\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-doctoral Fellow\n\n\ndata science approaches for exposomics\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDirector of Exposomics and Microbial Data Sciences\n\n\nOmics from Earth to Space\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "members.html#phd-trainees-and-post-doctoral-associates",
-    "href": "members.html#phd-trainees-and-post-doctoral-associates",
-    "title": "Chirag Patel's Group",
-    "section": "",
-    "text": "Principal Investigator\n\n\nAssociate Professor of Biomedical Informatics\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student (Bionformatics and Integrative Genomics)\n\n\ngene-by-environment interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-Doctoral Associate\n\n\ngene-by-environment interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Associate\n\n\ngene-by-environment interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-doctoral Fellow\n\n\nDiabetes and health disparities\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student (Systems Biology)\n\n\nMachine learning of lung function\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-doctoral Fellow\n\n\nMulti-scale/meta-science approaches to dissect brain aging\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost-doctoral Fellow\n\n\ndata science approaches for exposomics\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDirector of Exposomics and Microbial Data Sciences\n\n\nOmics from Earth to Space\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "members.html#undergraduates",
-    "href": "members.html#undergraduates",
-    "title": "Chirag Patel's Group",
-    "section": "Undergraduates",
-    "text": "Undergraduates\n\n\n\n\n\n\n\n\nMargaret Yin\n2022-2025\nHarvard College\n\n\nAmbika Grover\n2024-\nHarvard College\n\n\nHarkirat Bhullar\n2022-2023\nHarvard College\n\n\nAdithya Madduri\n2024-\nHarvard College\n\n\nAkshaya Ravi\n2025-\nHarvard College"
-  },
-  {
-    "objectID": "members.html#summer-institute-of-biomedical-informatics",
-    "href": "members.html#summer-institute-of-biomedical-informatics",
-    "title": "Chirag Patel's Group",
-    "section": "Summer Institute of Biomedical Informatics",
-    "text": "Summer Institute of Biomedical Informatics\n\n\n\n\n\n\n\n\nSivateja Tangirala\n2016-\nCornell (a MBI Student at Harvard MBI, and now research associate in the group)\n\n\nChristina Baek\n2017\nUC Berkeley (Now a CS PhD student Carnegie Mellon)\n\n\nRolando Acosta Jr, PhD\n2016\nUniversity of Puerto Rico, Humacao (PhD at Harvard Chan School of Public Health, now a biostatistician at Regeneron)\n\n\nShreyas Bhave\n2016\nUC Berkeley (Now a BMI PhD student Columbia)\n\n\nSanket Mehta\n2018\nRice(Now a MD/PhD student at Columbia)\n\n\nJessie Chen\n2019\nLoyola (Now a MD student, Loyola Chicago)\n\n\nJason Tan\n2019\nRice (Now a CS PhD student, Stanford)\n\n\nElizabeth Cook Anderson\n2021\nBrigham Young (Now a Quantitative Biology PhD student Dartmouth)\n\n\nNuno Carvalho\n2022-\nGeorgia Tech (Now a Bioinformatics and Integrative Genomics student, Harvard Medical School)\n\n\nTaykhoom Dalal\n2022-2023\nUCLA (Now a Bioinformatics PhD student, Cornell Tech)\n\n\nJohnathan Shih\n2022\nTexas A&M\n\n\nChloe McCreery\n2022\nMIT (Now an MD student)\n\n\nPia Davis\n2023\nBarnard College\n\n\nNeha Dantuluri\n2023\nSouth Florida (Now a MS Student, Harvard Medical School)\n\n\nAdway Wadekar\n2024\nDuke\n\n\nKrithik Vishwanath\n2025\nTexas (Now a Churchill Fellow)\n\n\nHelen Qian\n2025\nCornell\n\n\nYoussef Gehad\n2024\nRice"
-  },
-  {
-    "objectID": "members.html#masters-students",
-    "href": "members.html#masters-students",
-    "title": "Chirag Patel's Group",
-    "section": "Master’s Students",
-    "text": "Master’s Students\n\n\n\n\n\n\n\n\nKajal Claypool, MBI, PhD\n2017-2023\nMasters of Biomedical Informatics (now group leader at MIT Lincoln Labs)\n\n\nGrace Mahoney, MS\n2015-18\nBioinformatics and Integrative Genomics (now a consultant at McKinsey)\n\n\nUndina Gisladottir, MBI\n2018\nMasters of Biomedical Informatics (now PhD Student at Columbia MBI)\n\n\nYeran Li, MS, PhD\n2016-17\nMasters of Biostatistics (now a director at Merck)\n\n\nShuhei Miyasaka\n2018\nMasters of Biostatistics (now a biostatistician at IQVIA)\n\n\nJean-Baptiste Prost\n2020-2022\nMasters of Life Sciences Engineering, Ecole Polytechnique federale de Lausanne, Lausanne Switzerland\n\n\nCaiwei Tian\n2022-2023\nMasters of Data Science, Harvard University, Paulson School of Engineering and Applied Sciences\n\n\nEstelle Reynard\n2022-\nMasters of Data Science, Ecole Polytechnique federale de Lausanne, Lausanne Switzerland\n\n\nCharlyne Burki\n2022-\nMasters of Data Science, Ecole Polytechnique federale de Lausanne, Lausanne Switzerland\n\n\nYumin Wang\n2022-2023\nMasters of Biomedical Informatics, Harvard Medical School (now PhD student at USC)\n\n\nRenhao Luo\n2022-2023\nMasters of Biomedical Informatics, Harvard Medical School (now PhD student at Scripps)\n\n\nTom Mery\n2024\nMasters of Data Science, Ecole Polytechnique federale de Lausanne, Lausanne Switzerland\n\n\nStephanie Chen\n2025\nMasters of Biomedical Informatics, Harvard Medical School"
-  },
-  {
-    "objectID": "members.html#alumni",
-    "href": "members.html#alumni",
-    "title": "Chirag Patel's Group",
-    "section": "Alumni",
-    "text": "Alumni\n\nPhD Students\n\n\n\n\n\n\n\n\nAdam Brown, PhD\n2015-17\nBiological and Biomedical Sciences (now at QuartzBio)\n\n\nAlan Le Goallec, PhD\n2016-21\nSystems, Synthetic, and Quantitative Biology (now a data scientist at Quantum Black/McKinsey)\n\n\nBraden Tierney, PhD\n2017-21\nBiological and Biomedical Sciences (now Academic Director of Exposomics in Patel Group) and co-founder, Two Frontiers Project\n\n\nDanielle Rasooly, PhD\n2015-20\nBioinformatics and Integrative Genomics (now research associate in Brigham and Women’s Hospital)\n\n\nYixuan He, PhD\n2019-22\nBioinformatics and Integrative Genomics (now assistant professor at UT Health, Houston)\n\n\nTom van der Meer, MD, PhD\n2020-21\nUniversity of Groningen (now a clinical fellow in Utrecht, Netherlands)\n\n\nSam Zimmerman, PhD\n2020-23\nBiological and Biomedical Sciences (now post-doc in Ramnik Zavier’s group, Broad Institute)\n\n\n\n\n\nPost-Doctoral Fellows\n\n\n\n\n\n\n\n\nDena Zeraatkar, PhD\n2020-22\nBanting Fellow, CIHR (now an Assistant Professor at McMaster University)\n\n\nChirag Lakhani, PhD\n2014-20\nNow staff scientist, New York Genome Center\n\n\nMing-Kei (Jake) Chung, PhD\n2016-2023\nNow an Assistant Professor at Chinese University, Hong Kong\n\n\nVy Nguyen, PhD\n2021-2024\nPost-doctoral fellow at University of Michigan\n\n\nPedram Fard, PhD\n2022-2025\nPost-doctoral fellow at Mass General Brigham"
-  },
-  {
     "objectID": "posts/exwas.html",
     "href": "posts/exwas.html",
     "title": "Exposure-wide associations to map exposures to phenotypes",
     "section": "",
     "text": "Data Science Approaches to Tackle the Complexity of Exposomics: Data, Use Cases, and Models\n\nIntroduction\nThe field of exposomics represents a transformative approach in understanding how environmental exposures influence human health. Traditional paradigms of environmental health, which focus on single exposure-outcome relationships, are evolving to incorporate complex, multifaceted exposures and their interactions with genetic factors. This essay explores data science methodologies and their application to exposomics, emphasizing key questions, models, and the need for comprehensive data resources.\n\n\n\nCorrelation Globe (Originally published by Chung et al, ES&T 2018)\n\n\n\n\nEnvironmental Health and Exposomics\nEnvironmental health has traditionally centered on identifying causality and risk associated with single exposures. However, the exposome encompasses the totality of environmental exposures from conception onwards, necessitating advanced approaches to understand its impact on health. The exposome includes diverse modalities such as chemicals, diet, lifestyle, and socioeconomic factors, all of which interact in complex ways.\n\n\nKey Questions in Exposomic Research\n\nHow much variation in disease can be attributed to environmental exposures?\nWhat specific factors of the exposome are associated with disease?\n\nThese questions drive the need for robust data science approaches to parse out the contributions of shared and non-shared environmental factors, gene-environment interactions, and the aggregate effect of multiple exposures.\n\n\nData Science Resources for Exposomics\nTo address these questions, exposomic research requires extensive cohort data that include measures of the exposome, genome, and phenome. Large-scale studies like NHANES and the UK Biobank provide rich datasets for analyzing the complex interactions between genes and the environment.\n\n\nExposome-Wide Association Studies (ExWAS)\nExWAS is a pivotal methodology in exposomics, analogous to genome-wide association studies (GWAS) in genetics. It systematically examines the relationships between numerous environmental exposures and health outcomes. This data-driven approach allows for the identification of significant associations while controlling for multiple comparisons, making it a powerful tool for discovery in exposomics.\n\n\n\nExWAS Considerations (from Chung et al, Exposome 2024)\n\n\n\n\nThe Complexity of the Exposome\nThe exposome’s complexity arises from its time-dependent, correlated, and interactive nature. Different modalities of exposure, such as chemicals, physical activity, and socioeconomic status, must be considered collectively to understand their impact on health. The architecture of the exposome includes both shared and non-shared environmental factors, requiring sophisticated statistical models to disentangle these effects.\n\n\nMethodological Advances\nRecent advances in data science have enabled the development of models that can handle the complexity of exposomic data. Techniques such as machine learning, regression models, and mixed models are employed to analyze the dense correlation structures and sparsity of exposure data. Additionally, methods to control for false discovery rates and variable selection are critical to ensuring the robustness of findings.\n\n\nExposome-Phenome Atlas\nOne of the significant advancements in exposomics is the creation of an exposome-phenome atlas. This comprehensive database maps the relationships between various exposures and phenotypes, providing a valuable resource for researchers. By performing ExWAS across multiple cohorts, this atlas facilitates the identification of consistent and replicable associations, enhancing our understanding of how environmental factors contribute to disease.\n\n\nConclusions\nThe integration of data science methodologies into exposomic research represents a paradigm shift in environmental health. By leveraging large-scale cohort data and advanced analytical techniques, researchers can uncover the intricate relationships between environmental exposures and health outcomes. This approach not only enhances our understanding of disease etiology but also informs precision public health interventions aimed at reducing the burden of environmental diseases.\nAcknowledgements to collaborators and funding support from NIEHS, NIA, NIDDK, and NIAID."
-  },
-  {
-    "objectID": "index_v1.html",
-    "href": "index_v1.html",
-    "title": "Mapping the connections between the exposome and phenome",
-    "section": "",
-    "text": "The long-term research goal of Chirag Patel’s Group is to solve problems in human health and disease by developing computational & statistical approaches to reason over large-scale multi-modal data.\n\nUntangling exposures, genotypes, and phenotypes\nWho we are – our phenotype – is determined by the interplay between our genome and exposome. The exposome is a complement of the genome, consisting of the totality of non-genetic factors of behavior and our environment, including dietary nutrients, lifestyle, infectious agents, pollutants, and extreme temperature.\nWe attempt to dissect the relationship between the genome and exposome in complex phenotypes by using data science and machine learning approaches in large scale data such as electronic health records, biobanks, and real-world data, integrating exposure monitoring, multi-omic measurements to ultimately create a comprehensive map of human health.\n\n\n\nPatel et al, JAMA 2014\n\n\n\n\nMeta-Science: research on research\nAre findings from high-throughput exposomic and genomic research clinically or biologically useful? For example, after many years of diet-related investigation, including our own here and here, it is a challenge to navigate findings on what the optimal diet might be. How can we do the best job possible to ensure big data science is translatable?\nWe develop computer intensive approaches to make big data based findings more robust to accelerate meta science, or the “science of science”. We use these data approaches to study how and why we come to the conclusions that we do and if these conclusions are robust. For example, “vibration of effects” attempts to estimate how much arbitrary big data choices can change the outcome of a study and decision making! \n\n\nInvestigating disease-related phenotypes: diabetes, dementia, and aging\nPhenotypes such as diabetes, biological age, and dementia are ripe for discovery. We are also investigating whether utilization of care are made worse by extreme environmental events, particularly among the aged.\n\n\nAffiliations\nWe are part of the Department of Biomedical Informatics at Harvard Medical School. Chirag Patel participates in DBMI’s educational programs, including:\n\nArtificial Intelligence in Medicine,\nBioinformatics and Integrative Genomics,\nMaster’s in Biomedical Informatics,\nSummer Institute in Biomedical Informatics\n\n\n\nSupport\nWe are or have been funded by the National Institutes of Health, the National Science Foundation, the Harvard Data Science Institute, and the Harvard-Chan NIEHS Center. We are thankful for the compute and infrastructural support from Sanofi, Amazon Web Services, Microsoft Azure, Oracle Cloud, and Google."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About us",
-    "section": "",
-    "text": ":chirag@hms.harvard.edu\n:@chiragjp"
-  },
-  {
-    "objectID": "about.html#contact-us",
-    "href": "about.html#contact-us",
-    "title": "About us",
-    "section": "",
-    "text": ":chirag@hms.harvard.edu\n:@chiragjp"
-  },
-  {
-    "objectID": "about.html#current-research-support",
-    "href": "about.html#current-research-support",
-    "title": "About us",
-    "section": "Current Research Support",
-    "text": "Current Research Support\n\nNational Institutes of Health\nNIEHS R01 ES032470\nNIA RF1 AG074372\nNIDDK R01 DK137993\nNIEHS U24 ES036819\nARPA-H D24AC00345"
-  },
-  {
-    "objectID": "about.html#past-research-support",
-    "href": "about.html#past-research-support",
-    "title": "About us",
-    "section": "Past Research Support",
-    "text": "Past Research Support\n\nNIAID R01 AI127250\nNIDDK T32 DK110919\nNational Science Foundation\nNIEHS R21, K99/R00\n\nHarvard Data Science Institute\nHarvard-Chan NIEHS Center.\nWe have had compute and infrastructural support from Sanofi, Amazon Web Services, Microsoft Azure, Oracle Cloud, and Google."
-  },
-  {
-    "objectID": "about.html#office-location",
-    "href": "about.html#office-location",
-    "title": "About us",
-    "section": "Office Location",
-    "text": "Office Location\nWe are part of the Department of Biomedical Informatics at Harvard Medical School.\nCountway Library\n10 Shattuck Street, Office 302\nBoston, MA. 02115\n\n\nThis website is built with Quarto."
   },
   {
     "objectID": "members/braden.html",

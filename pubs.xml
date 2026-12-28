@@ -5,11 +5,18 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Chirag Patel&#39;s Group</title>
+<title>Patel Group, Harvard Medical School</title>
 <link>https://www.chiragjpgroup.org/pubs.html</link>
 <atom:link href="https://www.chiragjpgroup.org/pubs.xml" rel="self" type="application/rss+xml"/>
-<description></description>
-<generator>quarto-1.4.550</generator>
+<description>Selected papers and preprints from the Patel Group at Harvard Medical School.</description>
+<image>
+<url>https://www.chiragjpgroup.org/img/share.png</url>
+<title>Patel Group, Harvard Medical School</title>
+<link>https://www.chiragjpgroup.org/pubs.html</link>
+<height>76</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Fri, 07 Jun 2024 04:00:00 GMT</lastBuildDate>
 <item>
   <title>A multiverse approach to examine government policies in COVID-19</title>
@@ -47,7 +54,7 @@
 <p>Eran Bendavid is a professor of medicine at Stanford University. Chirag J. Patel is an associate professor of biomedical informatics at Harvard Medical School.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://www.chiragjpgroup.org/img/sciadv.adn0671-f2.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+<p><img src="https://www.chiragjpgroup.org/img/sciadv.adn0671-f2.jpg" class="img-fluid figure-img"></p>
 <figcaption>Portion of models with point estimates in the helpful or unhelpful direction, by group</figcaption>
 </figure>
 </div>
@@ -79,7 +86,7 @@
 <p>The field of exposomics represents a transformative approach in understanding how environmental exposures influence human health. Traditional paradigms of environmental health, which focus on single exposure-outcome relationships, are evolving to incorporate complex, multifaceted exposures and their interactions with genetic factors. This essay explores data science methodologies and their application to exposomics, emphasizing key questions, models, and the need for comprehensive data resources.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://www.chiragjpgroup.org/img/corrglobe.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="472"></p>
+<p><img src="https://www.chiragjpgroup.org/img/corrglobe.jpeg" class="img-fluid figure-img" width="472"></p>
 <figcaption>Correlation Globe (Originally published by Chung et al, ES&amp;T 2018)</figcaption>
 </figure>
 </div>
@@ -105,7 +112,7 @@
 <p>ExWAS is a pivotal methodology in exposomics, analogous to genome-wide association studies (GWAS) in genetics. It systematically examines the relationships between numerous environmental exposures and health outcomes. This data-driven approach allows for the identification of significant associations while controlling for multiple comparisons, making it a powerful tool for discovery in exposomics.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://www.chiragjpgroup.org/img/exwas_considerations.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="634"></p>
+<p><img src="https://www.chiragjpgroup.org/img/exwas_considerations.jpg" class="img-fluid figure-img" width="634"></p>
 <figcaption>ExWAS Considerations (from Chung et al, Exposome 2024)</figcaption>
 </figure>
 </div>
