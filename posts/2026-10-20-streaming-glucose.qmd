@@ -1,0 +1,13 @@
+---
+title: "Can a glucose forecast keep up with each new reading?"
+description: "Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. This is a preprint."
+date: "2026-10-20"
+body-classes: short
+kind: paper
+---
+
+Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. We tested it in people with type 1 diabetes. Its accuracy was close to that of the best model we compared it with. It took much less computing to train.
+
+The data come from one study. The model has not been tested in care and should not guide insulin decisions.
+
+[Read the preprint on arXiv](https://arxiv.org/abs/2610.28976)

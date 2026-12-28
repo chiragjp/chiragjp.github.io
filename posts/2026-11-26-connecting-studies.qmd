@@ -1,0 +1,13 @@
+---
+title: "Can a computer connect a mouse study to a study of emergency visits?"
+description: "We worked with a group convened by NIEHS to ask what it would take to connect them."
+date: "2026-11-26"
+body-classes: short
+kind: paper
+---
+
+One study measures inflammation in the lungs of mice. Another counts emergency visits for asthma when there are more fine particles in the air. To a computer, these are two unrelated statements. We worked with a group convened by NIEHS to ask what it would take to connect them.
+
+Our test case was the EPA's assessment of fine particles. Most of the terms already exist. What is missing is a shared way to record the size of an effect, its uncertainty and who was studied. We propose three pilots to test the idea.
+
+[Read the paper in Environmental Science & Technology](https://doi.org/10.1021/acs.est.6c04598)

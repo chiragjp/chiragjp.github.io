@@ -1,0 +1,15 @@
+---
+title: "Which genes help predict Alzheimer’s disease when we look at them together?"
+description: "Many studies compare one gene at a time. Adithya Madduri, a Harvard College student, led a study that looks at genes together."
+date: "2026-11-09"
+body-classes: short
+kind: paper
+---
+
+Many studies compare one gene at a time. Adithya Madduri, a Harvard College student, led a study that looks at genes together. We used about 4.2 million brain cell nuclei from 627 donors.
+
+The genes that helped prediction were mostly not the ones found by comparing one gene at a time. Some also had support from genetic studies.
+
+The brains were studied after death. We cannot tell whether these changes come before the disease or follow it.
+
+[Read the paper in Nature Communications](https://doi.org/10.1038/s41467-026-77651-5)

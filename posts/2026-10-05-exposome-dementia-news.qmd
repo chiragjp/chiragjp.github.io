@@ -1,0 +1,12 @@
+---
+title: "Uncovering environmental exposures linked with Alzheimer’s and related dementias"
+description: "The Harvard Chan School wrote about our study of the exposome and dementia with Chenshuang Li and Peng Gao. We tested 193 exposures in about 500,000 people in the UK Biobank. We found 76 linked to later dementia. These are associations and do not show cause."
+date: "2026-10-05"
+body-classes: short
+kind: news
+outlet: "https://hsph.harvard.edu/news/uncovering-environmental-exposures-linked-with-alzheimers-and-related-dementias/"
+---
+
+The Harvard Chan School wrote about our study of the exposome and dementia with Chenshuang Li and Peng Gao. We tested 193 exposures in about 500,000 people in the UK Biobank. We found 76 linked to later dementia. These are associations and do not show cause.
+
+[Read the story at the Harvard Chan School](https://hsph.harvard.edu/news/uncovering-environmental-exposures-linked-with-alzheimers-and-related-dementias/)
