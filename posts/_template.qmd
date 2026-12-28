@@ -4,6 +4,7 @@ title: "One plain sentence"
 description: "One or two sentences. Shown under the title on the News page and in the RSS feed."
 date: "2026-12-28"
 kind: paper          # paper, news, roundup or essay
+body-classes: short  # hides the description on the post itself, so the opening is not repeated
 # outlet: "https://"  # for a news item: the title on the News page links here
 # credit: ""          # for an essay: shown in place of the description
 ---

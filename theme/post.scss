@@ -7,3 +7,4 @@ main.content { max-width: 700px; font-size: 1.09rem; line-height: 1.6; padding-t
 main.content h2, main.content h3, main.content h4 { font-weight: 700; border: 0; letter-spacing: -.01em; }
 main.content a { color: #141414; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 main.content a:hover { color: #1d5a96; }
+.short #title-block-header .description { display: none; }
