@@ -8,8 +8,34 @@
     "items": []
   },
   {
+    "listing": "/research.html",
+    "items": [
+      "/posts/2026-11-26-connecting-studies.html",
+      "/posts/2026-11-09-genes-together.html",
+      "/posts/2026-10-20-streaming-glucose.html",
+      "/posts/2026-10-05-exposome-dementia-news.html",
+      "/posts/oped.html",
+      "/posts/exwas.html"
+    ]
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/posts/2026-11-26-connecting-studies.html",
+      "/posts/2026-11-09-genes-together.html",
+      "/posts/2026-10-20-streaming-glucose.html",
+      "/posts/2026-10-05-exposome-dementia-news.html",
+      "/posts/oped.html",
+      "/posts/exwas.html"
+    ]
+  },
+  {
     "listing": "/pubs.html",
     "items": [
+      "/posts/2026-11-26-connecting-studies.html",
+      "/posts/2026-11-09-genes-together.html",
+      "/posts/2026-10-20-streaming-glucose.html",
+      "/posts/2026-10-05-exposome-dementia-news.html",
       "/posts/oped.html",
       "/posts/exwas.html"
     ]

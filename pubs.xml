@@ -17,7 +17,83 @@
 <width>144</width>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Fri, 07 Jun 2024 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 26 Nov 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Can a computer connect a mouse study to a study of emergency visits?</title>
+  <dc:creator>Chirag J Patel</dc:creator>
+  <link>https://www.chiragjpgroup.org/posts/2026-11-26-connecting-studies.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>One study measures inflammation in the lungs of mice. Another counts emergency visits for asthma when there are more fine particles in the air. To a computer, these are two unrelated statements. We worked with a group convened by NIEHS to ask what it would take to connect them.</p>
+<p>Our test case was the EPA’s assessment of fine particles. Most of the terms already exist. What is missing is a shared way to record the size of an effect, its uncertainty and who was studied. We propose three pilots to test the idea.</p>
+<p><a href="https://doi.org/10.1021/acs.est.6c04598">Read the paper in Environmental Science &amp; Technology</a></p>
+
+
+
+ ]]></description>
+  <guid>https://www.chiragjpgroup.org/posts/2026-11-26-connecting-studies.html</guid>
+  <pubDate>Thu, 26 Nov 2026 05:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Which genes help predict Alzheimer’s disease when we look at them together?</title>
+  <dc:creator>Chirag J Patel</dc:creator>
+  <link>https://www.chiragjpgroup.org/posts/2026-11-09-genes-together.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Many studies compare one gene at a time. Adithya Madduri, a Harvard College student, led a study that looks at genes together. We used about 4.2 million brain cell nuclei from 627 donors.</p>
+<p>The genes that helped prediction were mostly not the ones found by comparing one gene at a time. Some also had support from genetic studies.</p>
+<p>The brains were studied after death. We cannot tell whether these changes come before the disease or follow it.</p>
+<p><a href="https://doi.org/10.1038/s41467-026-77651-5">Read the paper in Nature Communications</a></p>
+
+
+
+ ]]></description>
+  <guid>https://www.chiragjpgroup.org/posts/2026-11-09-genes-together.html</guid>
+  <pubDate>Mon, 09 Nov 2026 05:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Can a glucose forecast keep up with each new reading?</title>
+  <dc:creator>Chirag J Patel</dc:creator>
+  <link>https://www.chiragjpgroup.org/posts/2026-10-20-streaming-glucose.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. We tested it in people with type 1 diabetes. Its accuracy was close to that of the best model we compared it with. It took much less computing to train.</p>
+<p>The data come from one study. The model has not been tested in care and should not guide insulin decisions.</p>
+<p><a href="https://arxiv.org/abs/2610.28976">Read the preprint on arXiv</a></p>
+
+
+
+ ]]></description>
+  <guid>https://www.chiragjpgroup.org/posts/2026-10-20-streaming-glucose.html</guid>
+  <pubDate>Tue, 20 Oct 2026 04:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Uncovering environmental exposures linked with Alzheimer’s and related dementias</title>
+  <dc:creator>Chirag J Patel</dc:creator>
+  <link>https://www.chiragjpgroup.org/posts/2026-10-05-exposome-dementia-news.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>The Harvard Chan School wrote about our study of the exposome and dementia with Chenshuang Li and Peng Gao. We tested 193 exposures in about 500,000 people in the UK Biobank. We found 76 linked to later dementia. These are associations and do not show cause.</p>
+<p><a href="https://hsph.harvard.edu/news/uncovering-environmental-exposures-linked-with-alzheimers-and-related-dementias/">Read the story at the Harvard Chan School</a></p>
+
+
+
+ ]]></description>
+  <guid>https://www.chiragjpgroup.org/posts/2026-10-05-exposome-dementia-news.html</guid>
+  <pubDate>Mon, 05 Oct 2026 04:00:00 GMT</pubDate>
+</item>
 <item>
   <title>A multiverse approach to examine government policies in COVID-19</title>
   <dc:creator>Chirag J Patel</dc:creator>

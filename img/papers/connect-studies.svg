@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" font-family="Helvetica, Arial, sans-serif"><rect width="560" height="420" fill="#fff"/>
+<g fill="none" stroke-width="5"><path d="M130 150V110H430V150" stroke="#c98314" stroke-dasharray="4 12" stroke-linecap="round"/></g>
+<circle cx="130" cy="210" r="58" fill="#1d5a96"/><circle cx="430" cy="210" r="58" fill="#1d5a96"/>
+<g fill="#141414" font-size="27" text-anchor="middle"><text x="130" y="312">Lungs</text><text x="130" y="345">of mice</text><text x="430" y="312">Emergency</text><text x="430" y="345">visits</text></g>
+<text x="280" y="88" font-size="27" fill="#9a5f00" text-anchor="middle">What connects them?</text></svg>
