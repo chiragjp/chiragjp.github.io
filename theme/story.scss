@@ -37,3 +37,6 @@
 .age-ends { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 4px; }
 .oa .st-body .age-ends p { display: flex; justify-content: space-between; margin: 0; font-size: .78rem; color: #4a4a4a; }
 .st-body .wide { overflow-x: auto; } .st-body .wide table { font-size: .78rem; margin-top: 8px; white-space: nowrap; }
+.st-body .ages.big { gap: 24px; } .ages.big svg { height: 150px; } .ages.big polyline { stroke: #d2d2d2; } .ages.big .m { stroke: #1d5a96; stroke-width: 4; } .ages.big + .age-ends { gap: 24px; margin-bottom: 16px; }
+.st-body figure details { margin-top: 6px; }
+@media (max-width: 600px) { .st-body .ages.big { grid-template-columns: minmax(0, 1fr); gap: 16px; } .ages.big svg { height: 96px; } .ages.big + .age-ends { grid-template-columns: minmax(0, 1fr); } .ages.big + .age-ends p + p { display: none; } }
