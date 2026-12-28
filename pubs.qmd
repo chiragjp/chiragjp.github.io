@@ -1,70 +1,49 @@
 ---
-title: ""
-listing:
-  id: main-listing
-  contents: posts
-  sort: "date desc"
-  type: grid
-  categories: false
-  feed: true
-  fields: [image, date, title]
-format: 
+pagetitle: "Publications"
+description: "Selected papers and preprints from the Patel Group at Harvard Medical School."
+format:
   html:
-    toc: true
-    toc-depth: 2
-    page-layout: article
+    theme: [cosmo, theme/base.scss, theme/research.scss, theme/lists.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+listing:
+  - id: publications-list
+    contents: data/publications.yml
+    template: templates/publications.ejs
+    sort: false
+    page-size: 100
+    sort-ui: false
+    filter-ui: false
+  - id: essays-list
+    contents: posts
+    template: templates/essays.ejs
+    sort: "date desc"
+    sort-ui: false
+    filter-ui: false
+    feed: true
 ---
 
-Our work spans from developing foundational meta-science methods to high-resolution mapping of the human exposome and personal health trajectories.
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#list">Skip to the list</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="ls-main"><div class="ls-head"><h1>Publications</h1><p class="lede">A selection of our papers, grouped by the questions we ask. Preprints have not been peer reviewed.</p><nav class="ls-jump" aria-label="Sections"><a href="#exposome">The exposome</a><a href="#ai">AI for discovery</a><a href="#meta">Meta-research</a><a href="#precision">Precision intervention</a><a href="#data">Shared data</a><a href="#essays">Essays</a></nav></div><div id="list">
+```
 
-
-## Mapping the Global Exposome-Phenome
-
-**[An Atlas of Genetic and Environmental Contributions to 560 Phenotypes](https://www.nature.com/articles/s41588-018-0313-7)** *Lakhani et al., Nature Genetics, 2019* By repurposing U.S. insurance claims, we created a "shared exposome atlas" showing that non-genetic factors are significant drivers of most common diseases.  
-[Altmetric: 874](https://www.nature.com/articles/s41588-018-0313-7/metrics)
-
-**[The Landscape of Genetic Content in the Human Microbiome](https://doi.org/10.1016/j.chom.2019.07.008)** *Tierney et al., Cell Host & Microbe, 2019* Moved beyond species-level taxonomy to a gene-centric view of the microbiome, treating microbial genes as a functional 'omics layer for precision medicine.
-
-**[An Atlas of Exposome-Phenome Associations](https://doi.org/10.1038/s41591-026-0000-0)** *Patel et al., Nature Medicine, 2026 (In Press)* A decade of research synthesized into a single characterization of the "architecture" of how the environment relates to the clinical phenome, serving as a blueprint for the **NEXUS** consortium.
-
----
-
-## Precision Prevention & Predictive Modeling
-
-**[Polyexposure Scores in Risk Prediction of Type 2 Diabetes](https://doi.org/10.2337/dc20-2134)** *He et al., Diabetes Care, 2021* Formalized "polyexposure risk scores" as a clinical counterpart to genetics, quantifying how much incremental information the exposome adds to diabetes prediction.
-
-**[Using Deep Learning to Predict Abdominal Age from MRI](https://doi.org/10.1038/s41467-022-29615-9)** *Le Goallec et al., Nature Communications, 2022* Developed AI to predict "organ-specific age," linking structural changes in the liver and pancreas to metabolic and cardiometabolic risk.
-
-**[Timing and Consistency of Physical Activity](https://doi.org/10.1007/s00125-023-05991-w)** *Tian et al., Diabetologia, 2023* Proved that high-resolution behavioral timing (accelerometry) is a critical, modifiable risk factor for diabetes, informing precision lifestyle guidance.  
-[Altmetric: 630](https://link.springer.com/article/10.1007/s00125-023-05991-w)
-
----
-
-## Foundational Meta-Science & Robustness
-
-**[Vibration of Effects in Observational Research](https://doi.org/10.1016/j.jclinepi.2015.03.029)** *Patel et al., J Clin Epidemiol, 2015* Introduced the "Vibration of Effects" (VoE) framework to quantify how statistical choices change study outcomes. This paper underpins our group's focus on reproducible research.  
-
-**[Systematically Assessing Drivers of Inconsistency in Metagenomics](https://doi.org/10.1371/journal.pbio.3001556)** *Tierney et al., PLoS Biology, 2022* We re-analyzed 581 microbiome–disease associations to demonstrate how analytic choices drive conflicting results, providing a template for robust discovery in high-dimensional data.
-
-**[Epidemic outcomes following government responses to COVID-19: Insights from nearly 100,000 models](https://www.science.org/doi/10.1126/sciadv.adn0671)** The extent to which responses—such as school closures—were associated with changes in COVID-19 outcomes remains unsettled. Here we use a meta-research approach to examine robustness of findings of government responses. 
-[Altmetric: 1706](https://scienceadvances.altmetric.com/details/164234372)
----
-
-## Future Directions: From Observation to Translation
-
-**[Personalized Glucose Trajectories (SSM-CGM)](https://arxiv.org/abs/2510.04386)** *Isaac et al., arXiv, 2025 (NeurIPS Workshop)* A "state-space" machine learning model that allows individuals to run "what-if" simulations on how their behavior affects blood sugar in real-time.
-
-**[Plasma Proteomics & Lifestyle Exposome](https://doi.org/10.1101/2025.05.07.25327178v1)** *Isaac et al., medRxiv, 2025* Developed the Human Exposomic Architecture of the Proteome (HEAP) to show how lifestyle modifications target the same biological pathways as modern therapeutics.
-
-**[Exposome vs. Biomarkers in Alzheimer’s Prognosis](https://doi.org/10.1101/2025.11.19.25340533)** *Ellis et al., medRxiv, 2025* A head-to-head comparison proving that low-cost, scalable assessments of modifiable risk are as effective as invasive biomarkers for AD screening in asymptomatic populations.
-
-
-# Op-eds
-::: {#main-listing}
+::: {#publications-list}
 :::
 
+```{=html}
+</div><section class="pb-ops" id="essays"><h2>Essays</h2>
+```
 
-# Publication List
+::: {#essays-list}
+:::
 
-Check out [Harvard Catalyst](https://connects.catalyst.harvard.edu/Profiles/display/Person/122979) or [Google Scholar](https://scholar.google.com/citations?user=Ecjx73cAAAAJ&hl=en&authuser=1 "Google Scholar for Chirag Patel's group") for an updated list!
-
+```{=html}
+</section>
+<p class="ls-end"><a href="https://scholar.google.com/citations?user=Ecjx73cAAAAJ">Full list on Google Scholar</a><a href="https://connects.catalyst.harvard.edu/Profiles/display/Person/122979">Full list on Harvard Catalyst</a></p></div></div>
+```

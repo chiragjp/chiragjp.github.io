@@ -3,6 +3,7 @@ title: "Vy Nguyen, PhD"
 subtitle: "Post-doctoral Fellow"
 description: "Exposome and cancer"
 author: "Chirag"
+aliases: [/members/vy.html]
 date: "1/7/2023"
 image: /img/vy.jpg
 categories:

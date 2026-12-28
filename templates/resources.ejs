@@ -1,0 +1,10 @@
+```{=html}
+<% const more = l => l ? l.map(x => `<a href="${x.link}">${x.text}</a>`).join("") : ""; for (const s of items) { %>
+<section class="pb-group" id="<%= s.id %>"><div class="pb-head"><h2><%= s.section %></h2><p><%= s.intro %></p></div>
+<% if (s.cards) { %><ul class="pb-list"><% for (const c of s.cards) { %>
+<li><a class="pb-pic" href="<%= c.link %>" tabindex="-1" aria-hidden="true"><img src="img/tools/<%= c.image %>" alt="" width="560" height="420" loading="lazy"></a>
+<div><h3><a href="<%= c.link %>"><%= c.title %></a></h3><p class="say"><%= c.say %></p><p class="more"><%= more(c.links) %></p></div></li><% } %></ul>
+<% } else { %><ul class="rs-rows"><% for (const r of s.rows) { %>
+<li><h3><a href="<%= r.link %>"><%= r.title %></a></h3><p><%= r.say %></p><p class="more"><%= more(r.links) %></p></li><% } %></ul><% } %></section>
+<% } %>
+```

@@ -1,0 +1,41 @@
+---
+pagetitle: "What changes in the blood on a GLP-1 drug?"
+description: "How a map of blood proteins in type 2 diabetes was compared with two trials of semaglutide."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind MAP-D</p>
+<h1>What changes in the blood on a GLP-1 drug?</h1>
+<p class="lede">Many proteins that track with weight and blood sugar moved back on semaglutide. Some did not.</p></header>
+<div class="st-body">
+<p>Type 2 diabetes does not look the same in everyone. Blood sugar is how we stage it. It may not capture everything that is going on.</p>
+<p>Sivateja Tangirala led the work on a map of proteins called MAP-D. It covers 2,923 proteins in about 42,000 people in UK Biobank. We related each protein to body weight, blood sugar and a ratio of blood fats. The ratio is a rough stand-in for insulin resistance.</p>
+<h2>Comparing the map with two trials</h2>
+<p>We then looked at protein data from two trials of semaglutide. They lasted 68 weeks. We asked if the drug moved each protein against its link with the trait.</p>
+<figure aria-label="Proteins that moved back in two trials"><p class="fig-title">How many proteins moved back?</p>
+<p class="fig-sub">Share of the linked proteins that changed on semaglutide</p>
+<div class="share"><p>People with obesity and no diabetes (STEP 1, 669 proteins)</p><div class="bar"><span class="p" style="width:71.9%">481 moved back</span><span class="r" style="width:28.1%">188 did not</span></div></div>
+<div class="share"><p>People with obesity and type 2 diabetes (STEP 2, 415 proteins)</p><div class="bar"><span class="p" style="width:64.3%">267 moved back</span><span class="r" style="width:35.7%">148 did not</span></div></div>
+<figcaption>Changes count at p &lt; 0.05 in the trial, before correcting for the number of tests. Some would be expected by chance.</figcaption></figure>
+<p>Most of the proteins moved back. In the first trial 188 did not. Some of these were associated with later coronary artery disease. Some are also targets of approved drugs. They may be worth a look for people who need more than one treatment.</p>
+<h2>What this does not say</h2>
+<p>This is a preprint and has not been peer reviewed. We compared two different sources of data. The people in the trials were not the people in UK Biobank. The two sources also measured proteins with different technologies.</p>
+<p>A protein that did not move back is not a sign that the drug failed. It may not matter for health. We do not know yet if changing it would help anyone. That would need new experiments and trials.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://doi.org/10.1101/2025.09.26.25336579">Assessing Type 2 Diabetes and GLP-1 agonist response trajectories with a proteomic atlas of glycemic stages</a><small>Tangirala and colleagues, medRxiv preprint, 2025, revised 2026</small></li>
+<li><a href="https://chiragjp-mapd.share.connect.posit.cloud">The MAP-D atlas</a><small>Interactive app</small></li>
+</ul></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-6">See every protein</a><a href="proteomics.html">Next story: habits and blood proteins</a></nav>
+</div></div>
+```

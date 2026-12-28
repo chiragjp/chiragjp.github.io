@@ -2,45 +2,46 @@ project:
   type: website
 
 website:
-  title: "Chirag Patel's Group"
+  title: "Patel Group, Harvard Medical School"
+  site-url: https://www.chiragjpgroup.org
+  description: "AI and statistical tools to find robust links between genes, the environment and disease. Chirag Patel’s group in Biomedical Informatics at Harvard Medical School."
   favicon: "img/logo.png"
+  image: img/share.png
+  open-graph: true
+  twitter-card:
+    creator: "@chiragjp"
+    card-style: summary_large_image
   google-analytics: "G-QRGRZ5HCRW"
+  # The main pages draw their own header. This one shows on posts and member pages.
   navbar:
-    background: light
+    title: "Patel Group"
+    background: white
+    search: false
     right:
-      - href: index.qmd
-        text: Home
-      - href: members.qmd
-        text: The Group
-      - href: resources.qmd
-        text: Resources
       - href: pubs.qmd
         text: Publications
-      - href: about.qmd
-        text: About
-      - icon: twitter
-        href: https://twitter.com/chiragjp
-        aria-label: Twitter
+      - href: members.qmd
+        text: People
+      - href: resources.qmd
+        text: Tools and data
+      - href: join.qmd
+        text: Join us
+  # Shared by every page.
   page-footer:
-    left: 
-      - text: "&copy; Chirag J Patel"
-        href: https://dbmi.hms.harvard.edu/people/chirag-patel
-      - text: Google Scholar
-        href: https://scholar.google.com/citations?user=Ecjx73cAAAAJ
-      - icon: github
-        href: https://github.com/chiragjp
-      - icon: twitter
-        href: https://twitter.com/chiragjp
-        aria-label: Twitter
+    left: |
+      [\@chiragjp](https://x.com/chiragjp) [Google Scholar](https://scholar.google.com/citations?user=Ecjx73cAAAAJ) [GitHub](https://github.com/chiragjp) [Harvard Medical School](https://dbmi.hms.harvard.edu/people/chirag-patel) [Updated {{< meta updated >}}]{.upd}
+    right: |
+      ![](/img/logo.png){width=52 fig-alt="Patel Group logo: six circles joined to one in the center"}
   search: false
-      
+
+# Shown in the footer. Change it when the site is published.
+updated: "December 28, 2026"
+
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme/site.scss]
     css: styles.css
     toc: true
-    mainfont: "Helvetica Neue"
-    fontsize: 1em
+    canonical-url: true
 
 editor: visual
-

@@ -1,92 +1,34 @@
 ---
-title: ""
-tbl-colwidths: [25,15,60]
+pagetitle: "People"
+description: "Current members and alumni of the Patel Group at Harvard Medical School."
+format:
+  html:
+    theme: [cosmo, theme/base.scss, theme/research.scss, theme/lists.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
 listing:
-  id: current-members
-  contents: members
-  sort: "date asc"
-  type: grid
-  fields: [image, title, subtitle, description]
-  categories: false
+  id: people-list
+  contents: data/people.yml
+  template: templates/people.ejs
+  sort: false
+  page-size: 100
+  sort-ui: false
+  filter-ui: false
 ---
 
-## PhD trainees and post-doctoral associates
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#list">Skip to the list</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="ls-main"><div class="ls-head"><h1>People</h1><p class="lede">We come from computer science, statistics, biology and medicine. Here is what each of us is working on now.</p></div><div id="list">
+```
 
-::: {#current-members}
+::: {#people-list}
 :::
 
-## Undergraduates
-
-|                  |           |                 |
-|-----------------:|-----------|-----------------|
-|     Margaret Yin | 2022-2025 | Harvard College |
-|    Ambika Grover | 2024-     | Harvard College |
-| Harkirat Bhullar | 2022-2023 | Harvard College |
-|  Adithya Madduri | 2024-     | Harvard College |
-|  Akshaya Ravi    | 2025-     | Harvard College |
-
-## [Summer Institute of Biomedical Informatics](https://dbmi.hms.harvard.edu/education/summer-institute-biomedical-informatics)
-
-|  |  |  |
-|---------------|---------------|-------------------------------------------|
-| Sivateja Tangirala | 2016- | Cornell  (a MBI Student at [Harvard MBI](https://dbmi.hms.harvard.edu/education/master-biomedical-informatics), and now research associate in the group) |
-| Christina Baek | 2017 | UC Berkeley (Now a CS PhD student Carnegie Mellon) |
-| Rolando Acosta Jr, PhD | 2016 | University of Puerto Rico, Humacao (PhD at Harvard Chan School of Public Health, now a biostatistician at Regeneron) |
-| Shreyas Bhave | 2016 | UC Berkeley (Now a BMI PhD student Columbia) |
-| Sanket Mehta | 2018 | Rice(Now a MD/PhD student at Columbia) |
-| Jessie Chen | 2019 | Loyola  (Now a MD student, Loyola Chicago) |
-| Jason Tan | 2019 | Rice (Now a CS PhD student, Stanford) |
-| Elizabeth Cook Anderson | 2021 | Brigham Young (Now a Quantitative Biology PhD student Dartmouth) |
-| Nuno Carvalho | 2022- | Georgia Tech (Now a Bioinformatics and Integrative Genomics student, Harvard Medical School) |
-| Taykhoom Dalal | 2022-2023 | UCLA (Now a Bioinformatics PhD student, Cornell Tech) |
-| Johnathan Shih | 2022 | Texas A&M |
-| Chloe McCreery | 2022 | MIT (Now an MD student) |
-| Pia Davis | 2023 | Barnard College |
-| Neha Dantuluri | 2023 | South Florida (Now a MS Student, Harvard Medical School) |
-| Adway Wadekar | 2024 | Duke |
-| Krithik Vishwanath | 2025 | Texas (Now a Churchill Fellow) |
-| Helen Qian | 2025 | Cornell |
-| Youssef Gehad | 2024 | Rice |
-
-## Master's Students
-
-|  |  |  |
-|-------------:|--------------|--------------------------------------------|
-| Kajal Claypool, MBI, PhD | 2017-2023 | [Masters of Biomedical Informatics](https://dbmi.hms.harvard.edu/education/master-biomedical-informatics) (now group leader at MIT Lincoln Labs) |
-| Grace Mahoney, MS | 2015-18 | [Bioinformatics and Integrative Genomics](https://gsas.harvard.edu/programs-of-study/all/bioinformatics-and-integrative-genomics) (now a consultant at McKinsey) |
-| Undina Gisladottir, MBI | 2018 | [Masters of Biomedical Informatics](https://dbmi.hms.harvard.edu/education/master-biomedical-informatics) (now PhD Student at Columbia MBI) |
-| Yeran Li, MS, PhD | 2016-17 | [Masters of Biostatistics](https://www.hsph.harvard.edu/biostatistics/masters-programs/) (now a director at Merck) |
-| Shuhei Miyasaka | 2018 | [Masters of Biostatistics](https://www.hsph.harvard.edu/biostatistics/masters-programs/) (now a biostatistician at IQVIA) |
-| Jean-Baptiste Prost | 2020-2022 | [Masters of Life Sciences Engineering](https://www.epfl.ch/education/master/programs/life-sciences-engineering/), Ecole Polytechnique federale de Lausanne, Lausanne Switzerland |
-| Caiwei Tian | 2022-2023 | [Masters of Data Science](https://seas.harvard.edu/applied-computation/graduate-programs/masters-data-science), Harvard University, Paulson School of Engineering and Applied Sciences |
-| Estelle Reynard | 2022- | [Masters of Data Science](https://www.epfl.ch/education/master/programs/data-science/), Ecole Polytechnique federale de Lausanne, Lausanne Switzerland |
-| Charlyne Burki | 2022- | [Masters of Data Science](https://www.epfl.ch/education/master/programs/data-science/), Ecole Polytechnique federale de Lausanne, Lausanne Switzerland |
-| Yumin Wang | 2022-2023 | [Masters of Biomedical Informatics](https://dbmi.hms.harvard.edu/education/master-biomedical-informatics), Harvard Medical School (now PhD student at USC) |
-| Renhao Luo | 2022-2023 | [Masters of Biomedical Informatics](https://dbmi.hms.harvard.edu/education/master-biomedical-informatics), Harvard Medical School (now PhD student at Scripps) |
-| Tom Mery | 2024 | [Masters of Data Science](https://www.epfl.ch/education/master/programs/data-science/), Ecole Polytechnique federale de Lausanne, Lausanne Switzerland |
-| Stephanie Chen | 2025 | [Masters of Biomedical Informatics](https://dbmi.hms.harvard.edu/education/master-biomedical-informatics), Harvard Medical School |
-
-
-## Alumni
-
-### PhD Students
-
-|  |  |  |
-|----------------:|-----------------|---------------------------------------|
-| [Adam Brown, PhD](https://www.linkedin.com/in/adam-sam-brown/) | 2015-17 | [Biological and Biomedical Sciences](https://gsas.harvard.edu/programs-of-study/all/biological-and-biomedical-sciences) (now at QuartzBio) |
-| [Alan Le Goallec, PhD](https://www.linkedin.com/in/alan-le-goallec-758a02126/) | 2016-21 | [Systems, Synthetic, and Quantitative Biology](Systems,%20Synthetic,%20and%20Quantitative%20Biology) (now a data scientist at Quantum Black/McKinsey) |
-| [Braden Tierney, PhD](https://www.bradentierney.com) | 2017-21 | [Biological and Biomedical Sciences](https://gsas.harvard.edu/programs-of-study/all/biological-and-biomedical-sciences) (now Academic Director of Exposomics in Patel Group) and co-founder, [Two Frontiers Project](https://twofrontiers.org) |
-| [Danielle Rasooly, PhD](https://www.linkedin.com/in/danielle-rasooly/) | 2015-20 | [Bioinformatics and Integrative Genomics](https://gsas.harvard.edu/programs-of-study/all/bioinformatics-and-integrative-genomics) (now research associate in Brigham and Women's Hospital) |
-| [Yixuan He, PhD](https://www.heylab.org) | 2019-22 | [Bioinformatics and Integrative Genomics](https://gsas.harvard.edu/programs-of-study/all/bioinformatics-and-integrative-genomics) (now assistant professor at UT Health, Houston) |
-| [Tom van der Meer, MD, PhD](https://www.researchgate.net/profile/Tom-Van-Der-Meer "Tom") | 2020-21 | [University of Groningen](https://www.researchgate.net/profile/Tom-Van-Der-Meer) (now a clinical fellow in Utrecht, Netherlands) |
-| [Sam Zimmerman, PhD](https://www.linkedin.com/in/samuel-zimmerman-1769a67a/) | 2020-23 | [Biological and Biomedical Sciences](https://gsas.harvard.edu/programs-of-study/all/biological-and-biomedical-sciences) (now post-doc in Ramnik Zavier's group, Broad Institute) |
-
-### Post-Doctoral Fellows
-
-|  |  |  |
-|----------------:|-----------------|--------------------------------------|
-| [Dena Zeraatkar, PhD](https://www.denazera.com) | 2020-22 | [Banting Fellow, CIHR](https://banting.fellowships-bourses.gc.ca/en/2019-2020-eng.html) (now an Assistant Professor at McMaster University) |
-| [Chirag Lakhani, PhD](https://cmlakhan.github.io) | 2014-20 | Now staff scientist, New York Genome Center |
-| [Ming-Kei (Jake) Chung, PhD](https://www.linkedin.com/in/jakemkc/) | 2016-2023 | Now an Assistant Professor at Chinese University, Hong Kong |
-| [Vy Nguyen, PhD](https://www.linkedin.com/in/vy-nguyen-6841459b) | 2021-2024 | Post-doctoral fellow at University of Michigan |
-| [Pedram Fard, PhD](https://dbmi.hms.harvard.edu/people/pedram-fard) | 2022-2025 | Post-doctoral fellow at Mass General Brigham |
+```{=html}
+</div><p class="ls-end"><a href="join.html">Join us</a></p></div></div>
+```

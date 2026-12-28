@@ -1,0 +1,50 @@
+---
+pagetitle: "One question, nearly 100,000 ways to ask it"
+description: "How a method for testing vitamins and pollutants was used to ask what we could learn from COVID-19 policies."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind vibration of effects</p>
+<h1>One question, nearly 100,000 ways to ask it</h1>
+<p class="lede">We built a method to study vitamins and pollutants. We later used it to ask what the data could say about COVID-19 policies.</p></header>
+<div class="st-body">
+<p>Every observational study involves choices. Should the analysis adjust for smoking? For income? For both? Each choice can be defended. Each can also move the answer. A paper usually reports only a few of them.</p>
+<p>In 2015, with Belinda Burford and John Ioannidis, we tried to report many of them together. We took 417 measures of health and environment from a US national survey. We related each one to the risk of death in 8,192 ways. We called the spread in the answers the vibration of effects.</p>
+<p>For 31% of the measures, the direction of the result could change. Vitamin E was one example. It looked linked to a higher risk of death in some analyses and a lower risk in others.</p>
+<h2>Then came the pandemic</h2>
+<p>Scientists made strong claims about which government policies worked. With Eran Bendavid at Stanford, we wanted to know if the data could support them. We were optimistic that some policies would look consistently helpful.</p>
+<p>We compared government responses in 181 countries with cases, infections and deaths in 2020 and 2021. We varied the policy, the outcome, the time period and the model. That made nearly 100,000 analyses.</p>
+<figure aria-label="Direction of 98,404 analyses"><p class="fig-title">Did outcomes look better or worse after stricter policies?</p>
+<p class="fig-sub">Share of 98,404 analyses pointing each way</p>
+<div class="share"><div class="bar"><span class="p" style="width:42%">42% better</span><span class="r" style="width:58%">58% worse</span></div></div>
+<figcaption>This is the direction of each estimate only. Fewer than 1 in 10 in either direction were statistically significant after correcting for the number of tests. Neither direction shows cause. Counts follow the paper’s October 2024 correction.</figcaption></figure>
+<p>We did not find a clear pattern for any policy, outcome or time period. As a check, we ran the same kind of models on simulated data based on the arrival of the measles vaccine. All of them found the benefit.</p>
+<h2>What this does not say</h2>
+<p>It does not say the policies failed. Some may have saved lives. We compared whole countries and could have missed effects in a city or a school district. We also cannot know what would have happened without the policies. We think the data are too weak to support strong claims in either direction.</p>
+<p>In STAT, we argued for better evidence. Health data could be collected before the next emergency. More policies could be tested by experiment.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://www.statnews.com/2024/06/05/100000-models-not-much-was-learned-stopping-covid-19-pandemic/">100,000 models show that not much was learned about stopping the Covid-19 pandemic</a><small>Bendavid and Patel, STAT, 2024. Subscription may be needed.</small></li>
+<li><a href="../posts/oped.html">Our text of the essay</a><small>On this site, with an app to explore the models</small></li>
+<li><a href="https://doi.org/10.1126/sciadv.adn0671">The COVID-19 policy study</a><small>Science Advances, 2024</small></li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2015.05.029">The vibration of effects paper</a><small>Journal of Clinical Epidemiology, 2015</small></li>
+</ul></section>
+<section><h2>Related work</h2><ul>
+<li><a href="https://doi.org/10.64898/2026.08.28.26361666">Testing claimed associations of prenatal acetaminophen with neurodevelopmental disorders: re-analysis using bias-correction methods</a><small>Grover and colleagues, International Journal of Epidemiology, in press. The link goes to the 2026 preprint.</small></li>
+</ul></section>
+<section><h2>Attention online</h2><div class="st-badge"><p>COVID-19 policy study</p><div class="altmetric-embed" data-badge-type="donut" data-doi="10.1126/sciadv.adn0671" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></div></div><div class="st-badge"><p>Vibration of effects</p><div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.jclinepi.2015.05.029" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></div></div><small>Live from <a href="https://www.altmetric.com">Altmetric</a>. It counts mentions, not quality.</small></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-9">Try the 8,192 models</a><a href="atlas.html">Next story: the exposome atlas</a></nav>
+</div></div>
+```

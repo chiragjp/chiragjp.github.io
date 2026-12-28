@@ -4,6 +4,7 @@ subtitle: "Post-doctoral Fellow"
 description: "Geospatial data science and climate"
 author: "Chirag"
 image: /img/pedram.jpg
+aliases: [/members/pedram.html]
 date: "1/7/2023"
 categories:
   - exposome

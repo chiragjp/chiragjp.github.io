@@ -1,0 +1,37 @@
+---
+pagetitle: "Join us"
+description: "How to join the Patel Group at Harvard Medical School, and what to read before getting in touch."
+aliases: [about.html]
+format:
+  html:
+    theme: [cosmo, theme/base.scss, theme/research.scss, theme/lists.scss]
+    page-layout: custom
+    toc: false
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#phd">Skip to how to join</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html" aria-current="page">Join us</a></header>
+<div class="ls-main"><div class="ls-head"><h1>Join us</h1><p class="lede">I am taking PhD students. A great student comes to me with experience in research and in writing papers. They have ideas that are ambitious and original, and they are hungry.</p>
+<div class="jn-ai"><p>I am interested in new directions in AI, where these technologies can enhance meta-science and biology research. These include:</p>
+<ul><li>statistical machine learning and computational molecular epidemiology</li><li>AI agents for science</li><li>foundation models for health data, combining genes, proteins, exposures and wearables</li><li>causal AI</li><li>testing whether findings made with AI hold up</li></ul></div>
+<nav class="ls-jump" aria-label="On this page"><a href="#phd">PhD programs</a><a href="#faq">Read before you contact me</a><a href="#funding">Funding</a><a href="#contact">Contact</a></nav></div>
+<section class="jn" id="phd"><h2>PhD programs</h2><div><p>I can take students from four PhD programs at Harvard.</p>
+<ul><li><a href="https://dbmi.hms.harvard.edu/education/phd-program/ai-medicine-phd-track">AI in Medicine</a></li><li><a href="https://dbmi.hms.harvard.edu/education/phd-program/big-phd-track">Bioinformatics and Integrative Genomics</a></li><li><a href="https://bbsphd.hms.harvard.edu/">Biological and Biomedical Sciences</a></li><li><a href="https://ssqbphd.hsites.harvard.edu/">Systems, Synthetic, and Quantitative Biology</a></li></ul>
+<p>I also teach one of the core classes in AI in Medicine with <a href="https://dbmi.hms.harvard.edu/people/arjun-raj-manrai">Raj Manrai</a> and <a href="https://dbmi.hms.harvard.edu/people/isaac-kohane">Zak Kohane</a>. It is called <a href="https://dbmi.hms.harvard.edu/education/courses/bmif-202">Artificial Intelligence in Medicine I</a>.</p></div></section>
+<section class="jn-faq" id="faq"><h2>Read before you contact me</h2>
+<div class="jn-q"><h3>I am in high school or college. Can I work with you?</h3><div><p>It is OK to reach out with your interests, and I will try to respond. Usually I can’t work with people remotely or in person.</p><p>I strongly urge you to apply to the <a href="https://dbmi.hms.harvard.edu/education/sibmi">Summer Institute in Biomedical Informatics</a>. It is for undergraduates who are US citizens or permanent residents.</p></div></div>
+<div class="jn-q"><h3>Can you take me as a PhD student directly?</h3><div><p>No. You will need to apply to one of the programs above before I can start working with you. Give a compelling reason to work with me in your application, and I will try to take a look.</p><p>The AI in Medicine program asks applicants not to contact its faculty. <a href="https://dbmi.hms.harvard.edu/education/phd-program/ai-medicine-phd-track">Its page</a> says where to send questions.</p></div></div>
+<div class="jn-q"><h3>Can I use AI to write to you?</h3><div><p>It is hard for me to read AI-generated material. Try to come with your own original ideas.</p></div></div>
+<div class="jn-q"><h3>I study outside the US and my program requires a study abroad. Can you host me?</h3><div><p>I am happy to host you. You will have to provide evidence that the study is about research and will meet the needs of your curriculum.</p><p>You will also need to find support. Sometimes I have some, depending on the scope of the project. We will need to figure out the timing too, because visa sponsorship takes a long time.</p></div></div>
+</section>
+<section class="jn" id="funding"><h2>Funding</h2><div><p>Our work is supported by the National Institutes of Health and ARPA-H.</p>
+<ul class="jn-grants"><li><a href="https://reporter.nih.gov/project-details/11396244">NEXUS: Network for Exposomics in the U.S.</a><small>NIEHS U24 ES036819</small></li><li><a href="https://reporter.nih.gov/project-details/11376508">Cataloging multi-ancestry ’omic readouts of the environmental and genetic determinants of type 2 diabetes</a><small>NIDDK R01 DK137993</small></li><li><a href="https://reporter.nih.gov/project-details/11291044">Identifying transcriptomic and exposomic factors that explain sex-specific trajectories of Alzheimer’s disease and related dementias</a><small>NIA U01 AG090913</small></li><li><a href="https://reporter.nih.gov/project-details/11418111">The confluence of extreme heat and cold on aging and longevity</a><small>NIA R01 AG074372</small></li><li><a href="https://www.publichealth.columbia.edu/research/centers/center-innovative-exposomics/research/indipharm">IndiPHARM: individualized pharmacology</a><small>ARPA-H D24AC00345</small></li></ul>
+<p>Past support came from NIEHS (<a href="https://reporter.nih.gov/project-details/11115672">R01 ES032470</a>, R21, K99/R00), NIAID (<a href="https://reporter.nih.gov/project-details/9892947">R01 AI127250</a>), NIDDK (<a href="https://reporter.nih.gov/project-details/10251889">T32 DK110919</a>), the National Science Foundation, the <a href="https://datascience.harvard.edu">Harvard Data Science Institute</a> and the <a href="https://www.hsph.harvard.edu/niehs/">Harvard Chan NIEHS Center</a>.</p>
+<p>We have had computing support from Sanofi, Amazon Web Services, Microsoft Azure, Oracle Cloud and Google.</p></div></section>
+<section class="jn" id="contact"><h2>Contact</h2><div><p>Chirag Patel<br><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#104;&#105;&#114;&#97;&#103;&#64;&#104;&#109;&#115;&#46;&#104;&#97;&#114;&#118;&#97;&#114;&#100;&#46;&#101;&#100;&#117;">&#99;&#104;&#105;&#114;&#97;&#103;&#64;&#104;&#109;&#115;&#46;&#104;&#97;&#114;&#118;&#97;&#114;&#100;&#46;&#101;&#100;&#117;</a><br><a href="https://x.com/chiragjp">@chiragjp</a></p>
+<p><a href="https://dbmi.hms.harvard.edu/">Department of Biomedical Informatics</a>, Harvard Medical School<br>Countway Library, 10 Shattuck Street<br>Boston, MA 02115</p></div></section>
+</div></div>
+```

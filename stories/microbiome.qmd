@@ -1,0 +1,48 @@
+---
+pagetitle: "What can the mouth tell us about how we live?"
+description: "An atlas of the bacteria in the mouth and their links to exposures, age and health in 9,847 people."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind the oral microbiome atlas</p>
+<h1>What can the mouth tell us about how we live?</h1>
+<p class="lede">The mouth meets food, smoke and air every day. We looked at how its bacteria differ with exposures, age and health.</p></header>
+<div class="st-body">
+<p>Hundreds of kinds of bacteria live in the mouth. Some are linked to tooth decay and gum disease. Some have been linked to conditions elsewhere in the body. Most studies look at one disease or one exposure at a time.</p>
+<p>Byeongyeon (Terry) Cho led a broader look with Aleksandar Kostic and Braden Tierney. The samples came from NHANES, a US national health survey. Another group had already sequenced the bacteria in oral rinses from 2009 to 2012 and shared the data. We used samples from 9,847 people.</p>
+<h2>Testing everything together</h2>
+<p>We compared 1,349 groups of bacteria with more than 600 features of each person. They included 473 exposures, such as smoking, diet and chemicals in blood and urine. That is a large number of tests. Some will look positive by chance.</p>
+<figure aria-label="Exposure tests before and after correction"><p class="fig-title">How many exposure links are left after correction?</p>
+<p class="fig-sub">Share of 638,077 tests of exposures and bacteria</p>
+<div class="share"><p>Passed the usual bar, p &lt; 0.05</p><div class="bar"><span class="r" style="width:14.9%">14.9%</span></div></div>
+<div class="share"><p>Expected to pass it by chance if there were no links</p><div class="bar"><span class="n" style="width:5%;padding:0"></span><em>5%</em></div></div>
+<div class="share"><p>Passed after correcting for the number of tests</p><div class="bar"><span class="p" style="width:3.5%;padding:0"></span><em>3.5%</em></div></div>
+<figcaption>The correction holds the expected share of false findings at 5%. It left 22,108 of the 95,122 links that passed the usual bar.</figcaption></figure>
+<h2>Smoking stood out</h2>
+<p>Markers of smoking had some of the clearest links. People with more cotinine in their blood had fewer bacteria that tolerate oxygen. They had more that live without it or that tolerate acid. Cotinine is what the body makes from nicotine. The pattern was stronger in people who smoked more. It was weaker in people whose last cigarette was longer ago.</p>
+<p>People who reported more sugar had more of the bacteria linked to tooth decay. Age mattered too. Different bacteria were most common at different ages.</p>
+<h2>Links beyond the mouth</h2>
+<p>We also saw links with emphysema, asthma and heart attack. There were fewer of them. They do not tell us if the bacteria play a part in these diseases.</p>
+<h2>What this does not say</h2>
+<p>These are associations. The survey sees each person once. The bacteria could contribute to disease, result from it or simply travel with it. Some of the links are likely to be false positives. Smoking, dental care and medicines are hard to separate fully.</p>
+<p>The method identifies groups of bacteria and not strains. A rinse mixes bacteria from different parts of the mouth. Diet came from what people recalled eating in one day. The paper is in press and the numbers here come from the preprint.</p>
+<p>The data and code are public. We hope others will test the links in other populations.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://doi.org/10.64898/2026.02.23.707541">The oral microbiome is a population-scale readout of the exposome, age, and systemic health</a><small>Cho, Kostic, Tierney and Patel, Cell Host &amp; Microbe, in press. The link goes to the 2026 preprint.</small></li>
+<li><a href="https://doi.org/10.5281/zenodo.17849473">Data</a><small>Zenodo</small></li>
+<li><a href="https://github.com/terry-b-cho/OralMicroNHANES">Code</a><small>GitHub</small></li>
+</ul></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-2">See all the tests</a><a href="alzheimers.html">Next story: what a new test adds</a></nav>
+</div></div>
+```

@@ -1,6 +1,6 @@
 ---
 title: "Sara Cromer, MD"
-subtitle: "Post-doctoral Fellow"
+subtitle: "Assistant Professor of Medicine, Mass General Brigham"
 description: "Diabetes and health disparities"
 author: "Chirag"
 image: /img/sara.png

@@ -1,0 +1,28 @@
+/*-- scss:rules --*/
+// Story pages behind the papers in the opening. Loaded after research.scss.
+.st-main { max-width: 1080px; margin: 0 auto; padding: 48px 40px 72px; display: grid; grid-template-columns: minmax(0, 660px) 240px; gap: 0 72px; }
+.st-head { grid-column: 1 / -1; padding-bottom: 30px; margin-bottom: 34px; border-bottom: 1px solid var(--ink); }
+.st-head .status { margin-bottom: 12px; }
+.oa .st-head h1 { max-width: 17em; font-size: clamp(2rem, 4.2vw, 3.3rem); }
+.st-head .lede { margin-top: 20px; }
+.st-body { font-size: 1.09rem; line-height: 1.6; }
+.oa .st-body p + p { margin-top: 1.05em; }
+.oa .st-body h2 { font-size: 1.25rem; font-weight: 700; margin: 1.9em 0 .5em; }
+.oa .st-body figure { visibility: visible; margin: 34px 0; padding: 20px 0; border: solid #cfcfcf; border-width: 1px 0; }
+.st-body .share { margin-top: 14px; }
+.oa .st-body .share p { font-size: .9rem; line-height: 1.4; }
+.oa .st-body .bar span { white-space: nowrap; }
+.oa .st-body .bar .r { font-size: inherit; letter-spacing: 0; }
+.st-side { font-size: .9rem; }
+.oa .st-side h2 { font-size: .9rem; font-weight: 700; margin: 0 0 10px; }
+.oa .st-side li { padding: 10px 0; border-top: 1px solid #cfcfcf; }
+.st-side small { display: block; color: #4a4a4a; font-size: .84em; }
+.oa .st-side section + section { margin-top: 34px; }
+.st-next { grid-column: 1 / -1; margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--ink); display: flex; flex-wrap: wrap; gap: 8px 32px; font-weight: 700; }
+// Altmetric badges sit beside their label.
+.oa .st-badge { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 0; border-top: 1px solid #cfcfcf; min-height: 84px; }
+.oa .st-badge + small { margin-top: 6px; }
+@media (max-width: 960px) {
+  .st-main { grid-template-columns: minmax(0, 1fr); padding: 30px 20px 48px; }
+  .st-side { margin-top: 40px; }
+}

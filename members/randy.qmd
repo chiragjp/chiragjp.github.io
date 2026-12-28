@@ -1,6 +1,6 @@
 ---
 title: "Randy Ellis, PhD"
-subtitle: "Post-doctoral Fellow"
+subtitle: "Senior Scientist, Oracle"
 description: "Multi-scale/meta-science approaches to dissect brain aging"
 author: "Chirag"
 image: /img/randy.jpg

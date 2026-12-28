@@ -1,0 +1,43 @@
+---
+pagetitle: "Can a watch help forecast glucose?"
+description: "A forecasting model that combines continuous glucose monitoring with data from a wearable."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind SSM-CGM</p>
+<h1>Can a watch help forecast glucose?</h1>
+<p class="lede">We tested a model that reads a glucose sensor and a watch. It looks one hour ahead.</p></header>
+<div class="st-body">
+<p>A continuous glucose monitor takes a reading every few minutes. It shows where glucose is now. People with diabetes may also want to know where it is going and why.</p>
+<p>Shakson Isaac and Yentl Collin built a forecasting model called SSM-CGM. They used data from 741 people in the AI-READI study. Each wore a glucose sensor and a watch for 8 to 10 days. The watch recorded heart rate, breathing, steps, stress and sleep.</p>
+<h2>A modest gain in accuracy</h2>
+<p>We compared it with a Temporal Fusion Transformer. This is a common model for the task.</p>
+<figure aria-label="Average forecast error with 48 hours of history"><p class="fig-title">How far off was the forecast?</p>
+<p class="fig-sub">Average error one hour ahead with 48 hours of history, mg/dL</p>
+<div class="share"><p>SSM-CGM</p><div class="bar"><span class="p" style="width:90%">5.40</span></div></div>
+<div class="share"><p>Temporal Fusion Transformer</p><div class="bar"><span class="n" style="width:96.2%">5.77</span></div></div>
+<figcaption>Lower is better. The 95% intervals are 5.15 to 5.65 and 5.50 to 6.03. They overlap.</figcaption></figure>
+<p>The error was about 7% lower with 48 hours of history. It was about 2% lower with 12 hours. Longer histories helped both models.</p>
+<p>We also wanted a model that people could question. It shows which signals it used and when. It can also simulate a “what if.” When we raised heart rate in the model, forecast glucose fell by up to 5 mg/dL on average.</p>
+<h2>What this does not say</h2>
+<p>The simulation is not an experiment. We did not ask anyone to exercise. The result is what the model expects under assumptions that may not hold.</p>
+<p>The study is a workshop preprint in one group of people over 40. Meals were not recorded and we had to estimate them with a second model. We tested the model on later hours from the same people. The next test would be in new people. No one should use it to make decisions about insulin.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://arxiv.org/abs/2510.04386">SSM-CGM: Interpretable State-Space Forecasting Model of Continuous Glucose Monitoring for Personalized Diabetes Management</a><small>Isaac, Collin and Patel, arXiv preprint, 2025</small></li>
+</ul></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-5">Compare the models</a><a href="mapd.html">Next story: proteins and GLP-1 drugs</a></nav>
+</div></div>
+```

@@ -2,6 +2,9 @@
 title: "A multiverse approach to examine government policies in COVID-19"
 description: "1 vs 100000"
 author: "Chirag J Patel"
+headline: "Haven’t we learned anything about stopping pandemics?"
+outlet: "https://www.statnews.com/2024/06/05/100000-models-not-much-was-learned-stopping-covid-19-pandemic/"
+credit: "Bendavid and Patel, STAT News, 2024"
 date: "6/7/2024"
 ---
 

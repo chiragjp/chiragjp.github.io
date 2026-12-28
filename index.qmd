@@ -1,66 +1,48 @@
 ---
-title: "The Patel Group | Translational Bioinformatics at Harvard Medical School"
-subtitle: ""
-format: 
+pagetitle: "Patel Group, Harvard Medical School"
+description: "AI and statistical tools to find robust links between genes, the environment and disease. Chirag Patel’s group in Biomedical Informatics at Harvard Medical School."
+aliases: [index_v1.html, index_2.html]
+format:
   html:
+    theme: [cosmo, theme/base.scss, theme/splash.scss]
+    page-layout: custom
     toc: false
-    page-layout: full
+    include-after-body:
+      text: '<script src="assets/splash.js"></script>'
+resources:
+  - assets/splash.js
 ---
 
-![](img/logo.png){style="float: right;" fig-alt="dots logo that says \"Data Science of Exposome\"" fig-align="right" width="150"}
-The long-term goal of the **Patel Group** is to improve human health by developing powerful computational and AI tools that reason over two forces:  **genetics** and our **environment**.
-
----
-
-## Modeling the complex phenomena of health and disease
-Mechanistic understanding requires looking at human biology from every angle. We specialize in **multi-modal integration**, weaving together data to create a holistic view of health:
-
-* **Multi-omic pathways to health and disease:** We integrate the **proteome** (proteins), **regulome** (how genes are turned on/off), and **exposome** (environmental factors, including the microbiome) to see how the world "gets under our skin" and perturbs biological pathways.
-* **From Observation to Experiments:** We map physical manifestations of environmental and genetic interactions in both observational and experimental settings, including randomized trials.
-* **Personal and Real-world Signal:** We harness signals from wearables, insurance claims, and satellite data to track health as it happens in the real world.
-
-
----
-
-## Leadership in a new paradigm for data-driven discovery
-Our research provides the scientific foundation for action. By mapping how the **exposome**—the totality of exposures from lifestyle to pollutants—reshapes behavior, we generate the evidence needed for infrastructure and public health policies that protect the population.
-
-As leaders in [**NEXUS (the Network for Exposomics in the United States)**](https://www.nexus-exposomics.org/), we are building the digital infrastructure necessary to map how a lifetime of environmental exposures shapes our biological reality.
-
-[![Patel et al, JAMA 2014](img/corr_globes.jpg){fig-align="center"}](https://jamanetwork.com/journals/jama/article-abstract/1877218)
-
----
-
-
-## Precision meets preventative medicine and care
-We are shifting the focus from population-level inferences to personal decision-making. Instead of relying on general averages, we bring the power of 'omics down to the level of the individual.
-
-* **Prognostic Trajectories:** Using machine learning to project an individual's unique health path based on their molecular signatures and daily exposures and therapeutics.
-* **Personalized Sensing:** Building accessible AI tools that allow individuals how a change in behavior or environment might alter their biological future in real-time.
-* **Prevention First:** Prioritizing and evaluating  machine learning approaches to screen and treat conditions like **Alzheimer’s, Cancer, and Diabetes** long before they manifest.
-
----
-
-## Meta-Science: AI in the loop for trustworthy science
-Are findings from high-throughput research clinically or biologically useful?  **How can we do the best job possible to ensure big data science is translatable?**
-
-We develop computer intensive approaches to make big data based findings more robust to accelerate [meta science](https://en.wikipedia.org/wiki/Metascience), or the "science of science". We use these data approaches to study how and why we come to the conclusions that we do and if these conclusions are robust. For example, "vibration of effects" attempts to estimate how much arbitrary big data choices can [alter decision making](https://www.chiragjpgroup.org/voe/)! 
-
----
-
-### Affiliations
-
-We are part of the [Department of Biomedical Informatics](http://dbmi.med.harvard.edu/) at [Harvard Medical School](http://hms.harvard.edu/). We participate in DBMI's educational programs, including:
-
--   [Artificial Intelligence in Medicine](https://dbmi.hms.harvard.edu/education/phd-program/aim-phd-track),
--   [Bioinformatics and Integrative Genomics](https://bigphd.hms.harvard.edu),
--   [Master's in Biomedical Informatics,](https://dbmi.hms.harvard.edu/education/masters-program)
--   [Summer Institute in Biomedical Informatics](https://dbmi.hms.harvard.edu/education/sibmi)
-
-### Support
-
-We are or have been funded by the [National Institutes of Health](https://reporter.nih.gov/PISearch/9643320), the National Science Foundation, the [Harvard Data Science Institute](https://datascience.harvard.edu), and the [Harvard-Chan NIEHS Center](https://www.hsph.harvard.edu/niehs/). We are thankful for the compute and infrastructural support from Sanofi, Amazon Web Services, Microsoft Azure, Oracle Cloud, and Google.
-
-::: {layout-ncol="1"}
-![](img/Blavatnikbioinformatics.png){width="600"}
-:::
+```{=html}
+<div class="lab sp">
+<a class="lab-skip" href="#figure">Skip to the figure</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="top"><h1>What shapes our health, and how do we know?</h1>
+<div><p>We develop statistical AI and ML tools to find robust links between genes, the environment and disease.</p>
+<p class="go"><a href="research.html">See the research</a><a href="join.html">Join us</a></p></div></div>
+<section id="figure" aria-label="Six studies from the group">
+<ol>
+<li data-n="123774,5674,2321"><div class="from"><h2>Exposures and health</h2><p><b>123,774</b> pairs tested</p></div>
+<div class="flow"><canvas aria-hidden="true"></canvas></div>
+<a class="to" href="stories/atlas.html"><b>2,321</b><span>of the 5,674 links that passed a strict bar were seen in more than one survey wave</span><small>Nature Medicine, 2026</small></a></li>
+<li data-n="638077,95122,22108"><div class="from"><h2>Exposures and mouth bacteria</h2><p><b>638,077</b> pairs tested</p></div>
+<div class="flow"><canvas aria-hidden="true"></canvas></div>
+<a class="to" href="stories/microbiome.html"><b>22,108</b><span>of the 95,122 links that passed the usual bar were left after correction</span><small>Cell Host &amp; Microbe, in press</small></a></li>
+<li data-n="2686,715,235"><div class="from"><h2>Smoking and proteins in blood</h2><p><b>2,686</b> proteins tested</p></div>
+<div class="flow"><canvas aria-hidden="true"></canvas></div>
+<a class="to" href="stories/proteomics.html"><b>235</b><span>of the 715 proteins linked to smoking had genetic support</span><small>medRxiv preprint</small></a></li>
+<li data-n="560,326"><div class="from"><h2>Genes and disease</h2><p><b>560</b> phenotypes studied in twins</p></div>
+<div class="flow"><canvas aria-hidden="true"></canvas></div>
+<a class="to" href="stories/genes.html"><b>326</b><span>had evidence for a genetic contribution</span><small>Nature Genetics, 2019</small></a></li>
+<li data-n="669,481"><div class="from"><h2>Proteins and a GLP-1 drug</h2><p><b>669</b> linked proteins that changed</p></div>
+<div class="flow"><canvas aria-hidden="true"></canvas></div>
+<a class="to" href="stories/mapd.html"><b>481</b><span>moved back on semaglutide in people with obesity</span><small>medRxiv preprint</small></a></li>
+<li data-n="25,6"><div class="from"><h2>A blood test for Alzheimer’s</h2><p><b>25</b> comparisons with a simple risk equation</p></div>
+<div class="flow"><canvas aria-hidden="true"></canvas></div>
+<a class="to" href="stories/alzheimers.html"><b>6</b><span>showed a significant gain from the blood test</span><small>Lancet Digital Health, in press</small></a></li>
+</ol>
+</section>
+</div>
+```

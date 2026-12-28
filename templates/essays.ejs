@@ -1,0 +1,4 @@
+```{=html}
+<ul><% for (const p of items) { %>
+<li><a href="<%= p.outlet || p.path %>"><%= p.headline || p.title %></a><small><%= p.credit %>.<% if (p.outlet) { %> <a href="<%= p.path %>">Read it on this site</a><% } %></small></li><% } %></ul>
+```

@@ -1,0 +1,51 @@
+---
+pagetitle: "What if we tested hundreds of exposures together?"
+description: "The story behind an atlas of 619 exposures and 305 measures of health."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind the exposome atlas</p>
+<h1>What if we tested hundreds of exposures together?</h1>
+<p class="lede">Most studies pick one exposure and one disease. We looked at 619 exposures and 305 measures of health.</p></header>
+<div class="st-body">
+<p>Is vitamin E linked to blood fats? Is lead linked to blood pressure? Researchers usually ask these questions one at a time. The striking results tend to get published. The findings become fragmented and hard to compare.</p>
+<p>Genetics moved toward testing the whole genome together. We first tried this for the environment in 2010. With Jay Bhattacharya and Atul Butte, we tested 266 environmental factors for a link to type 2 diabetes in <a href="https://doi.org/10.1371/journal.pone.0010746">one paper in PLoS ONE</a>. We called it an environment-wide association study. Much of our work on the exposome began there.</p>
+<p>That paper looked at one disease. The atlas looks at 305 measures of health. With John Ioannidis and Arjun Manrai, we tested a wider set of exposures. They include diet, pollutants, infections and smoking. The data came from ten waves of a US national health survey between 1999 and 2018.</p>
+<h2>Looking for what repeats</h2>
+<p>We tested about 124,000 pairs. About 5% passed a strict statistical bar. We then asked how many appeared in more than one wave of the survey.</p>
+<figure aria-label="How often associations replicated"><p class="fig-title">Which associations showed up again?</p>
+<p class="fig-sub">Share seen at p &lt; 0.05 in more than one survey wave</p>
+<div class="share"><p>Passed the strictest bar</p><div class="bar"><span class="p" style="width:41%">41%</span></div></div>
+<div class="share"><p>Passed neither bar for significance</p><div class="bar"><span class="p" style="width:0.8%;padding:0"></span><em>0.8%</em></div></div>
+<figcaption>The strictest bar is a Bonferroni correction for every test. It was passed by 5,674 associations. Of these, 2,321 were seen again.</figcaption></figure>
+<p>Testing the exposures together let us report the links that did not hold up next to those that did. It is one way to look for reproducible findings. The waves come from the same survey. The next step is to see if the links hold in other populations.</p>
+<h2>Most links are small</h2>
+<p>The results are sobering. A single exposure typically explained about 0.1% of the differences between people. Twenty together explained a median of 3.5% across the 119 health measures we could test. Triglycerides were an exception at 43%.</p>
+<p>How we measure also seems to matter. Nutrients measured in blood gave stronger signals than what people recalled eating.</p>
+<h2>What a colleague thought</h2>
+<p><em>Nature Medicine</em> published a short briefing with the paper. It includes a comment from Thomas Hartung of Johns Hopkins, who was not an author. He was positive about the scale of the work and the care taken with statistics and reproducibility. He saw the atlas as a benchmark that other fields could use.</p>
+<h2>What this does not say</h2>
+<p>These are associations. The survey sees each person once. We cannot tell if the exposure or the health measure came first. Exposures also travel together, and it is hard to credit any one of them. The 619 are a small part of what we encounter in a lifetime.</p>
+<p>We think of the atlas as a guide to where to look next. The leads need studies that follow people over time. Some will need genetic evidence or trials.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://doi.org/10.1038/s41591-026-04266-0">An atlas of exposome–phenome associations in health and disease risk</a><small>Patel, Ioannidis and Manrai, Nature Medicine, 2026</small></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0010746">An Environment-Wide Association Study (EWAS) on type 2 diabetes mellitus</a><small>Patel, Bhattacharya and Butte, PLoS ONE, 2010</small></li>
+<li><a href="https://doi.org/10.1038/s41591-026-04286-w">An atlas to navigate environmental factors and health</a><small>Research briefing with Hartung’s comment, Nature Medicine, 2026</small></li>
+</ul></section>
+<section><h2>Attention online</h2><div class="st-badge"><p>Exposome atlas</p><div class="altmetric-embed" data-badge-type="donut" data-doi="10.1038/s41591-026-04266-0" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></div></div><small>Live from <a href="https://www.altmetric.com">Altmetric</a>. It counts mentions, not quality.</small></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-1">Explore the atlas figure</a><a href="microbiome.html">Next story: the oral microbiome</a></nav>
+</div></div>
+```

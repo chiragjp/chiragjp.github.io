@@ -1,0 +1,42 @@
+---
+pagetitle: "Do our habits show up in our blood?"
+description: "How lifestyle exposures relate to plasma proteins in UK Biobank, and how few of those links may be causal."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind HEAP</p>
+<h1>Do our habits show up in our blood?</h1>
+<p class="lede">We related 169 exposures to 2,686 proteins in blood. Many were linked. Fewer had evidence of cause.</p></header>
+<div class="st-body">
+<p>We know that smoking and exercise relate to disease. We know less about what happens in between. Proteins in the blood may offer a clue. They carry signals between tissues and they can change with how we live.</p>
+<p>Shakson Isaac led a study of about 53,000 people in UK Biobank. The study is called HEAP. We looked for links between exposures and proteins that appeared in two separate groups of participants.</p>
+<h2>Many links and less evidence of cause</h2>
+<p>Pack-years of smoking were linked to 715 proteins. A link can arise for many reasons. We used genetics as a second line of evidence. The method is called Mendelian randomization.</p>
+<figure aria-label="Proteins linked to pack-years of smoking"><p class="fig-title">What happened to the 715 proteins linked to smoking?</p>
+<p class="fig-sub">Number of proteins</p>
+<div class="share"><p>Linked to pack-years of smoking</p><div class="bar"><span class="p" style="width:100%">715</span></div></div>
+<div class="share"><p>Could be tested with genetics</p><div class="bar"><span class="p" style="width:73.1%">523</span></div></div>
+<div class="share"><p>Had genetic support</p><div class="bar"><span class="p" style="width:32.9%">235</span></div></div>
+<figcaption>Genetic support means the result was consistent with smoking affecting the protein. A protein without support may still be affected.</figcaption></figure>
+<p>We also asked which proteins might sit on the path from a habit to a disease. Only a minority looked consistent with that. Many seemed to report on exposure or on early disease.</p>
+<p>Some patterns resembled what others have seen in studies of exercise training and GLP-1 drugs. That suggests part of the signal may change when people change what they do.</p>
+<h2>What this does not say</h2>
+<p>This is a preprint and has not been peer reviewed. UK Biobank participants tend to be healthier than the wider population. Many of the habits were reported by the participants themselves. Genetic methods rest on assumptions that are hard to check.</p>
+<p>A protein that tracks with a habit is not a target for treatment. We see the results as a list of candidates for closer study.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://doi.org/10.1101/2025.05.07.25327178">Human Plasma Proteomics Links Modifiable Lifestyle Exposome to Disease Risk</a><small>Isaac and colleagues, medRxiv preprint, 2025, revised 2026</small></li>
+</ul></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-7">See more exposures</a><a href="genes.html">Next story: genes and environment</a></nav>
+</div></div>
+```

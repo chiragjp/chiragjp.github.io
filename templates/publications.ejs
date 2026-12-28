@@ -1,0 +1,19 @@
+```{=html}
+<% for (const s of items) { %>
+<section class="pb-group" id="<%= s.id %>"><div class="pb-head"><h2><%= s.section %></h2><p><%= s.intro %></p></div>
+<ul class="pb-list">
+<% for (const p of s.papers) { const url = p.link || ("https://doi.org/" + p.doi); %>
+<li><a class="pb-pic" href="<%= url %>" tabindex="-1" aria-hidden="true"><img src="img/papers/<%= p.image %>" alt="" width="560" height="420" loading="lazy"></a>
+<div><p class="status"><%= p.status ? p.status : "Published" %></p>
+<h3><a href="<%= url %>"><%= p.title.replace(/&/g, "&amp;") %></a></h3>
+<p class="say"><%= p.say %></p>
+<p class="cite"><%= p.authors %>. <i><%= p.journal.replace(/&/g, "&amp;") %></i>, <%= p.status === "In press" ? "in press" : p.year %></p>
+<% if (p.story || p.more || (p.doi)) { %><p class="more"><% if (p.story) { %><a href="stories/<%= p.story %>.html">Read the story</a><% } %><% if (p.more) { %><a href="<%= p.more.link %>"><%= p.more.text %></a><% } %><% if (p.doi) { %><span class="altmetric-embed" data-badge-type="4" data-doi="<%= p.doi %>" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span><% } %></p><% } %>
+</div></li>
+<% } %>
+</ul></section>
+<% } %>
+<details class="pb-credits"><summary>Where the images come from</summary><ul>
+<% for (const s of items) for (const p of s.papers) { %><li><a href="<%= p.link || ("https://doi.org/" + p.doi) %>"><%= p.title.replace(/&/g, "&amp;") %></a>. <%= p.credit %>.</li>
+<% } %></ul></details>
+```

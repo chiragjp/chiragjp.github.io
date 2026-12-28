@@ -1,6 +1,6 @@
 ---
 title: "Shakson Isaac"
-subtitle: "PhD Student (Bionformatics and Integrative Genomics)"
+subtitle: "Post-doctoral Associate"
 description: "gene-by-environment interactions"
 author: "Chirag"
 image: /img/shakson.jpg

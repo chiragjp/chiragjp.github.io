@@ -1,0 +1,91 @@
+---
+pagetitle: "Research"
+description: "Nine studies from the Patel Group, each with a figure you can explore and the story behind it."
+format:
+  html:
+    theme: [cosmo, theme/base.scss, theme/research.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script src="assets/voe.js"></script><script src="assets/opening.js"></script><script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+resources:
+  - data/voe-cadmium.json
+  - assets/voe.js
+  - data/atlas.json
+  - data/papers.json
+  - assets/opening.js
+---
+
+```{=html}
+<div class="lab oa" data-voe="data/voe-cadmium.json">
+<a class="lab-skip" href="#latest">Skip to latest research</a>
+<header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
+<a class="join" href="join.html">Join us</a></header>
+<div class="plate"><div class="words"><h1>What shapes our health, and how do we know?</h1>
+<p class="lede">We develop statistical AI and ML tools to find robust links between genes, the environment and disease. We also ask which findings hold up and which interventions may help whom.</p>
+<p class="go"><a href="join.html">Join us</a><a href="pubs.html">See the research</a></p>
+<div class="results"><div class="result" data-result><b data-top></b><p data-top-say></p></div>
+<div class="result" data-result hidden><b>22,108</b><p>of 638,077 tests linking an exposure to a group of mouth bacteria passed a correction for the number of tests.</p></div>
+<div class="result" data-result hidden><b>0.70 vs 0.62</b><p>was the accuracy with the blood marker pTau-217 added to simple risk factors, against risk factors alone. The gain was not consistent across tests.</p></div>
+<div class="result" data-result hidden><b data-level></b><p data-level-say></p></div>
+<div class="result" data-result hidden><b>5.40 mg/dL</b><p>was the average error with 48 hours of history. A transformer model had an error of 5.77, and the intervals overlap.</p></div>
+<div class="result" data-result hidden><b>188 of 669</b><p>proteins that changed on semaglutide did not move back in one trial of people with obesity but no diabetes.</p></div>
+<div class="result" data-result hidden><b>235 of 715</b><p>proteins linked to pack-years of smoking also had some genetic support for an effect of smoking on the protein.</p></div>
+<div class="result" data-result hidden><b>32%</b><p>of the variation across 560 phenotypes was estimated to be genetic. About 9% was estimated to come from surroundings that twins share.</p></div>
+<div class="result" data-result hidden><b data-hr></b><p data-say></p></div></div></div>
+<section class="papers" data-papers="data/papers.json" data-atlas="data/atlas.json" aria-roledescription="carousel" aria-label="Selected research"><div class="turn"><div class="tabs"><button type="button" data-go="0" aria-current="true">Exposome</button><button type="button" data-go="1" aria-current="false">Microbiome</button><button type="button" data-go="2" aria-current="false">Alzheimer’s</button><button type="button" data-go="3" aria-current="false">Ranges</button><button type="button" data-go="4" aria-current="false">Glucose</button><button type="button" data-go="5" aria-current="false">MAP-D</button><button type="button" data-go="6" aria-current="false">Proteomics</button><button type="button" data-go="7" aria-current="false">Genes, environment</button><button type="button" data-go="8" aria-current="false">Meta-research</button></div><button type="button" class="pause" data-pause hidden>Pause</button></div>
+<div class="stack">
+<figure data-slide aria-label="1 of 9: Exposome"><div class="meta"><p class="status">Published · Nature Medicine 2026</p><a class="story" href="stories/atlas.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41591-026-04266-0" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">Which exposures track with measures of health?</p>
+<p class="fig-sub">Each mark is one exposure. Choose a health measure.</p>
+<div class="pick" data-pick role="group" aria-label="Health measure"></div><canvas class="strip" role="img" aria-label="Strip chart of exposure associations grouped by family. The table below gives the strongest in each family."></canvas>
+<figcaption>Difference in the health measure, in standard deviations, per standard deviation of the logged exposure, adjusted for age, sex and ethnicity. Exposures seen in at least two NHANES survey waves are shown; the very weakest are left out. Dark marks have p &lt; 0.01, before correcting for the number of tests. These are associations, not causes. Drawn from the catalog behind <a href="https://doi.org/10.1038/s41591-026-04266-0">Patel, Ioannidis and Manrai, 2026</a>, which tested 619 exposures against 305 phenotypes.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="2 of 9: Oral microbiome" inert><div class="meta"><p class="status">Cell Host &amp; Microbe, in press</p><a class="story" href="stories/microbiome.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.64898/2026.02.23.707541" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">What do the bacteria in our mouths track with?</p>
+<p class="fig-sub">Each square is 100 statistical tests. Each test asks if one group of bacteria is linked to one feature of a person.</p>
+<div class="chart squares" data-tests></div>
+<figcaption>From oral rinse samples of 9,847 people in NHANES, 2009–2012, and 1,349 groups of bacteria. The correction holds the expected share of false findings at 5%. The rows are not a ranking. They differ in how the tests were set up, and the first row is not adjusted for other factors. These are associations, not causes. In press at Cell Host &amp; Microbe; values are from the preprint by <a href="https://doi.org/10.64898/2026.02.23.707541">Cho and colleagues, 2026</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="3 of 9: Alzheimer’s prognosis" inert><div class="meta"><p class="status">Lancet Digital Health, in press</p><a class="story" href="stories/alzheimers.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.11.19.25340533" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">What do Alzheimer’s biomarkers add to simple risk factors?</p>
+<p class="fig-sub">Accuracy at predicting later impairment or diagnosis in people aged 65 and over without symptoms, with 95% intervals.</p>
+<div class="chart" data-intervals="alzheimers"></div>
+<figcaption>Accuracy is the area under the ROC curve: 0.5 is chance and 1 is perfect. Risk factors are demographics, <i>APOE</i> genotype and modifiable risks. The scan comparison leaves out modifiable risks. Each pair is the year with the largest gain in that analysis. Some gains were statistically significant, but not consistently across years and data splits. Scans did better in one trial, at 0.72 against 0.62. In press at Lancet Digital Health; values are from the preprint by <a href="https://doi.org/10.1101/2025.11.19.25340533">Ellis and colleagues, 2025</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="4 of 9: Ranges" inert><div class="meta"><p class="status">Interactive atlas</p><a class="story" href="stories/ranges.html">Read the story</a></div>
+<p class="fig-title">Is this level high? It depends who you compare with.</p>
+<p class="fig-sub">Drag to set one child’s blood level of PFOS, a “forever chemical,” and see where it would rank in six studies.</p>
+<div class="chart" data-levels></div>
+<figcaption>Dots are medians, thick bars the middle half and thin bars the 5th to 95th percentiles. These are observed values, not adjusted for age or sex, and the studies differ in who took part, when, and how low their labs could measure. One of 261 chemicals from 38 studies and 22,223 people in the Human Health Exposure Analysis Resource (HHEAR). <a href="https://hhear.exposomeatlas.com">Explore them all in the atlas</a>, by Lloyd and colleagues.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="5 of 9: Glucose forecasts" inert><div class="meta"><p class="status">Preprint · arXiv 2025, NeurIPS workshop</p><a class="story" href="stories/glucose.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-arxiv-id="2510.04386" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">Can wearable data help forecast glucose an hour ahead?</p>
+<p class="fig-sub">Average forecast error, with 95% intervals. Further left is better.</p>
+<div class="chart" data-intervals="glucose"></div>
+<figcaption>SSM-CGM is a state-space model that reads continuous glucose, heart rate, breathing and activity. It is compared with a Temporal Fusion Transformer on the same 741 people in the AI-READI cohort. The intervals of the two models overlap. Preprint: <a href="https://arxiv.org/abs/2510.04386">Isaac, Collin and Patel, 2025</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="6 of 9: MAP-D" inert><div class="meta"><p class="status">Preprint · medRxiv 2025, revised 2026</p><a class="story" href="stories/mapd.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.09.26.25336579" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">Which blood proteins move back on a GLP-1 drug?</p>
+<p class="fig-sub">Each dot is a blood protein that tracks with weight, blood sugar or blood fats, and that changed on semaglutide.</p>
+<div class="chart dots" data-fates></div>
+<figcaption>“Moved back” means the drug shifted the protein against its link with the trait in UK Biobank. Changes count at p &lt; 0.05 in the trial, before correcting for the number of tests. The preprint associates some of the proteins that did not move back with later coronary artery disease. MAP-D covers 2,923 proteins in about 42,000 people. <a href="https://chiragjp-mapd.share.connect.posit.cloud">Explore the atlas</a>. Preprint, not yet peer reviewed: <a href="https://doi.org/10.1101/2025.09.26.25336579">Tangirala and colleagues</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="7 of 9: Proteomics" inert><div class="meta"><p class="status">Preprint · medRxiv 2025, revised 2026</p><a class="story" href="stories/proteomics.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.05.07.25327178" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">Which habits track with proteins in the blood?</p>
+<p class="fig-sub">Each dot is one plasma protein linked to an exposure in two separate groups of UK Biobank participants.</p>
+<div class="chart dots" data-dots></div>
+<figcaption>From HEAP, which relates 169 exposures to 2,686 plasma proteins in about 53,000 people. “Genetic support” means Mendelian randomization was consistent with the exposure affecting the protein. A dot without support is not evidence against an effect. Eight exposures are shown as examples. Preprint, not yet peer reviewed: <a href="https://doi.org/10.1101/2025.05.07.25327178">Isaac and colleagues</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="8 of 9: Genes and environment" inert><div class="meta"><p class="status">Published · Nature Genetics 2019</p><a class="story" href="stories/genes.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1038/s41588-018-0313-7" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">How much variation do genes and shared surroundings account for?</p>
+<p class="fig-sub">Share of the differences between people in 560 conditions and traits, estimated from insurance claims.</p>
+<div class="chart" data-shares></div>
+<figcaption>Estimates from 56,396 twin pairs, aged up to 24, among 44.9 million people covered by one US insurer. “Shared surroundings” is everything twins have in common beyond genes. The first bar averages all 560 phenotypes, and “everything else” includes measurement error. The three measured features come from the home zip code. From <a href="https://doi.org/10.1038/s41588-018-0313-7">Lakhani and colleagues, 2019</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figure data-slide aria-label="9 of 9: Meta-research" inert><div class="meta"><p class="status">Published · J Clin Epidemiol 2015</p><a class="story" href="stories/vibration.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1016/j.jclinepi.2015.05.029" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<p class="fig-title">One question, 8,192 ways to answer it</p>
+<p class="fig-sub">Does cadmium exposure predict death? Tick what you would adjust for.</p>
+<canvas class="curve" role="img" aria-label="Specification curve. 8,192 hazard ratios for cadmium and mortality sorted from 1.27 to 1.72. Models that adjust for smoking cluster at the lower end."></canvas>
+<div class="rows"><canvas class="bars" role="img" aria-label="For each adjustment factor, where the models that include it fall along the curve."></canvas></div>
+<figcaption>Each mark is one statistical model of blood cadmium and death from any cause in 8,600 US adults (496 deaths), always adjusted for age and sex. A hazard ratio above 1 means a higher rate of death, here per standard deviation of log cadmium. The association appears in every model we ran. Its size depends on what is adjusted for, and smoking appears to matter most. Recomputed from public NHANES 1999–2004 data with the method of <a href="https://doi.org/10.1016/j.jclinepi.2015.05.029">Patel, Burford and Ioannidis, 2015</a>; the median hazard ratio here is 1.46, against 1.43 in the paper.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+</div></section></div>
+<section class="lab-latest" id="latest"><h2>Latest research</h2><ul>
+<li><span>Nov 2026</span><a href="https://doi.org/10.1038/s41467-026-77651-5">Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease</a><span>Nature Communications</span></li>
+<li><span>Oct 2026</span><a href="https://doi.org/10.1002/alz.71842">Exposome-wide association study and predictive risk score for incident Alzheimer’s disease and related dementias</a><span>Alzheimer’s &amp; Dementia</span></li>
+<li><span>Mar 2026</span><a href="https://doi.org/10.1038/s41591-026-04266-0">An atlas of exposome–phenome associations in health and disease risk</a><span>Nature Medicine</span></li>
+</ul></section></div>
+```

@@ -1,0 +1,56 @@
+# The tools and data page is built from this file. image: file in img/tools. links: extra links shown under the entry.
+- section: "Explore the results"
+  id: explore
+  intro: "Interactive sites for looking through findings."
+  cards:
+    - {title: "Phenome-Exposome Atlas", link: "https://pe.exposomeatlas.com", image: pe.webp, say: "Look up how 619 exposures relate to 305 measures of health in a US national survey.", links: [{text: "Paper", link: "https://doi.org/10.1038/s41591-026-04266-0"}, {text: "Code", link: "https://github.com/chiragjp/nhanespewas"}, {text: "Story", link: "stories/atlas.html"}]}
+    - {title: "Exposome Evidence Atlas", link: "https://evidence.exposomeatlas.com", image: evidence.webp, say: "Look up published links between exposures and health, and trace each one to its source paper. Full access needs an account.", links: [{text: "User guide", link: "https://evidence.exposomeatlas.com/guide.html"}]}
+    - {title: "HHEAR chemical ranges", link: "https://hhear.exposomeatlas.com", image: hhear.webp, say: "See how levels of 261 chemicals differ across 38 studies.", links: [{text: "Story", link: "stories/ranges.html"}]}
+    - {title: "HEAP", link: "https://heap.bio", image: heap.webp, say: "Browse how lifestyle and surroundings relate to proteins in the blood.", links: [{text: "Preprint", link: "https://doi.org/10.1101/2025.05.07.25327178"}, {text: "Code", link: "https://github.com/shakson-isaac/HEAP"}, {text: "Story", link: "stories/proteomics.html"}]}
+    - {title: "MAP-D", link: "https://chiragjp-mapd.share.connect.posit.cloud", image: mapd.webp, say: "Follow blood proteins across stages of diabetes and during treatment.", links: [{text: "Preprint", link: "https://doi.org/10.1101/2025.09.26.25336579"}, {text: "Story", link: "stories/mapd.html"}]}
+    - {title: "GridEX", link: "https://www.confluence-project.org", image: conf.webp, say: "Extreme heat and cold on a 500 meter grid across the United States. Part of the Confluence Projects.", links: [{text: "Paper", link: "https://doi.org/10.1021/acs.est.5c03658"}]}
+    - {title: "Exposome globes", link: "https://www.chiragjpgroup.org/exposome_correlation/html/", image: globe.webp, say: "See which exposures tend to occur together.", links: [{text: "Paper", link: "https://doi.org/10.1142/9789814644730_0023"}]}
+- section: "Ask a question"
+  id: agent
+  intro: "An AI agent that runs analyses on public data."
+  cards:
+    - {title: "Exposome Agent", link: "https://ea.exposomeatlas.com", image: ea.webp, say: "Ask a question in plain words. It runs the analysis and shows the code. The answers need checking like any other analysis.", links: [{text: "ExposomeQL code", link: "https://github.com/chiragjp/exposomeql"}]}
+- section: "Data to download"
+  id: data
+  intro: "Files you can use in your own work."
+  rows:
+    - {title: "Exposome atlas database", link: "https://doi.org/10.6084/m9.figshare.29182196", say: "NHANES data and summary statistics behind the atlas."}
+    - {title: "NHANES 1999 to 2006, merged", link: "https://doi.org/10.5061/dryad.d5h62", say: "One file with 41,474 people and 1,191 variables.", links: [{text: "Paper", link: "https://doi.org/10.1038/sdata.2016.96"}]}
+    - {title: "repoDB", link: "https://doi.org/10.6084/m9.figshare.c.3462048", say: "Approved and failed drugs, for testing drug repositioning methods. The web app is offline.", links: [{text: "Paper", link: "https://doi.org/10.1038/sdata.2017.29"}, {text: "Code", link: "https://github.com/adam-sam-brown/repoDB"}]}
+    - {title: "Neighborhood measures from the US Census", link: "https://github.com/chiragjp/acs_cdw", say: "Code to build more than 50 social and economic measures by tract, county or ZIP code area."}
+- section: "Software"
+  id: software
+  intro: "Code for running these analyses yourself."
+  rows:
+    - {title: "nhanespewas", link: "https://github.com/chiragjp/nhanespewas", say: "Test many exposures against many measures of health in R."}
+    - {title: "voe", link: "https://www.chiragjpgroup.org/voe/", say: "See how a result changes with the choice of model.", links: [{text: "Code", link: "https://github.com/chiragjp/voe"}, {text: "Story", link: "stories/vibration.html"}]}
+    - {title: "quantvoe", link: "https://github.com/chiragjp/quantvoe", say: "The same idea for larger sets of measurements.", links: [{text: "Paper", link: "https://doi.org/10.1371/journal.pbio.3001398"}, {text: "Microbiome analysis", link: "https://github.com/chiragjp/microbiome_voe"}]}
+    - {title: "PXStools", link: "https://github.com/yixuanh/PXStools", say: "Build and test scores that combine many exposures."}
+    - {title: "MeSHDD", link: "https://github.com/adam-sam-brown/MeSHDD", say: "Compare drugs by how the literature describes them. The web app is offline.", links: [{text: "Paper", link: "https://doi.org/10.1093/jamia/ocw142"}]}
+- section: "Learn"
+  id: learn
+  intro: "Teaching material you are free to look through."
+  rows:
+    - {title: "Conducting exposome-wide association studies", link: "https://github.com/chiragjp/exwas_course", say: "Slides, exercises and data for a hands-on course."}
+    - {title: "A guide to exposome-wide studies", link: "https://doi.org/10.1093/exposome/osae001", say: "A review of how to design and read them."}
+- section: "Networks"
+  id: networks
+  intro: "Larger efforts we are part of."
+  rows:
+    - {title: "NEXUS", link: "https://www.nexus-exposomics.org", say: "The Network for Exposomics in the United States coordinates exposome research.", links: [{text: "NIH grant U24ES036819", link: "https://reporter.nih.gov/project-details/10993456"}]}
+    - {title: "The Confluence Projects", link: "https://www.confluence-project.org", say: "Data on extreme weather and health."}
+- section: "Earlier projects"
+  id: earlier
+  intro: "Sites that go with older papers."
+  rows:
+    - {title: "Multidimensionality of aging", link: "https://www.multidimensionality-of-aging.net", say: "Estimates of biological age from many kinds of UK Biobank data."}
+    - {title: "Body measures and mortality", link: "https://chiragjp.shinyapps.io/nhanes_mortality_associations/", say: "How 27 measures relate to death from any cause in US adults.", links: [{text: "Paper", link: "https://doi.org/10.1016/s2666-7568(21)00212-9"}]}
+    - {title: "COVID-19 policies", link: "https://eranbendavid.shinyapps.io/CovidGovPolicies/", say: "All of the models behind our study of government responses.", links: [{text: "Paper", link: "https://doi.org/10.1126/sciadv.adn0671"}]}
+    - {title: "Type 2 diabetes in the Netherlands", link: "https://chiragjp.shinyapps.io/t2d_relative_risk_variables/", say: "Compare risk factors in the Lifelines cohort."}
+    - {title: "HIV in sub-Saharan Africa", link: "https://www.chiragjpgroup.org/dhs_hiv_meta/", say: "A study of many factors in more than 600,000 people."}
+    - {title: "Genes and environment in 560 phenotypes", link: "https://doi.org/10.1038/s41588-018-0313-7", say: "The CaTCH web app is offline. The paper has the estimates.", links: [{text: "Story", link: "stories/genes.html"}]}

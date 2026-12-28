@@ -1,0 +1,45 @@
+---
+pagetitle: "What does a new test add to a simple risk equation?"
+description: "A comparison of Alzheimer’s biomarkers with a simple risk equation in people without symptoms."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind MODAL-AD</p>
+<h1>What does a new test add to a simple risk equation?</h1>
+<p class="lede">A test can be linked to a disease and still tell us little that we did not already know.</p></header>
+<div class="st-body">
+<p>New tests can detect signs of Alzheimer’s disease in the blood and in the brain. Many papers report that they are linked to later disease. That is useful, but it leaves a question. Do they improve on what a clinician could already ask?</p>
+<p>A simple risk equation can use age, sex, education and <em>APOE</em> genotype. It can add risks that people may be able to change. Smoking, blood pressure and depression are examples. It is the comparison we think should come first.</p>
+<h2>The same comparison in several cohorts</h2>
+<p>Randy Ellis led the work. The participants were 65 or older and had no symptoms at the start. We looked at blood markers, brain scans, spinal fluid, proteins and cognitive tests. The data came from seven sources, including a clinical trial, long-running studies of aging and UK Biobank. We tested each equation on people it had not seen.</p>
+<p>Here is one example from the trial and its companion study. Take a person who later became impaired and one who did not. How often does the equation give the first person the higher risk?</p>
+<figure aria-label="How often the equation ranked two people correctly"><p class="fig-title">Who is at higher risk?</p>
+<p class="fig-sub">Times out of 100 that the equation ranked the pair correctly</p>
+<div class="share"><p>A coin toss</p><div class="bar"><span class="n" style="width:50%">50</span></div></div>
+<div class="share"><p>Simple risk equation</p><div class="bar"><span class="r" style="width:61.6%">62</span></div></div>
+<div class="share"><p>Simple risk equation plus the blood test pTau-217</p><div class="bar"><span class="p" style="width:70.1%">70</span></div></div>
+<figcaption>Seven years after the start, when the blood test added the most. The estimates are uncertain. The 95% intervals are 51 to 72 and 61 to 79. They overlap.</figcaption></figure>
+<p>The blood test was strongly linked to later impairment. Adding it moved the answer from 62 to 70. We checked the gain at five time points and in five splits of the data. It was statistically significant in 6 of the 25 checks.</p>
+<p>The gains from most of the other tests were small or uncertain. Brain scans in the trial were the clearest exception. At five years their gain was significant in all five splits.</p>
+<h2>Why this is about reproducibility</h2>
+<p>A single link in a single study can look convincing. It is harder for a new test to improve on a simple equation again and again. Reporting that comparison makes it easier to see what a test adds. Risk factors may deserve a place next to biomarkers in early screening.</p>
+<h2>What this does not say</h2>
+<p>It does not say biomarkers are of no use. They have a different role in people who already have symptoms. A gain that is not significant is not proof that there is no gain.</p>
+<p>Some groups were small. Brain imaging in UK Biobank had only 51 people who developed the disease. Some people without a diagnosis may get one later. The simple equation also needs work before anyone uses it in a clinic. The paper is in press and the numbers here come from the preprint.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://doi.org/10.1101/2025.11.19.25340533">Prognostic performance across Alzheimer’s biomarkers, multi-modal physiological measures, and clinical history in asymptomatic individuals</a><small>Ellis and colleagues, Lancet Digital Health, in press. The link goes to the 2025 preprint.</small></li>
+</ul></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-3">See three comparisons</a><a href="ranges.html">Next story: chemical ranges</a></nav>
+</div></div>
+```

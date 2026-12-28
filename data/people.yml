@@ -1,0 +1,98 @@
+# The people page is built from this file. photo: file in img/people. Leave photo out to show initials.
+- current:
+  - name: "Principal investigator"
+    people:
+      - {name: "Chirag J Patel, PhD", role: "Associate Professor of Biomedical Informatics, Harvard Medical School", photo: chirag.webp, says: "Statistical and computational methods to study how genes and the environment contribute to disease.", site: {name: "Harvard profile", link: "https://dbmi.hms.harvard.edu/people/chirag-patel"}}
+  - name: "Scientists and faculty"
+    people:
+      - {name: "Braden T Tierney, PhD", role: "Director of Exposomics and Microbial Data Sciences", photo: braden.webp, says: "The microbiome and the exposome, from people to extreme environments.", paper: {title: "Drivers of inconsistency in microbiome research", where: "PLOS Biology, 2022", link: "https://doi.org/10.1371/journal.pbio.3001556"}, site: {name: "bradentierney.com", link: "https://www.bradentierney.com"}}
+      - {name: "Federico Baldini, PhD", role: "Senior Scientist", photo: federico.webp, says: "Systems biology, the microbiome, the exposome and data science.", site: {name: "LinkedIn", link: "https://www.linkedin.com/in/fedbld/"}}
+      - {name: "Sara Cromer, MD", role: "Assistant Professor of Medicine, Mass General Brigham", photo: sara.webp, says: "Diabetes, genetics and social conditions.", paper: {title: "Genetics, socioeconomic factors and type 2 diabetes", where: "Diabetes Care, 2023", link: "https://doi.org/10.2337/dc22-1954"}}
+      - {name: "Randy Ellis, PhD", role: "Senior Scientist, Oracle", photo: randy.webp, says: "Brain aging, dementia prediction and meta-research.", paper: {title: "Alzheimer’s biomarkers and simple risk factors", where: "Lancet Digital Health, in press", link: "https://doi.org/10.1101/2025.11.19.25340533"}, site: {name: "randalljellis.github.io", link: "https://randalljellis.github.io"}}
+      - {name: "Sivateja Tangirala", role: "Research Associate", photo: sivateja.webp, says: "Blood proteins in type 2 diabetes and its treatment.", paper: {title: "A proteomic atlas of glycemic stages", where: "medRxiv preprint, 2025", link: "https://doi.org/10.1101/2025.09.26.25336579"}}
+  - name: "Post-doctoral fellows"
+    people:
+      - {name: "Akshith Doddi, MD", role: "Clinical and Research Fellow, Mass General Brigham"}
+      - {name: "Chenshuang Li, PhD", role: "Post-doctoral Fellow, with Peng Gao", says: "How the environment relates to Alzheimer’s disease and other dementias.", paper: {title: "An exposome-wide study of dementia", where: "Alzheimer’s & Dementia, 2026", link: "https://doi.org/10.1002/alz.71842"}}
+      - {name: "Dillon Lloyd, PhD", role: "Post-doctoral Fellow", photo: dillon.webp, says: "Data science for measuring and comparing chemical exposures.", paper: {title: "Measuring over 200 toxicants at once", where: "Environmental Science & Technology, 2025", link: "https://doi.org/10.1021/acs.est.5c04458"}, site: {name: "HHEAR atlas", link: "https://hhear.exposomeatlas.com"}}
+      - {name: "Shakson Isaac", role: "Post-doctoral Associate", photo: shakson.webp, says: "Genes, exposures and blood proteins, and models that forecast glucose.", paper: {title: "Plasma proteomics and the lifestyle exposome", where: "medRxiv preprint, 2025", link: "https://doi.org/10.1101/2025.05.07.25327178"}}
+      - {name: "Raghav Tandon, PhD", role: "Post-doctoral Associate", photo: raghav.webp, says: "How genes and the environment act together, including heat and place.", paper: {title: "Extreme heat and blood pressure in community health centers", where: "JAMA Network Open, 2026", link: "https://doi.org/10.1001/jamanetworkopen.2026.33066"}}
+  - name: "Graduate and medical students"
+    people:
+      - {name: "Pauline Gabrieli", role: "MD student, Harvard Medical School", paper: {title: "A proteomic atlas of glycemic stages", where: "medRxiv preprint, 2025", link: "https://doi.org/10.1101/2025.09.26.25336579"}}
+  - name: "Harvard College students"
+    people:
+      - {name: "Ambika Grover", role: "Thesis student", says: "Meta-research and bias in published evidence.", paper: {title: "Re-analysis of prenatal acetaminophen studies", where: "International Journal of Epidemiology, in press", link: "https://doi.org/10.64898/2026.08.28.26361666"}}
+      - {name: "Adithya Madduri", role: "Thesis student", says: "Machine learning for single cells and proteins in Alzheimer’s disease.", paper: {title: "Single-cell machine learning in Alzheimer’s disease", where: "Nature Communications, 2026", link: "https://doi.org/10.1038/s41467-026-77651-5"}}
+  # Other principal investigators on the group's grants. Names from NIH RePORTER.
+  collaborators:
+    - {name: "Eran Bendavid", place: "Stanford University", grants: [{title: "HIV risk in sub-Saharan Africa, 2017–22", link: "https://reporter.nih.gov/project-details/9892947"}]}
+    - {name: "Francesca Dominici", place: "Harvard T.H. Chan School of Public Health", grants: [{title: "Extreme heat and cold, aging and longevity", link: "https://reporter.nih.gov/project-details/11418111"}]}
+    - {name: "Hossein Estiri", place: "Mass General Brigham", grants: [{title: "Extreme heat and cold, aging and longevity", link: "https://reporter.nih.gov/project-details/11418111"}]}
+    - {name: "Jose Florez", place: "Massachusetts General Hospital", grants: [{title: "Training in bioinformatics for diabetes, 2017–22", link: "https://reporter.nih.gov/project-details/10251889"}]}
+    - {name: "Rima Habre", place: "University of Southern California", grants: [{title: "NEXUS", link: "https://reporter.nih.gov/project-details/11396244"}]}
+    - {name: "Arjun (Raj) Manrai", place: "Harvard Medical School", grants: [{title: "Type 2 diabetes across ancestries", link: "https://reporter.nih.gov/project-details/11376508"}, {title: "Exposure and phenotype associations, 2021–26", link: "https://reporter.nih.gov/project-details/11115672"}]}
+    - {name: "Josep Mercader", place: "Broad Institute", grants: [{title: "Type 2 diabetes across ancestries", link: "https://reporter.nih.gov/project-details/11376508"}]}
+    - {name: "Gary Miller", place: "Columbia University", grants: [{title: "NEXUS", link: "https://reporter.nih.gov/project-details/11396244"}, {title: "IndiPHARM", link: "https://www.publichealth.columbia.edu/research/centers/center-innovative-exposomics/research/indipharm"}]}
+    - {name: "Marina Sirota", place: "University of California, San Francisco", grants: [{title: "Sex differences in Alzheimer’s disease", link: "https://reporter.nih.gov/project-details/11291044"}]}
+  alumni:
+  - name: "PhD students"
+    people:
+      - {name: "Adam Brown, PhD", years: "2015–17", note: "Biological and Biomedical Sciences (now at QuartzBio)", link: "https://www.linkedin.com/in/adam-sam-brown/"}
+      - {name: "Alan Le Goallec, PhD", years: "2016–21", note: "Systems, Synthetic, and Quantitative Biology (now a data scientist at Quantum Black/McKinsey)", link: "https://www.linkedin.com/in/alan-le-goallec-758a02126/"}
+      - {name: "Danielle Rasooly, PhD", years: "2015–20", note: "Bioinformatics and Integrative Genomics (now research associate in Brigham and Women's Hospital)", link: "https://www.linkedin.com/in/danielle-rasooly/"}
+      - {name: "Yixuan He, PhD", years: "2019–22", note: "Bioinformatics and Integrative Genomics (now assistant professor at UT Health, Houston)", link: "https://www.heylab.org"}
+      - {name: "Tom van der Meer, MD, PhD", years: "2020–21", note: "University of Groningen (now a clinical fellow in Utrecht, Netherlands)", link: "https://www.researchgate.net/profile/Tom-Van-Der-Meer"}
+      - {name: "Sam Zimmerman, PhD", years: "2020–23", note: "Biological and Biomedical Sciences (now post-doc in Ramnik Zavier's group, Broad Institute)", link: "https://www.linkedin.com/in/samuel-zimmerman-1769a67a/"}
+      - {name: "Aashna Shah, PhD", years: "2022–26", note: "Systems, Synthetic, and Quantitative Biology, Harvard Medical School. Now a post-doctoral fellow in the Manrai laboratory"}
+  - name: "Post-doctoral fellows"
+    people:
+      - {name: "Dena Zeraatkar, PhD", years: "2020–22", note: "Banting Fellow, CIHR (now an Assistant Professor at McMaster University)", link: "https://www.denazera.com"}
+      - {name: "Chirag Lakhani, PhD", years: "2014–20", note: "Now staff scientist, New York Genome Center", link: "https://cmlakhan.github.io"}
+      - {name: "Ming-Kei (Jake) Chung, PhD", years: "2016–23", note: "Now an Assistant Professor at Chinese University, Hong Kong", link: "https://www.linkedin.com/in/jakemkc/"}
+      - {name: "Vy Nguyen, PhD", years: "2021–24", note: "Now a research scientist at the Silent Spring Institute", link: "https://www.linkedin.com/in/vy-nguyen-6841459b"}
+      - {name: "Pedram Fard, PhD", years: "2022–25", note: "Post-doctoral fellow at Mass General Brigham", link: "https://dbmi.hms.harvard.edu/people/pedram-fard"}
+  - name: "Master's and visiting students"
+    people:
+      - {name: "Kajal Claypool, MBI, PhD", years: "2017–23", note: "Master of Biomedical Informatics (now group leader at MIT Lincoln Labs)"}
+      - {name: "Grace Mahoney, MS", years: "2015–18", note: "Bioinformatics and Integrative Genomics (now a consultant at McKinsey)"}
+      - {name: "Undina Gisladottir, MBI", years: "2018", note: "Master of Biomedical Informatics (now PhD Student at Columbia MBI)"}
+      - {name: "Yeran Li, MS, PhD", years: "2016–17", note: "Master of Biostatistics (now a director at Merck)"}
+      - {name: "Shuhei Miyasaka", years: "2018", note: "Master of Biostatistics (now a biostatistician at IQVIA)"}
+      - {name: "Jean-Baptiste Prost", years: "2020–22", note: "Master of Life Sciences Engineering, École Polytechnique Fédérale de Lausanne, Switzerland"}
+      - {name: "Caiwei Tian", years: "2022–23", note: "Master of Data Science, Harvard University, Paulson School of Engineering and Applied Sciences"}
+      - {name: "Estelle Reynard", years: "2023", note: "Master of Data Science, École Polytechnique Fédérale de Lausanne, Switzerland"}
+      - {name: "Charlyne Burki", years: "2022–23", note: "Master of Data Science, École Polytechnique Fédérale de Lausanne, Switzerland"}
+      - {name: "Yumin Wang", years: "2022–23", note: "Master of Biomedical Informatics, Harvard Medical School (now PhD student at USC)"}
+      - {name: "Renhao Luo", years: "2022–23", note: "Master of Biomedical Informatics, Harvard Medical School (now PhD student at Scripps)"}
+      - {name: "Tom Mery", years: "2024", note: "Master of Data Science, École Polytechnique Fédérale de Lausanne, Switzerland"}
+      - {name: "Stephanie Chen", years: "2025", note: "Master of Biomedical Informatics, Harvard Medical School"}
+      - {name: "Matteo Marengo", years: "2024–25", note: "PhD student at EPFL"}
+      - {name: "Yentl Collin", years: "2025", note: "École Nationale des Ponts et Chaussées"}
+      - {name: "Filomene Roquefort", years: "2025", note: "École Nationale des Ponts et Chaussées"}
+      - {name: "Myriam Charfeddine", years: "2026", note: "École Polytechnique Fédérale de Lausanne"}
+  - name: "Summer Institute in Biomedical Informatics"
+    people:
+      - {name: "Christina Baek", years: "2017", note: "UC Berkeley (now a CS PhD student Carnegie Mellon)"}
+      - {name: "Rolando Acosta Jr, PhD", years: "2016", note: "University of Puerto Rico, Humacao (PhD at Harvard Chan School of Public Health, now a biostatistician at Regeneron)"}
+      - {name: "Shreyas Bhave", years: "2016", note: "UC Berkeley (now a BMI PhD student Columbia)"}
+      - {name: "Sanket Mehta", years: "2018", note: "Rice (now a MD/PhD student at Columbia)"}
+      - {name: "Jessie Chen", years: "2019", note: "Loyola (now a MD student, Loyola Chicago)"}
+      - {name: "Jason Tan", years: "2019", note: "Rice (now a CS PhD student, Stanford)"}
+      - {name: "Elizabeth Cook Anderson", years: "2021", note: "Brigham Young (now a Quantitative Biology PhD student Dartmouth)"}
+      - {name: "Nuno Carvalho", years: "2022", note: "Georgia Tech (now a Bioinformatics and Integrative Genomics student, Harvard Medical School)"}
+      - {name: "Taykhoom Dalal", years: "2022–23", note: "UCLA (now a Bioinformatics PhD student, Cornell Tech)"}
+      - {name: "Johnathan Shih", years: "2022", note: "Texas A&amp;M"}
+      - {name: "Chloe McCreery", years: "2022", note: "MIT (now an MD student)"}
+      - {name: "Pia Davis", years: "2023", note: "Barnard College"}
+      - {name: "Neha Dantuluri", years: "2023–24", note: "South Florida (now a MS Student, Harvard Medical School)"}
+      - {name: "Adway Wadekar", years: "2024", note: "Duke (now a graduate student, University of Michigan)"}
+      - {name: "Krithik Vishwanath", years: "2025", note: "Texas (now a Churchill Fellow)"}
+      - {name: "Helen Qian", years: "2025–26", note: "Cornell"}
+      - {name: "Youssef Gehad", years: "2024", note: "Rice"}
+      - {name: "Akshaya Ravi", years: "2025", note: "Harvard College"}
+      - {name: "Chandrima Chatterjee", years: "2026", note: "Smith College"}
+  - name: "Harvard College"
+    people:
+      - {name: "Margaret Yin", years: "2022–25", note: "Harvard College"}
+      - {name: "Harkirat Bhullar", years: "2022–23", note: "Harvard College"}

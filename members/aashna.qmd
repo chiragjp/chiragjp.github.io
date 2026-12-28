@@ -1,6 +1,6 @@
 ---
 title: "Aashna Shah"
-subtitle: "PhD Student (Systems Biology)"
+subtitle: "Alumna, PhD in Systems, Synthetic, and Quantitative Biology"
 description: "Machine learning of lung function"
 author: "Chirag"
 image: /img/aashna.png

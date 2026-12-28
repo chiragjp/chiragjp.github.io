@@ -1,0 +1,45 @@
+---
+pagetitle: "What can insurance claims say about genes and environment?"
+description: "How insurance records from 56,396 pairs of twins were used to estimate genetic and shared environmental contributions to 560 phenotypes."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind genes and environment</p>
+<h1>What can insurance claims say about genes and environment?</h1>
+<p class="lede">Twin studies usually start with a registry. We started with insurance records.</p></header>
+<div class="st-body">
+<p>How much of the difference between people comes from genes? How much comes from where and how they live? Twins are one way to ask. Building a twin registry takes years, and most studies look at one disease at a time.</p>
+<p>Chirag Lakhani led a different approach. We worked with colleagues at Harvard and the University of Queensland. We used records from about 45 million people covered by one US insurer and found 56,396 pairs of likely twins. We could then look at 560 phenotypes in the same families.</p>
+<h2>Genes, shared surroundings and the rest</h2>
+<figure aria-label="Average variance components across 560 phenotypes"><p class="fig-title">Where does the variation come from?</p>
+<p class="fig-sub">Average across 560 phenotypes</p>
+<div class="share"><p>Genes</p><div class="bar"><span class="p" style="width:31.6%">32%</span></div></div>
+<div class="share"><p>Surroundings that twins share</p><div class="bar"><span class="r" style="width:8.8%;padding:0"></span><em>9%</em></div></div>
+<div class="share"><p>Everything else</p><div class="bar"><span class="n" style="width:59.6%">60%</span></div></div>
+<figcaption>“Everything else” includes surroundings that twins do not share, chance and measurement error. Rounded, so the total is not exactly 100%.</figcaption></figure>
+<p>Genes accounted for about a third of the variation on average. Shared surroundings accounted for about 9%. The averages hide a wide range. After correcting for the number of tests, 326 of the 560 phenotypes had evidence for a genetic contribution. For shared surroundings it was 180.</p>
+<p>We also linked home zip codes to neighborhood income, air quality and temperature. Each explained very little on average. Neighborhood income and status explained about 0.2%. It was higher for morbid obesity at 2.7%.</p>
+<h2>What this does not say</h2>
+<p>These numbers describe a population. They do not say how much of one person’s disease is genetic. The twins were 24 or younger and had private insurance. Diseases of later life are mostly missing.</p>
+<p>The records do not say which twins are identical. We estimated that from the sexes of each pair. A zip code is also a rough measure of what a person is exposed to. A small number for air quality does not mean the air is unimportant. We need better ways to measure the environment.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://doi.org/10.1038/s41588-018-0313-7">Repurposing large health insurance claims data to estimate genetic and environmental contributions in 560 phenotypes</a><small>Lakhani and colleagues, Nature Genetics, 2019</small></li>
+<li><a href="https://doi.org/10.1038/s41588-019-0377-z">Author correction</a><small>Corrects one figure and a term, 2019</small></li>
+</ul></section>
+<section><h2>Attention online</h2><div class="st-badge"><p>Twins in insurance claims</p><div class="altmetric-embed" data-badge-type="donut" data-doi="10.1038/s41588-018-0313-7" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></div></div><small>Live from <a href="https://www.altmetric.com">Altmetric</a>. It counts mentions, not quality.</small></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-8">See the figure</a><a href="vibration.html">Next story: meta-research</a></nav>
+</div></div>
+```

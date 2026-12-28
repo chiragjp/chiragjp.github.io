@@ -1,0 +1,42 @@
+---
+pagetitle: "What counts as a high level?"
+description: "An interactive atlas of chemical levels measured across 38 studies in the Human Health Exposure Analysis Resource."
+format:
+  html:
+    theme: [cosmo, ../theme/base.scss, ../theme/research.scss, ../theme/story.scss]
+    page-layout: custom
+    toc: false
+    include-after-body:
+      text: '<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+---
+
+```{=html}
+<div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
+<header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
+<a class="join" href="../join.html">Join us</a></header>
+<div class="st-main" id="story">
+<header class="st-head"><p class="status">The story behind the HHEAR atlas</p>
+<h1>What counts as a high level?</h1>
+<p class="lede">A lab can measure a chemical in your blood. It is harder to say if the number is high.</p></header>
+<div class="st-body">
+<p>A cholesterol test comes with a reference range. Most chemicals in our bodies do not have one. A number alone says little about how a person compares with others.</p>
+<p>The Human Health Exposure Analysis Resource, or HHEAR, supports studies that measure these chemicals. Lloyd and colleagues brought 38 of the studies together in one atlas. It covers 261 chemicals and 22,223 people.</p>
+<h2>It depends on who you compare with</h2>
+<p>PFOS is one of the “forever chemicals.” We looked at its level in the blood of children in six studies.</p>
+<figure aria-label="Median PFOS in two groups of children"><p class="fig-title">The middle child in two studies</p>
+<p class="fig-sub">Median PFOS in blood, ng/mL</p>
+<div class="share"><p>Youth with diabetes, US (SEARCH, 898 children)</p><div class="bar"><span class="p" style="width:88.7%">5.32</span></div></div>
+<div class="share"><p>Pedro Moncayo, Ecuador (ESPINA, 507 children)</p><div class="bar"><span class="p" style="width:9%;padding:0"></span><em>0.54</em></div></div>
+<figcaption>These are the highest and lowest medians of the six studies in our figure. They are observed values and are not adjusted for age or sex.</figcaption></figure>
+<p>The two medians differ by about ten times. A level of 2 ng/mL would be low in the first study and very high in the second. The answer depends on the comparison group.</p>
+<h2>What this does not say</h2>
+<p>A high rank is not a diagnosis. The atlas describes levels and does not say which are safe. The studies differ in who took part and when. Their labs also differ in how low they could measure. A gap between two studies may reflect any of these.</p>
+<p>The studies were not designed to represent a country. We hope the atlas helps researchers put a measurement in context. It should not be used to interpret one person’s test.</p>
+</div>
+<div class="st-side"><section><h2>Read the work</h2><ul>
+<li><a href="https://hhear.exposomeatlas.com">The HHEAR atlas</a><small>Interactive atlas by Lloyd and colleagues</small></li>
+</ul></section></div>
+<nav class="st-next" aria-label="More"><a href="../research.html#figure-4">Try the slider</a><a href="glucose.html">Next story: forecasting glucose</a></nav>
+</div></div>
+```
