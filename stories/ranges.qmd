@@ -13,7 +13,7 @@ format:
 ```{=html}
 <div class="lab oa"><a class="lab-skip" href="#story">Skip to the story</a>
 <header class="lab-bar"><a class="name" href="../index.html">Patel Group</a>
-<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a><a href="../news.html">News</a></nav>
+<nav aria-label="Main"><a href="../pubs.html">Publications</a><a href="../members.html">People</a><a href="../resources.html">Tools and data</a></nav>
 <a class="join" href="../join.html">Join us</a></header>
 <div class="st-main" id="story">
 <header class="st-head"><p class="status">The story behind the HHEAR atlas</p>

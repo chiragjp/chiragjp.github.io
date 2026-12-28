@@ -28,7 +28,7 @@ listing:
 ```{=html}
 <div class="lab oa"><a class="lab-skip" href="#list">Skip to the list</a>
 <header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
-<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a><a href="news.html">News</a></nav>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
 <a class="join" href="join.html">Join us</a></header>
 <div class="ls-main"><div class="ls-head"><h1>Publications</h1><p class="lede">A selection of our papers, grouped by the questions we ask. Preprints have not been peer reviewed.</p><nav class="ls-jump" aria-label="Sections"><a href="#exposome">The exposome</a><a href="#ai">AI for discovery</a><a href="#meta">Meta-research</a><a href="#precision">Precision intervention</a><a href="#data">Shared data</a><a href="#essays">Essays</a></nav></div><div id="list">
 ```

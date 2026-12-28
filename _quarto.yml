@@ -24,14 +24,12 @@ website:
         text: People
       - href: resources.qmd
         text: Tools and data
-      - href: news.qmd
-        text: News
       - href: join.qmd
         text: Join us
   # Shared by every page.
   page-footer:
     left: |
-      [\@chiragjp](https://x.com/chiragjp) [Google Scholar](https://scholar.google.com/citations?user=Ecjx73cAAAAJ) [GitHub](https://github.com/chiragjp) [Harvard Medical School](https://dbmi.hms.harvard.edu/people/chirag-patel) [Updated {{< meta updated >}}]{.upd}
+      [\@chiragjp](https://x.com/chiragjp) [Google Scholar](https://scholar.google.com/citations?user=Ecjx73cAAAAJ) [GitHub](https://github.com/chiragjp) [Harvard Medical School](https://dbmi.hms.harvard.edu/people/chirag-patel) [News](/news.qmd) [Updated {{< meta updated >}}]{.upd}
     right: |
       ![](/img/logo.png){width=52 fig-alt="Patel Group logo: six circles joined to one in the center"}
   search: false

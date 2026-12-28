@@ -27,6 +27,6 @@ body, #quarto-content, main.content { margin: 0 !important; padding: 0 !importan
 .lab-latest h2 { font-size: 1.05rem; font-weight: 700; border: 0; margin-bottom: 14px; }
 @media (max-width: 760px) {
   .lab-bar { flex-wrap: wrap; row-gap: 8px; }
-  .lab-bar nav { order: 3; width: 100%; gap: 6px clamp(12px, 4.2vw, 20px); flex-wrap: wrap; }
+  .lab-bar nav { order: 3; width: 100%; gap: 20px; }
   .lab-latest li { grid-template-columns: 1fr; gap: 2px; }
 }

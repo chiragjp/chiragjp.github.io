@@ -8,6 +8,15 @@ format:
     toc: false
     include-after-body:
       text: '<script src="assets/voe.js"></script><script src="assets/opening.js"></script><script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>'
+listing:
+  id: latest-news
+  contents: posts
+  template: templates/latest.ejs
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  max-items: 3
+  sort-ui: false
+  filter-ui: false
 resources:
   - data/voe-cadmium.json
   - assets/voe.js
@@ -20,7 +29,7 @@ resources:
 <div class="lab oa" data-voe="data/voe-cadmium.json">
 <a class="lab-skip" href="#latest">Skip to latest research</a>
 <header class="lab-bar"><a class="name" href="index.html">Patel Group</a>
-<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a><a href="news.html">News</a></nav>
+<nav aria-label="Main"><a href="pubs.html">Publications</a><a href="members.html">People</a><a href="resources.html">Tools and data</a></nav>
 <a class="join" href="join.html">Join us</a></header>
 <div class="plate"><div class="words"><h1>What shapes our health, and how do we know?</h1>
 <p class="lede">We develop statistical AI and ML tools to find robust links between genes, the environment and disease. We also ask which findings hold up and which interventions may help whom.</p>
@@ -83,9 +92,16 @@ resources:
 <div class="rows"><canvas class="bars" role="img" aria-label="For each adjustment factor, where the models that include it fall along the curve."></canvas></div>
 <figcaption>Each mark is one statistical model of blood cadmium and death from any cause in 8,600 US adults (496 deaths), always adjusted for age and sex. A hazard ratio above 1 means a higher rate of death, here per standard deviation of log cadmium. The association appears in every model we ran. Its size depends on what is adjusted for, and smoking appears to matter most. Recomputed from public NHANES 1999–2004 data with the method of <a href="https://doi.org/10.1016/j.jclinepi.2015.05.029">Patel, Burford and Ioannidis, 2015</a>; the median hazard ratio here is 1.46, against 1.43 in the paper.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
 </div></section></div>
-<section class="lab-latest" id="latest"><h2>Latest research</h2><ul>
+<section class="lab-latest two" id="latest"><div><h2>Latest research</h2><ul>
 <li><span>Nov 2026</span><a href="https://doi.org/10.1038/s41467-026-77651-5">Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease</a><span>Nature Communications</span></li>
 <li><span>Oct 2026</span><a href="https://doi.org/10.1002/alz.71842">Exposome-wide association study and predictive risk score for incident Alzheimer’s disease and related dementias</a><span>Alzheimer’s &amp; Dementia</span></li>
 <li><span>Mar 2026</span><a href="https://doi.org/10.1038/s41591-026-04266-0">An atlas of exposome–phenome associations in health and disease risk</a><span>Nature Medicine</span></li>
-</ul></section></div>
+</ul></div>
+```
+
+::: {#latest-news}
+:::
+
+```{=html}
+</section></div>
 ```

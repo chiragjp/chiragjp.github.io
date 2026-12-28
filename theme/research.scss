@@ -119,3 +119,8 @@
 .oa .squares .fate p { margin-bottom: 5px; }
 .oa .squares .fate canvas { display: block; width: 100%; }
 @media (min-width: 1400px) { .oa .turn { font-size: .81rem; } .oa .tabs { column-gap: 11px; } }
+// The newest posts sit beside the newest papers.
+.oa .lab-latest.two { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 36px 64px; }
+.oa #latest-news li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.oa #latest-news .all { margin-top: 14px; }
+@media (max-width: 960px) { .oa .lab-latest.two { grid-template-columns: minmax(0, 1fr); } }

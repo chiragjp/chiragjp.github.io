@@ -1,0 +1,6 @@
+```{=html}
+<% const label = { paper: "Paper", news: "In the news", roundup: "Monthly roundup", essay: "Essay" }; %>
+<h2>News</h2><ul>
+<% for (const p of items) { %><li><span><%= p.date %></span><a href="<%= p.outlet || p.path %>"><%= p.headline || p.title %></a><span><%= label[p.kind] || "News" %></span></li>
+<% } %></ul><p class="all"><a href="news.html">All news</a></p>
+```
