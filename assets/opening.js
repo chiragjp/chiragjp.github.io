@@ -159,6 +159,13 @@
     pick(); return draw;
   }
 
+  // The glucose slide holds two papers. The buttons swap the figure and the number beside the headline.
+  const models = $$('[data-model]');
+  models.forEach(b => b.addEventListener('click', () => {
+    models.forEach(m => m.setAttribute('aria-pressed', m === b));
+    $$('[data-step]').forEach(s => { s.hidden = s.dataset.step !== b.dataset.model; });
+  }));
+
   // Rotation. It holds while the pointer or focus is on it, off screen or in a background tab, and stops for good once a visitor chooses.
   const slides = $$('[data-slide]'), results = $$('[data-result]'), tabs = $$('[data-go]'), pause = $('[data-pause]');
   let now = 0, playing = !matchMedia('(prefers-reduced-motion: reduce)').matches, over = false, seen = false, left = 12;

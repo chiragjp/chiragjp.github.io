@@ -53,7 +53,7 @@
     "href": "posts/2026-10-20-streaming-glucose.html",
     "title": "Can a glucose forecast keep up with each new reading?",
     "section": "",
-    "text": "Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. We tested it in people with type 1 diabetes. Its accuracy was close to that of the best model we compared it with. It took much less computing to train.\nThe data come from one study. The model has not been tested in care and should not guide insulin decisions.\nRead the preprint on arXiv"
+    "text": "Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. We tested it in people with type 1 diabetes. Its accuracy was close to that of the best model we compared it with. It took much less computing to train.\nThe data come from one study. The model has not been tested in care and should not guide insulin decisions.\nThe paper was accepted at two NeurIPS 2026 workshops, AI4Science and GenAI4Health.\nRead the paper on arXiv, or the story behind it."
   },
   {
     "objectID": "posts/2026-10-05-exposome-dementia-news.html",

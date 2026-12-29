@@ -68,7 +68,8 @@
 
 <p>Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. We tested it in people with type 1 diabetes. Its accuracy was close to that of the best model we compared it with. It took much less computing to train.</p>
 <p>The data come from one study. The model has not been tested in care and should not guide insulin decisions.</p>
-<p><a href="https://arxiv.org/abs/2610.28976">Read the preprint on arXiv</a></p>
+<p>The paper was accepted at two NeurIPS 2026 workshops, AI4Science and GenAI4Health.</p>
+<p><a href="https://arxiv.org/abs/2610.28976">Read the paper on arXiv</a>, or <a href="../stories/glucose.html">the story behind it</a>.</p>
 
 
 
