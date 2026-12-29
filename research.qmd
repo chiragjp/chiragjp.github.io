@@ -38,7 +38,7 @@ resources:
 <div class="result" data-result hidden><b>22,108</b><p>of 638,077 tests linking an exposure to a group of mouth bacteria passed a correction for the number of tests.</p></div>
 <div class="result" data-result hidden><b>0.70 vs 0.62</b><p>was the accuracy with the blood marker pTau-217 added to simple risk factors, against risk factors alone. The gain was not consistent across tests.</p></div>
 <div class="result" data-result hidden><b data-level></b><p data-level-say></p></div>
-<div class="result" data-result hidden><b>5.40 mg/dL</b><p>was the average error with 48 hours of history. A transformer model had an error of 5.77, and the intervals overlap.</p></div>
+<div class="result" data-result hidden><div data-step="stream"><b>27 seconds</b><p>was the time for one training pass, against 43 minutes for a transformer model with about the same error.</p></div><div data-step="first" hidden><b>5.40 mg/dL</b><p>was the average error with 48 hours of history. A transformer model had an error of 5.77, and the intervals overlap.</p></div></div>
 <div class="result" data-result hidden><b>188 of 669</b><p>proteins that changed on semaglutide did not move back in one trial of people with obesity but no diabetes.</p></div>
 <div class="result" data-result hidden><b>235 of 715</b><p>proteins linked to pack-years of smoking also had some genetic support for an effect of smoking on the protein.</p></div>
 <div class="result" data-result hidden><b>32%</b><p>of the variation across 560 phenotypes was estimated to be genetic. About 9% was estimated to come from surroundings that twins share.</p></div>
@@ -65,11 +65,21 @@ resources:
 <p class="fig-sub">Drag to set one child’s blood level of PFOS, a “forever chemical,” and see where it would rank in six studies.</p>
 <div class="chart" data-levels></div>
 <figcaption>Dots are medians, thick bars the middle half and thin bars the 5th to 95th percentiles. These are observed values, not adjusted for age or sex, and the studies differ in who took part, when, and how low their labs could measure. One of 261 chemicals from 38 studies and 22,223 people in the Human Health Exposure Analysis Resource (HHEAR). <a href="https://hhear.exposomeatlas.com">Explore them all in the atlas</a>, by Lloyd and colleagues.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
-<figure data-slide aria-label="5 of 9: Glucose forecasts" inert><div class="meta"><p class="status">Preprint · arXiv 2025, NeurIPS workshop</p><a class="story" href="stories/glucose.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-arxiv-id="2510.04386" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
-<p class="fig-title">Can wearable data help forecast glucose an hour ahead?</p>
+<figure data-slide aria-label="5 of 9: Glucose forecasts" inert><div class="meta"><p class="status">Two workshop papers · arXiv 2025 and 2026</p><a class="story" href="stories/glucose.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-arxiv-id="2510.04386" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
+<div class="pick" role="group" aria-label="Model"><button type="button" data-model="stream" aria-pressed="true">Streaming model, 2026</button><button type="button" data-model="first" aria-pressed="false">First model, 2025</button></div>
+<div class="step" data-step="stream"><p class="fig-title">Can a forecast keep up with each new glucose reading?</p>
+<p class="fig-sub">Two models, tested in 73 people with type 1 diabetes whose data they had not seen.</p>
+<div class="chart"><div class="pair"><p class="sub">Average error over the next three hours, mg/dL</p>
+<div class="share"><p>SSMCGM-Stream</p><div class="bar"><span class="p" style="width:90.2%">27.05</span></div></div>
+<div class="share"><p>Temporal Fusion Transformer</p><div class="bar"><span class="n" style="width:89.7%">26.90</span></div></div>
+</div><div class="pair"><p class="sub">Time for one training pass through the data</p>
+<div class="share"><p>SSMCGM-Stream</p><div class="bar"><span class="p sliver" style="width:1%"></span><em>27 seconds</em></div></div>
+<div class="share"><p>Temporal Fusion Transformer</p><div class="bar"><span class="n" style="width:94.6%">43 minutes</span></div></div></div></div>
+<figcaption>Shorter bars are better. SSMCGM-Stream reads glucose, insulin, meals, heart rate and steps, and updates with each reading. Both models learned from 338 other people in the T1DEXI study. A simpler method, LightGBM, had a similar error of 27.22. The model has not been tested in care. Workshop paper: <a href="https://arxiv.org/abs/2610.28976">Isaac and Patel, 2026</a>.</figcaption></div>
+<div class="step" data-step="first" hidden><p class="fig-title">Can wearable data help forecast glucose an hour ahead?</p>
 <p class="fig-sub">Average forecast error, with 95% intervals. Further left is better.</p>
 <div class="chart" data-intervals="glucose"></div>
-<figcaption>SSM-CGM is a state-space model that reads continuous glucose, heart rate, breathing and activity. It is compared with a Temporal Fusion Transformer on the same 741 people in the AI-READI cohort. The intervals of the two models overlap. Preprint: <a href="https://arxiv.org/abs/2510.04386">Isaac, Collin and Patel, 2025</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></figure>
+<figcaption>SSM-CGM is a state-space model that reads continuous glucose, heart rate, breathing and activity. It is compared with a Temporal Fusion Transformer on the same 741 people in the AI-READI cohort. The intervals of the two models overlap. Preprint: <a href="https://arxiv.org/abs/2510.04386">Isaac, Collin and Patel, 2025</a>.</figcaption><details><summary>View the numbers as a table</summary><div data-table></div></details></div></figure>
 <figure data-slide aria-label="6 of 9: MAP-D" inert><div class="meta"><p class="status">Preprint · medRxiv 2025, revised 2026</p><a class="story" href="stories/mapd.html">Read the story</a><span class="altmetric-embed" data-badge-type="4" data-doi="10.1101/2025.09.26.25336579" data-hide-no-mentions="true" data-hide-less-than="10" data-link-target="_blank"></span></div>
 <p class="fig-title">Which blood proteins move back on a GLP-1 drug?</p>
 <p class="fig-sub">Each dot is a blood protein that tracks with weight, blood sugar or blood fats, and that changed on semaglutide.</p>

@@ -47,6 +47,10 @@
 .oa .bar { display: flex; align-items: center; background: #f1f1f1; margin-top: 5px; height: 46px; font-size: .95rem; }
 .oa .bar span { height: 100%; display: flex; align-items: center; padding-left: 10px; font-weight: 700; color: #fff; }
 .oa .bar .p { background: var(--blue); } .oa .bar .r { background: var(--ochre); color: var(--ink); } .oa .bar .n { background: #e4e4e4; color: var(--ink); font-weight: 400; }
+.oa .step { flex: 1; display: flex; flex-direction: column; }
+.oa .step[hidden] { display: none; }
+.oa .pair .share { margin-top: 14px; }
+.oa .bar .sliver { padding: 0; min-width: 2px; }
 .oa .sub { font-weight: 700; font-size: .9rem; margin-top: 8px; }
 .oa .thin .bar { height: 14px; }
 .oa .thin .bar span { padding: 0; min-width: 1px; }

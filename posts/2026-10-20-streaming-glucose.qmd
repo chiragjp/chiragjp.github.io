@@ -1,6 +1,6 @@
 ---
 title: "Can a glucose forecast keep up with each new reading?"
-description: "Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. This is a preprint."
+description: "Shakson Isaac built a model that updates its forecast each time a glucose sensor takes a reading. This is a workshop paper."
 date: "2026-10-20"
 body-classes: short
 kind: paper
@@ -10,4 +10,6 @@ Shakson Isaac built a model that updates its forecast each time a glucose sensor
 
 The data come from one study. The model has not been tested in care and should not guide insulin decisions.
 
-[Read the preprint on arXiv](https://arxiv.org/abs/2610.28976)
+The paper was accepted at two NeurIPS 2026 workshops, AI4Science and GenAI4Health.
+
+[Read the paper on arXiv](https://arxiv.org/abs/2610.28976), or [the story behind it](/stories/glucose.qmd).
