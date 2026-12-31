@@ -27,4 +27,4 @@
 .gl .node.on .dot { stroke: #141414; stroke-width: 3; } .gl .node.on text, .gl .node.near text { font-weight: 700; }
 .gl .node:hover text { text-decoration: underline; }
 .gl .link { fill: none; stroke: #bdbdbd; stroke-width: 1.1; } .gl .link.down { stroke-dasharray: 5 4; } .gl .link.on { stroke: #141414; stroke-width: 2.6; }
-@media (max-width: 960px) { .sp #figure.gl { grid-template-columns: minmax(0, 1fr); padding-top: 20px; } .gl .globe { order: 0; margin-top: 18px; } .gl .about { min-height: 290px; } .gl .words { order: -1; } .gl[data-view=globe] .lead { display: contents; } .gl .about { order: 1; } 
+@media (max-width: 960px) { .sp #figure.gl { grid-template-columns: minmax(0, 1fr); padding-top: 20px; } .gl .globe { order: 0; margin-top: 18px; } .gl .about { min-height: 290px; } .gl .words { order: -1; } .gl[data-view=globe] .lead { display: contents; } .gl .about { order: 1; } }
