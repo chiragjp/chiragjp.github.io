@@ -2,7 +2,7 @@
 - current:
   - name: "Principal investigator"
     people:
-      - {name: "Chirag J Patel, PhD", role: "Associate Professor of Biomedical Informatics, Harvard Medical School", photo: chirag.webp, says: "Statistical and computational methods to study how genes and the environment contribute to disease.", site: {name: "Harvard profile", link: "https://dbmi.hms.harvard.edu/people/chirag-patel"}}
+      - {name: "Chirag J Patel, PhD", page: "chirag.html", role: "Associate Professor of Biomedical Informatics, Harvard Medical School", photo: chirag.webp, says: "Statistical and computational methods to study how genes and the environment contribute to disease.", site: {name: "Harvard profile", link: "https://dbmi.hms.harvard.edu/people/chirag-patel"}}
   - name: "Scientists and faculty"
     people:
       - {name: "Braden T Tierney, PhD", role: "Director of Exposomics and Microbial Data Sciences", photo: braden.webp, says: "The microbiome and the exposome, from people to extreme environments.", paper: {title: "Drivers of inconsistency in microbiome research", where: "PLOS Biology, 2022", link: "https://doi.org/10.1371/journal.pbio.3001556"}, site: {name: "bradentierney.com", link: "https://www.bradentierney.com"}}

@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap');
+/*-- scss:rules --*/
+// Personal page: one column, few parts.
+.me { font-family: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif; background: #fff; font-size: 16.5px; line-height: 1.55; max-width: 860px; margin: 0 auto; padding: 0 24px 56px; }
+.me a { color: #1d5a96; text-decoration: none; } .me a:hover { text-decoration: underline; }
+.me .top { padding-top: 48px; display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 20px 52px; align-items: center; }
+.me h1 { font-size: 2.3rem; font-weight: 800; letter-spacing: -.025em; line-height: 1.1; margin-bottom: 16px; }
+.me .top p + p { margin-top: 12px; } .me .top img { width: 210px; height: 210px; border-radius: 50%; object-fit: cover; display: block; }
+.me .go { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 22px; font-weight: 700; }
+.me h2 { font-size: 1.35rem; font-weight: 800; letter-spacing: -.015em; border: 0; margin: 52px 0 0; padding: 0 0 10px; border-bottom: 1px solid var(--ink); }
+.me .pick { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 14px 0 6px; }
+.me .pick button { background: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: 5px 0 3px; font: inherit; font-size: .95rem; color: #4a4a4a; cursor: pointer; }
+.me .pick button[aria-pressed=true] { color: var(--ink); font-weight: 700; border-color: #1d5a96; }
+.me .papers li { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 22px; padding: 20px 0; border-bottom: 1px solid #dcdcdc; } .me .papers li[hidden] { display: none; }
+.me .papers img { width: 100%; height: auto; display: block; border: 1px solid #dcdcdc; }
+.me h3 { font-size: 1.04rem; font-weight: 700; line-height: 1.35; margin: 0; } .me small { display: block; font-size: .9rem; color: #4a4a4a; margin-top: 4px; } .me li p { margin-top: 6px; font-size: .97rem; }
+.me li .more { display: flex; gap: 18px; font-size: .9rem; font-weight: 700; }
+.me .rows li { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 2px 24px; padding: 11px 0; border-bottom: 1px solid #dcdcdc; } .me .rows b { font-weight: 700; }
+.me .end { margin-top: 18px; }
+@media (max-width: 640px) { .me { padding: 0 20px 40px; } .me .top { padding-top: 28px; grid-template-columns: minmax(0, 1fr); } .me .top img { width: 132px; height: 132px; grid-row: 1; } .me .papers li { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; } .me .rows li { grid-template-columns: minmax(0, 1fr); } }
