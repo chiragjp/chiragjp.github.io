@@ -4,10 +4,6 @@
     "items": []
   },
   {
-    "listing": "/members.html",
-    "items": []
-  },
-  {
     "listing": "/research.html",
     "items": [
       "/posts/2026-11-26-connecting-studies.html",
@@ -17,6 +13,10 @@
       "/posts/oped.html",
       "/posts/exwas.html"
     ]
+  },
+  {
+    "listing": "/members.html",
+    "items": []
   },
   {
     "listing": "/news.html",
