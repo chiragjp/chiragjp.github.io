@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1304ceff3b58e4f86eb8a4196584319c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2388752cf35c3febbb0dea9e34d1504c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -142,28 +142,66 @@ gtag('config', 'G-QRGRZ5HCRW', { 'anonymize_ip': true});
 <div class="top"><h1>What shapes our health, and how do we know?</h1>
 <div><p>We develop statistical AI and ML tools to find robust links between genes, the environment and disease.</p>
 <p class="go"><a href="research.html">See the research</a><a href="join.html">Join us</a></p></div></div>
-<section id="figure" aria-label="Six studies from the group">
-<ol>
-<li data-n="123774,5674,2321"><div class="from"><h2>Exposures and health</h2><p><b>123,774</b> pairs tested</p></div>
-<div class="flow"><canvas aria-hidden="true"></canvas></div>
-<a class="to" href="stories/atlas.html"><b>2,321</b><span>of the 5,674 links that passed a strict bar were seen in more than one survey wave</span><small>Nature Medicine, 2026</small></a></li>
-<li data-n="638077,95122,22108"><div class="from"><h2>Exposures and mouth bacteria</h2><p><b>638,077</b> pairs tested</p></div>
-<div class="flow"><canvas aria-hidden="true"></canvas></div>
-<a class="to" href="stories/microbiome.html"><b>22,108</b><span>of the 95,122 links that passed the usual bar were left after correction</span><small>Cell Host &amp; Microbe, in press</small></a></li>
-<li data-n="2686,715,235"><div class="from"><h2>Smoking and proteins in blood</h2><p><b>2,686</b> proteins tested</p></div>
-<div class="flow"><canvas aria-hidden="true"></canvas></div>
-<a class="to" href="stories/proteomics.html"><b>235</b><span>of the 715 proteins linked to smoking had genetic support</span><small>medRxiv preprint</small></a></li>
-<li data-n="560,326"><div class="from"><h2>Genes and disease</h2><p><b>560</b> phenotypes studied in twins</p></div>
-<div class="flow"><canvas aria-hidden="true"></canvas></div>
-<a class="to" href="stories/genes.html"><b>326</b><span>had evidence for a genetic contribution</span><small>Nature Genetics, 2019</small></a></li>
-<li data-n="669,481"><div class="from"><h2>Proteins and a GLP-1 drug</h2><p><b>669</b> linked proteins that changed</p></div>
-<div class="flow"><canvas aria-hidden="true"></canvas></div>
-<a class="to" href="stories/mapd.html"><b>481</b><span>moved back on semaglutide in people with obesity</span><small>medRxiv preprint</small></a></li>
-<li data-n="25,6"><div class="from"><h2>A blood test for Alzheimer’s</h2><p><b>25</b> comparisons with a simple risk equation</p></div>
-<div class="flow"><canvas aria-hidden="true"></canvas></div>
-<a class="to" href="stories/alzheimers.html"><b>6</b><span>showed a significant gain from the blood test</span><small>Lancet Digital Health, in press</small></a></li>
-</ol>
-</section>
+<section id="figure" aria-label="One of our studies"><div class="oa papers views" data-papers="data/papers.json" data-atlas="data/atlas.json">
+<div class="gl" data-view="globe" hidden=""><div class="lead"><div class="words"><h2 class="line">We are exposed to so many things, and we don’t know what causes what.</h2>
+<p class="ask">Pick a group and simulate a person from national survey data. Then choose a dot to see what was measured.</p>
+<div class="ctl"><div role="group" aria-label="Sex"><button type="button" data-sex="1">Women</button><button type="button" data-sex="0">Men</button></div>
+<div role="group" aria-label="Age"><button type="button" data-age="0">20 to 39</button><button type="button" data-age="1">40 to 59</button><button type="button" data-age="2">60 and over</button></div>
+<button type="button" class="act" data-again="">Simulate another person</button></div></div>
+<div class="about"><div class="nav"><label for="gl-pick">Measure</label><select id="gl-pick"></select><button type="button" data-next="">Next</button></div>
+<div aria-live="polite"><h3></h3><p class="val"></p><p class="pct"></p><p class="what"></p><p class="with"></p></div><p class="how"></p></div></div>
+<div class="globe"><p class="who"></p><svg aria-hidden="true"></svg><p class="key"><span><i></i>Exposure, top quarter of the group</span><span><i class="c"></i>Clinical, top quarter</span><span><i class="s"></i>Lower</span><span><i class="l"></i>Go together</span></p></div></div>
+<div class="gl" data-view="meta" hidden=""><div class="lead"><h2 class="line">We asked one question 8,192 ways on the same dataset to see how many answers you can get.</h2>
+<p class="ask">Does cadmium in the blood predict death? Tick what you would adjust for, and see where the answer lands.</p>
+<div class="num"><b data-hr=""></b><p data-say=""></p></div>
+<p class="src">J Clin Epidemiol, 2015. Recomputed here from public data.<a href="stories/vibration.html">Read the story</a></p></div>
+<figure class="figure"><p class="fig-sub">Each mark is one way to run the analysis, sorted by its hazard ratio.</p><p class="key"><span><i class="p"></i>Adjusted for smoking</span><span><i class="q"></i>Not adjusted for smoking</span></p><canvas class="curve8" role="img" aria-label="8,192 hazard ratios sorted from 1.27 to 1.72. Models that adjust for smoking sit at the lower end."></canvas><div class="ticks" role="group" aria-label="Adjust for"></div></figure></div>
+<div class="gl" data-view="exposome" hidden=""><div class="lead"><h2 class="line">Which exposures track with measures of health?</h2>
+<p class="ask">Each mark is one exposure. Choose a health measure. Marks in blue have p below 0.01.</p>
+<div class="num"><b data-top=""></b><p data-top-say=""></p></div>
+<p class="src">Nature Medicine, 2026<a href="stories/atlas.html">Read the story</a></p></div>
+<figure class="figure"><div class="pick" data-pick="" role="group" aria-label="Health measure"></div><canvas class="strip" role="img" aria-label="Exposure associations with the chosen health measure, grouped by family."></canvas><p class="unit">Difference in the health measure, in standard deviations</p></figure></div>
+<div class="gl" data-view="microbiome" hidden=""><div class="lead"><h2 class="line">What do the bacteria in our mouths track with?</h2>
+<p class="ask">Each square is 100 tests. Each test asks if one group of bacteria is linked to one feature of a person.</p>
+<div class="num"><b>22,108</b><p>of 638,077 tests linking an exposure to a group of mouth bacteria passed a correction for the number of tests.</p></div>
+<p class="src">Cell Host &amp; Microbe, in press<a href="stories/microbiome.html">Read the story</a></p></div>
+<figure class="figure"><div class="chart squares" data-tests=""></div></figure></div>
+<div class="gl" data-view="alzheimers" hidden=""><div class="lead"><h2 class="line">What do Alzheimer’s biomarkers add to simple risk factors?</h2>
+<p class="ask">Accuracy at predicting later impairment or diagnosis in people without symptoms. Lines are 95% intervals.</p>
+<div class="num"><b>0.70 vs 0.62</b><p>was the accuracy with the blood marker pTau-217 added, against risk factors alone. The gain was not consistent across tests.</p></div>
+<p class="src">Lancet Digital Health, in press<a href="stories/alzheimers.html">Read the story</a></p></div>
+<figure class="figure"><div class="chart" data-intervals="alzheimers"></div></figure></div>
+<div class="gl" data-view="ranges" hidden=""><div class="lead"><h2 class="line">Is this level high? It depends who you compare with.</h2>
+<p class="ask">Drag to set one child’s blood level of PFOS, a “forever chemical.”</p>
+<div class="num"><b data-level=""></b><p data-level-say=""></p></div>
+<p class="src">Interactive atlas<a href="stories/ranges.html">Read the story</a></p></div>
+<figure class="figure"><p class="fig-sub">Dots are medians. Thick bars are the middle half of children.</p><div class="chart" data-levels=""></div></figure></div>
+<div class="gl" data-view="glucose"><div class="lead"><h2 class="line">Can a forecast keep up with each new glucose reading?</h2>
+<p class="ask">Two models, tested in 73 people with type 1 diabetes. Shorter bars are better.</p>
+<div class="num"><b>27 seconds</b><p>was the time for one training pass, against 43 minutes for a transformer model with about the same error.</p></div>
+<p class="src">Workshop paper, arXiv 2026<a href="stories/glucose.html">Read the story</a></p></div>
+<figure class="figure"><div class="chart"><div class="pair"><p class="sub">Average error over the next three hours, mg/dL</p>
+<div class="share"><p>SSMCGM-Stream</p><div class="bar"><span class="p" style="width:90.2%">27.05</span></div></div>
+<div class="share"><p>Temporal Fusion Transformer</p><div class="bar"><span class="n" style="width:89.7%">26.90</span></div></div>
+</div><div class="pair"><p class="sub">Time for one training pass through the data</p>
+<div class="share"><p>SSMCGM-Stream</p><div class="bar"><span class="p sliver" style="width:1%"></span><em>27 seconds</em></div></div>
+<div class="share"><p>Temporal Fusion Transformer</p><div class="bar"><span class="n" style="width:94.6%">43 minutes</span></div></div></div></div></figure></div>
+<div class="gl" data-view="mapd" hidden=""><div class="lead"><h2 class="line">Which blood proteins move back on a GLP-1 drug?</h2>
+<p class="ask">Each dot is a blood protein that tracks with weight, blood sugar or blood fats, and that changed on semaglutide.</p>
+<div class="num"><b>188 of 669</b><p>proteins that changed on semaglutide did not move back in one trial of people with obesity but no diabetes.</p></div>
+<p class="src">Preprint, not yet peer reviewed<a href="stories/mapd.html">Read the story</a></p></div>
+<figure class="figure"><div class="chart dots" data-fates=""></div></figure></div>
+<div class="gl" data-view="proteomics" hidden=""><div class="lead"><h2 class="line">Which habits track with proteins in the blood?</h2>
+<p class="ask">Each dot is one protein linked to an exposure in two separate groups of people.</p>
+<div class="num"><b>235 of 715</b><p>proteins linked to pack-years of smoking also had some genetic support for an effect of smoking on the protein.</p></div>
+<p class="src">Preprint, not yet peer reviewed<a href="stories/proteomics.html">Read the story</a></p></div>
+<figure class="figure"><div class="chart dots" data-dots=""></div></figure></div>
+<div class="gl" data-view="genes" hidden=""><div class="lead"><h2 class="line">How much do genes and shared surroundings account for?</h2>
+<p class="ask">Share of the differences between people in 560 conditions and traits, estimated from twins.</p>
+<div class="num"><b>32%</b><p>of the variation was estimated to be genetic. About 9% was estimated to come from surroundings that twins share.</p></div>
+<p class="src">Nature Genetics, 2019<a href="stories/genes.html">Read the story</a></p></div>
+<figure class="figure"><div class="chart" data-shares=""></div></figure></div>
+</div><p class="more"><button type="button" data-another="" hidden="">Show another figure</button></p><p class="told" role="status"></p></section>
 </div>
 
 
@@ -659,7 +697,7 @@ gtag('config', 'G-QRGRZ5HCRW', { 'anonymize_ip': true});
 </div>
   </div>
 </footer>
-<script src="assets/splash.js"></script>
+<script src="assets/opening.js"></script><script src="assets/globe.js"></script><script src="assets/front.js"></script>
 
 
 

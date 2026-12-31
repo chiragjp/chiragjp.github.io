@@ -9,7 +9,7 @@
   const fit = c => {
     const r = c.getBoundingClientRect(), d = window.devicePixelRatio || 1;
     c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
-    const x = c.getContext('2d'); x.setTransform(d, 0, 0, d, 0, 0);
+    const x = c.getContext('2d'); x.setTransform(d, 0, 0, d, 0, 0); x.fillStyle = '#fff'; x.fillRect(0, 0, r.width, r.height); // Keeps labels readable if a browser darkens the page.
     x.font = `13px ${getComputedStyle(root).fontFamily}`;
     return [x, r.width, r.height];
   };
