@@ -9,7 +9,7 @@
 .gl .num p { margin-top: 8px; max-width: 32em; min-height: 3.2em; }
 .gl .src { margin-top: 10px; font-size: .86rem; color: #4a4a4a; display: flex; flex-wrap: wrap; gap: 2px 18px; } .gl .src a { font-weight: 700; }
 .gl .curve8 { display: block; width: 100%; height: 330px; margin-top: 8px; }
-.gl .key .q { background: #9a9a9a; } .gl .key .p { background: var(--blue); }
+.gl .key .q { background: #c98314; } .gl .lower b { color: var(--blue); } .gl[data-view=meta] .ticks input:checked { background: var(--ink); border-color: var(--ink); } .gl .key .p { background: var(--blue); }
 .gl figure .key { justify-content: flex-start; }
 .gl figure .key .r { background: #c98314; } .gl figure .key .n { background: #e4e4e4; } .gl figure .key .g { background: #b5b5b5; } .gl figure .key .o { background: #fff; border: 1px solid #8a8a8a; }
 .gl figure .key i { width: 11px; height: 11px; border-radius: 0; } .gl .dots .key i { border-radius: 50%; }
