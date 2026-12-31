@@ -11,7 +11,7 @@
     const t = el('table'), h = t.createTHead().insertRow(), b = t.createTBody();
     head.forEach(s => { const c = el('th', '', s); c.scope = 'col'; h.append(c); });
     rows.forEach(r => { const tr = b.insertRow(); r.forEach((v, i) => { const c = el(i ? 'td' : 'th', '', v); if (!i) c.scope = 'row'; tr.append(c); }); });
-    host.closest('figure').querySelector('[data-table]').replaceChildren(t);
+    host.closest('figure').querySelector('[data-table]')?.replaceChildren(t); // The front page shows short versions with no table.
   }
   const key = items => { const k = el('p', 'key'); items.forEach(([c, s]) => { const i = el('span', '', s), m = el('i', c); i.prepend(m); k.append(i); }); return k; };
 
@@ -40,7 +40,7 @@
     });
     table(h, ['Exposure', 'Proteins linked', 'Genetically tested', 'With support'], d);
     return () => cv.forEach(([c, all, tested, yes]) => {
-      const w = c.parentNode.clientWidth - c.offsetLeft, D = devicePixelRatio || 1;
+      const w = c.parentNode.clientWidth - c.offsetLeft; if (w <= 0) return; const D = devicePixelRatio || 1;
       const s = w > 420 ? 7 : 5, per = Math.floor(w / s), H = Math.ceil(all / per) * s;
       c.style.height = H + 'px'; c.width = w * D; c.height = H * D;
       const x = c.getContext('2d'); x.scale(D, D);
@@ -76,7 +76,7 @@
     d.forEach(([n, s, all, back]) => { const r = el('div', 'fate'), p = el('p', '', n), c = el('canvas'); c.setAttribute('aria-hidden', 'true'); p.append(el('small', '', `${s}: ${back} moved back, ${all - back} did not`)); r.append(p, c); h.append(r); cv.push([c, all, back]); });
     table(h, ['Trial', 'Proteins changed', 'Moved back', 'Did not'], d.map(([n, s, all, back]) => [`${s.split(',')[0]}: ${n}`, all, back, all - back]));
     return () => cv.forEach(([c, all, back]) => {
-      const w = c.parentNode.clientWidth, D = devicePixelRatio || 1, s = w > 420 ? 13 : 9, per = Math.floor(w / s), H = Math.ceil(all / per) * s;
+      const w = c.parentNode.clientWidth; if (!w) return; const D = devicePixelRatio || 1, s = w > 420 ? 13 : 9, per = Math.floor(w / s), H = Math.ceil(all / per) * s;
       c.style.height = H + 'px'; c.width = w * D; c.height = H * D; const x = c.getContext('2d'); x.scale(D, D);
       for (let i = 0; i < all; i++) { x.beginPath(); x.arc((i % per) * s + s / 2, Math.floor(i / per) * s + s / 2, s / 2 - 1.2, 0, 7); x.fillStyle = i < back ? BLUE : OCHRE; x.fill(); }
     });
@@ -89,7 +89,7 @@
     d.forEach(([s, all, yes]) => { const r = el('div', 'fate'), p = el('p', '', s), c = el('canvas'); c.setAttribute('aria-hidden', 'true'); p.append(el('small', '', `${n(yes)} of ${n(all)} tests, ${pc(yes, all)}`)); r.append(p, c); h.append(r); cv.push([c, Math.round(all / 100), Math.round(yes / 100)]); });
     table(h, ['Bacteria tested against', 'Tests', 'Passed', 'Share'], d.map(([s, all, yes]) => [s, n(all), n(yes), pc(yes, all)]));
     return () => cv.forEach(([c, all, yes]) => {
-      const w = c.parentNode.clientWidth, D = devicePixelRatio || 1, s = w > 420 ? 5 : 4, per = Math.floor(w / s), H = Math.ceil(all / per) * s;
+      const w = c.parentNode.clientWidth; if (!w) return; const D = devicePixelRatio || 1, s = w > 420 ? 5 : 4, per = Math.floor(w / s), H = Math.ceil(all / per) * s;
       c.style.height = H + 'px'; c.width = w * D; c.height = H * D; const x = c.getContext('2d'); x.scale(D, D);
       for (let i = 0; i < all; i++) { x.fillStyle = i < yes ? BLUE : '#c9c9c9'; x.fillRect((i % per) * s, Math.floor(i / per) * s, s - 1, s - 1); }
     });
@@ -131,7 +131,7 @@
     }
     function draw() {
       const r = cv.getBoundingClientRect(), D = devicePixelRatio || 1, w = r.width, h = r.height, narrow = w < 480;
-      cv.width = w * D; cv.height = h * D; const c = cv.getContext('2d'); c.scale(D, D);
+      cv.width = w * D; cv.height = h * D; const c = cv.getContext('2d'); c.scale(D, D); c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); // Keeps labels readable if a browser darkens the page.
       const font = getComputedStyle(page).fontFamily, L = narrow ? 0 : 214, lo = -.45, hi = .7, px = v => L + 8 + (v - lo) / (hi - lo) * (w - L - 16), n = d.families.length, rh = (h - 26) / n;
       c.font = `13px ${font}`; c.textAlign = 'center';
       [-.4, -.2, 0, .2, .4, .6].forEach(v => { c.strokeStyle = v ? '#dcdcdc' : INK; c.beginPath(); c.moveTo(px(v), 0); c.lineTo(px(v), h - 22); c.stroke(); c.fillStyle = '#333'; c.fillText(v ? signed(v).replace(/0$/, '') : '0', px(v), h - 6); });
@@ -166,6 +166,8 @@
     $$('[data-step]').forEach(s => { s.hidden = s.dataset.step !== b.dataset.model; });
   }));
 
+  if ($('[data-pause]')) rotate();
+  function rotate() {
   // Rotation. It holds while the pointer or focus is on it, off screen or in a background tab, and stops for good once a visitor chooses.
   const slides = $$('[data-slide]'), results = $$('[data-result]'), tabs = $$('[data-go]'), pause = $('[data-pause]');
   let now = 0, playing = !matchMedia('(prefers-reduced-motion: reduce)').matches, over = false, seen = false, left = 12;
@@ -184,12 +186,16 @@
   pause.hidden = false; // A link such as #figure-3 opens that figure and leaves the rotation paused.
   const asked = Number((location.hash.match(/^#figure-(\d+)$/) || [])[1]) - 1;
   if (tabs[asked]) { play(false); show(asked); } else { play(playing); show(0); }
+  }
 
   const get = u => fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
   const fail = h => () => h.prepend(el('p', '', 'This figure could not load. The caption gives the main result.'));
   const redraw = []; let t;
-  get(root.dataset.papers).then(d => { shares(d.shares); levels(d.hhear); redraw.push(dots(d.dots), fates(d.mapd), tests(d.microbiome)); $$('[data-intervals]').forEach(h => intervals(h, d[h.dataset.intervals])); redraw.forEach(f => f()); }).catch(fail($('[data-shares]')));
-  get(root.dataset.atlas).then(d => { const f = atlas(d); redraw.push(f); f(); }).catch(fail($('[data-pick]')));
+  let gotPapers, gotAtlas;
+  const papers = () => { if (gotPapers) return; gotPapers = true; get(root.dataset.papers).then(d => { shares(d.shares); levels(d.hhear); redraw.push(dots(d.dots), fates(d.mapd), tests(d.microbiome)); $$('[data-intervals]').forEach(h => intervals(h, d[h.dataset.intervals])); redraw.forEach(f => f()); }).catch(fail($('[data-shares]'))); };
+  const strip = () => { if (gotAtlas) return; gotAtlas = true; get(root.dataset.atlas).then(d => { const f = atlas(d); redraw.push(f); f(); }).catch(fail($('[data-pick]'))); };
   const all = () => redraw.forEach(f => f());
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(all, 80); }); document.fonts?.ready.then(all);
+  // The research page draws everything. The front page asks for one figure at a time.
+  if ($('[data-pause]')) { papers(); strip(); } else root.addEventListener('view', e => { if (e.detail === 'exposome') strip(); else if (!['globe', 'meta', 'glucose'].includes(e.detail)) papers(); all(); });
 })();

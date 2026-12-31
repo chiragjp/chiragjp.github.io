@@ -1,4 +1,5 @@
 /*-- scss:rules --*/
+:root { color-scheme: only light; } // The site has one light design. This asks browsers not to recolor it.
 // Every page: the shared footer, and the look of posts and member pages.
 @import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap');
 body { font-family: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif; color: #141414; overflow-wrap: break-word; }

@@ -1,0 +1,27 @@
+/*-- scss:rules --*/
+// Front page: one figure per visit, words on the left and the figure on the right.
+.sp .gl[hidden] { display: none; }
+.sp .views .gl { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 48px; padding: 6px 0 14px; }
+.sp .views .gl[hidden] { display: none; }
+.sp .views h2.line { margin: 0; padding: 0; border: 0; }
+.gl .num { margin-top: 28px; padding-top: 18px; border-top: 1px solid #cfcfcf; }
+.gl .num b { display: block; font-size: clamp(2.3rem, 3.6vw, 3.4rem); font-weight: 800; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ochre-text); }
+.gl .num p { margin-top: 8px; max-width: 32em; min-height: 3.2em; }
+.gl .src { margin-top: 10px; font-size: .86rem; color: #4a4a4a; display: flex; flex-wrap: wrap; gap: 2px 18px; } .gl .src a { font-weight: 700; }
+.gl .curve8 { display: block; width: 100%; height: 330px; margin-top: 8px; }
+.gl .key .q { background: #9a9a9a; } .gl .key .p { background: var(--blue); }
+.gl figure .key { justify-content: flex-start; }
+.gl figure .key .r { background: #c98314; } .gl figure .key .n { background: #e4e4e4; } .gl figure .key .g { background: #b5b5b5; } .gl figure .key .o { background: #fff; border: 1px solid #8a8a8a; }
+.gl figure .key i { width: 11px; height: 11px; border-radius: 0; } .gl .dots .key i { border-radius: 50%; }
+.gl .ticks { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 14px; font-size: .92rem; }
+.gl .ticks label { display: inline-flex; align-items: center; gap: 8px; min-height: 28px; cursor: pointer; }
+.gl .ticks input { appearance: none; width: 14px; height: 14px; margin: 0; border: 1.5px solid var(--ink); background: #fff; flex: none; } .gl .ticks input:checked { background: #c98314; border-color: #c98314; } .gl .ticks input:focus-visible { outline: 3px solid #1a56db; outline-offset: 2px; }
+.gl .unit { font-size: .84rem; text-align: center; color: #333; }
+.sp .more { text-align: right; } .sp .more button { background: none; border: 0; padding: 8px 0; font: inherit; font-size: .95rem; font-weight: 700; color: var(--ink); text-decoration: underline; text-underline-offset: .25em; cursor: pointer; }
+.sp .told { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+// The research page's styles draw these figures. Undo the parts of its layout that do not apply here.
+.sp .views figure { grid-area: auto; visibility: visible; } .sp .views .words { display: block; padding: 0; border: 0; }
+.gl .num p { font-size: 1.05rem; }
+@media (max-width: 960px) {
+  .sp .views .lead { display: contents; } .sp .views .words, .sp .views h2.line, .sp .views .ask { order: -1; } .sp .views figure { order: 0; margin-top: 14px; } .gl .num, .gl .src { order: 1; } .gl .num { margin-top: 18px; }
+  .sp .views .gl { grid-template-columns: minmax(0, 1fr); padding-top: 20px; } .gl .num p { min-height: 0; } .gl .src { margin-top: 8px; } .gl .curve8 { height: 250px; } .sp .more { text-align: left; } }
