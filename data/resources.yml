@@ -36,7 +36,7 @@
   id: learn
   intro: "Teaching material you are free to look through."
   rows:
-    - {title: "Conducting exposome-wide association studies", link: "https://github.com/chiragjp/exwas_course", say: "Slides, exercises and data for a hands-on course."}
+    - {title: "Conducting exposome-wide association studies", link: "https://github.com/chiragjp/exwas_course", say: "Slides, exercises and data for a hands-on course.", links: [{text: "Course site", link: "https://exwas-course.exposomeatlas.com"}, {text: "Paper", link: "https://doi.org/10.1016/j.oneear.2026.101830"}]}
     - {title: "A guide to exposome-wide studies", link: "https://doi.org/10.1093/exposome/osae001", say: "A review of how to design and read them."}
 - section: "Networks"
   id: networks
